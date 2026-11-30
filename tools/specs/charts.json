@@ -1097,6 +1097,42 @@
      "text": "Paste the honesty prompt into your custom instructions, then test again."
     }
    ]
+  },
+  {
+   "slug": "what-to-do-after-your-app-launches",
+   "out": "what-to-do-after-your-app-launches-funnel.jpg",
+   "eyebrow": "VIXA launch week, real numbers",
+   "title": "Where my views <i>leaked</i>",
+   "sub": "From creator video to download, in VIXA's first week live.",
+   "blocks": [
+    {
+     "type": "rows",
+     "items": [
+      {
+       "t": "42,000 video views",
+       "d": "Across 95 creator posts on TikTok, Instagram, YouTube and Facebook"
+      },
+      {
+       "t": "955 App Store impressions",
+       "d": "Times people saw VIXA inside the App Store"
+      },
+      {
+       "t": "95 product page views",
+       "d": "People who opened the VIXA page"
+      },
+      {
+       "t": "28 downloads",
+       "d": "27 first time downloads plus 1 redownload",
+       "hl": true
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "label": "The benchmark:",
+     "text": "3 to 5 downloads for every 1,000 views. I was under 1, so the leak was the message."
+    }
+   ]
   }
  ]
 }
