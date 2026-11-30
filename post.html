@@ -383,6 +383,10 @@
     .cmt-form input, .cmt-form textarea { width:100%; font:15px var(--sans); color:var(--black); background:var(--white); border:1.5px solid #E2DDD5; border-radius:14px; padding:12px 14px; outline:none; transition:border-color .2s; }
     .cmt-form input:focus, .cmt-form textarea:focus { border-color:var(--rose); }
     .cmt-form textarea { min-height:110px; resize:vertical; }
+    .cmt-opts { display:none; gap:8px; padding:2px 4px; }
+    .cmt-opts.show { display:grid; }
+    .cmt-check { display:flex; align-items:flex-start; gap:10px; font-size:14px; line-height:1.5; color:var(--mid); cursor:pointer; }
+    .cmt-check input { width:18px; height:18px; margin:2px 0 0; padding:0; flex-shrink:0; accent-color:var(--rose); }
     .cmt-hp { position:absolute !important; left:-9999px !important; width:1px; height:1px; opacity:0; }
     .cmt-row { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
     .cmt-chars { font-size:12px; color:var(--light); }
@@ -808,6 +812,11 @@
       fetch('/api/comments?slug=' + encodeURIComponent(slug)).then(r => r.ok ? r.json() : { comments: [] })
         .then(d => { all = d.comments || []; render(); }).catch(() => { all = []; render(); });
       try { const saved = localStorage.getItem('lh-cmt-name'); if (saved) nameEl.value = saved; } catch (e) {}
+      const emailEl = document.getElementById('cmtEmail'), opts = document.getElementById('cmtOpts');
+      const optinEl = document.getElementById('cmtOptin'), notifyEl = document.getElementById('cmtNotify');
+      const showOpts = () => opts.classList.toggle('show', emailEl.value.trim().length > 0);
+      try { const se = localStorage.getItem('lh-cmt-email'); if (se) emailEl.value = se; } catch (e) {}
+      showOpts(); emailEl.addEventListener('input', showOpts);
       textEl.addEventListener('input', () => { chars.textContent = textEl.value.length.toLocaleString('en-US') + ' / 1,000'; });
       form.addEventListener('submit', async e => {
         e.preventDefault();
@@ -817,14 +826,14 @@
         if (text.length < 3) { msg.className = 'cmt-msg bad'; msg.textContent = 'Please write a comment.'; textEl.focus(); return; }
         btn.disabled = true; btn.textContent = 'Posting...';
         try {
-          const r = await fetch('/api/comments', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify({ slug, name, text, website: document.getElementById('cmtWebsite').value }) });
+          const r = await fetch('/api/comments', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify({ slug, name, text, email: emailEl.value.trim(), optin: optinEl.checked, notify: notifyEl.checked, website: document.getElementById('cmtWebsite').value }) });
           const d = await r.json().catch(() => ({}));
           if (!r.ok) { msg.className = 'cmt-msg bad'; msg.textContent = d.error || 'Something went wrong. Please try again.'; }
           else if (d.status === 'published') {
             if (d.comment) { all.push(d.comment); render(); }
             textEl.value = ''; chars.textContent = '0 / 1,000';
             msg.className = 'cmt-msg good'; msg.textContent = 'Thank you! Your comment is live 💗';
-            try { localStorage.setItem('lh-cmt-name', name); } catch (e) {}
+            try { localStorage.setItem('lh-cmt-name', name); if (emailEl.value.trim()) localStorage.setItem('lh-cmt-email', emailEl.value.trim()); } catch (e) {}
           } else if (d.status === 'review') {
             textEl.value = ''; chars.textContent = '0 / 1,000';
             msg.className = 'cmt-msg good'; msg.textContent = d.message || 'Thank you! Your comment will show after a quick review.';
@@ -1122,10 +1131,15 @@
           <section class="comments sr sr-up" id="comments" aria-label="Comments">
             <span class="nl-cta-mid-eyebrow">Join the conversation</span>
             <h3>Comments <em id="cmtCount"></em></h3>
-            <p class="cmt-note">No sign up needed. Just your first name. Keep it kind 💗</p>
+            <p class="cmt-note">No sign up needed. Just your first name. Your email is optional and stays private. Keep it kind 💗</p>
             <div class="cmt-list" id="cmtList"><p class="cmt-empty">Loading comments...</p></div>
             <form class="cmt-form" id="cmtForm" novalidate>
               <input type="text" id="cmtName" name="name" maxlength="40" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name" required>
+              <input type="email" id="cmtEmail" name="email" maxlength="254" placeholder="Your email (optional, only Lisa sees it)" autocomplete="email" aria-label="Your email, optional">
+              <div class="cmt-opts" id="cmtOpts">
+                <label class="cmt-check"><input type="checkbox" id="cmtOptin"> <span>Yes, send me Lisa's emails from The Haven. Unsubscribe anytime.</span></label>
+                <label class="cmt-check"><input type="checkbox" id="cmtNotify"> <span>Email me when Lisa replies to my comment.</span></label>
+              </div>
               <textarea id="cmtText" name="text" maxlength="1000" placeholder="Share your thoughts..." aria-label="Your comment" required></textarea>
               <input class="cmt-hp" type="text" id="cmtWebsite" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
               <div class="cmt-row"><span class="cmt-chars" id="cmtChars">0 / 1,000</span><button class="cmt-btn" type="submit" id="cmtBtn">Post comment</button></div>

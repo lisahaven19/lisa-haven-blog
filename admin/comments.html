@@ -34,6 +34,10 @@
     .reply { display:none; margin-top:12px; }
     .reply textarea { width:100%; min-height:80px; border:1px solid #E2DDD5; border-radius:12px; padding:10px 12px; font:15px 'Inter',sans-serif; margin-bottom:8px; background:#fff; }
     a { color:var(--rose-dark); }
+    .em { background:#fff; border:1px solid #E2DDD5; border-radius:20px; padding:1px 9px; color:var(--black); }
+    .tag { background:#e5f4e4; color:#1f4d1f; border-radius:20px; padding:1px 9px; font-weight:600; }
+    .tag.bell { background:#efedff; color:#3b2f7a; }
+    a.btn { font:600 13px 'Inter',sans-serif; border-radius:999px; padding:9px 16px; border:1.5px solid var(--black); background:#fff; color:var(--black); text-decoration:none; }
     .author { background:var(--black); color:#fff; border-radius:20px; padding:1px 9px; font-weight:600; }
   </style>
 </head>
@@ -49,6 +53,14 @@
   const app = document.getElementById('app');
   const esc = s => { const d = document.createElement('div'); d.textContent = s == null ? '' : s; return d.innerHTML; };
   const when = d => new Date(d).toLocaleString('en-US', { month:'short', day:'numeric', hour:'numeric', minute:'2-digit' });
+  const who = c => c.email ? `<span class="em">${esc(c.email)}</span>${c.optin ? '<span class="tag">Wants your emails</span>' : ''}${c.notify ? '<span class="tag bell">Email her when you reply</span>' : ''}` : '';
+  const mailReply = c => {
+    if (!c.email || !c.notify) return '';
+    const url = 'https://lisahaven.co/blog/' + c.slug + '/#comments';
+    const sub = 'I replied to your comment on lisahaven.co';
+    const body = 'Hi ' + c.name + ',\n\nThank you for your comment! I just replied to you on my blog. You can read it here:\n' + url + '\n\n';
+    return `<a class="btn" href="mailto:${encodeURIComponent(c.email)}?subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}">Email ${esc(c.name)} about your reply</a>`;
+  };
   const postLink = s => `<a href="/blog/${esc(s)}/" target="_blank">${esc(s.replace(/-/g,' '))}</a>`;
 
   async function token() {
@@ -70,22 +82,30 @@
     try { data = await api('GET'); } catch (e) { app.innerHTML = `<p class="empty">${esc(e.message)}</p>`; return; }
     const pend = data.pending.map(c => `
       <div class="card" data-id="${esc(c.id)}">
-        <div class="meta"><b>${esc(c.name)}</b><span>${when(c.date)}</span><span>on ${postLink(c.slug)}</span><span class="reason">${esc(c.reason)}</span></div>
+        <div class="meta"><b>${esc(c.name)}</b><span>${when(c.date)}</span><span>on ${postLink(c.slug)}</span><span class="reason">${esc(c.reason)}</span>${who(c)}</div>
         <div class="text">${esc(c.text)}</div>
         <div class="btns"><button class="ok" data-act="approve" data-id="${esc(c.id)}">Approve</button><button class="no" data-act="reject" data-id="${esc(c.id)}">Delete</button></div>
       </div>`).join('') || '<p class="empty">Nothing waiting. All clear.</p>';
     const pub = data.published.map(c => `
       <div class="card">
-        <div class="meta"><b>${esc(c.name)}</b>${c.author ? '<span class="author">You</span>' : ''}<span>${when(c.date)}</span><span>on ${postLink(c.slug)}</span></div>
+        <div class="meta"><b>${esc(c.name)}</b>${c.author ? '<span class="author">You</span>' : ''}<span>${when(c.date)}</span><span>on ${postLink(c.slug)}</span>${who(c)}</div>
         <div class="text">${esc(c.text)}</div>
         <div class="btns">
+          ${mailReply(c)}
           ${c.author ? '' : `<button data-act="replyOpen" data-id="${esc(c.id)}">Reply as Lisa</button>`}
           <button class="no" data-act="delete" data-id="${esc(c.id)}" data-slug="${esc(c.slug)}">Delete</button>
         </div>
         <div class="reply" id="r-${esc(c.id)}"><textarea placeholder="Write your reply to ${esc(c.name)}..."></textarea><button class="ok" data-act="reply" data-id="${esc(c.id)}" data-slug="${esc(c.slug)}" data-to="${esc(c.name)}">Post reply</button></div>
       </div>`).join('') || '<p class="empty">No comments yet.</p>';
-    app.innerHTML = `<h2>Waiting for you <span class="count">${data.pending.length}</span></h2>${pend}<h2>Live on the blog <span class="count">${data.published.length}</span></h2>${pub}
+    const seen = new Set(), list = [];
+    data.pending.concat(data.published).forEach(c => { if (c.email && c.optin && !seen.has(c.email)) { seen.add(c.email); list.push(c); } });
+    const emails = list.length ? `<p class="sub" style="margin-bottom:8px">${list.length} reader${list.length === 1 ? '' : 's'} asked for your emails. Only you can see this.</p>
+      <div class="card"><div class="text">${list.map(c => esc(c.name) + ', ' + esc(c.email)).join('\n')}</div>
+      <div class="btns"><button id="copyEmails">Copy emails</button></div></div>` : '<p class="empty">No email sign ups from comments yet.</p>';
+    app.innerHTML = `<h2>Emails from comments <span class="count">${list.length}</span></h2>${emails}<h2>Waiting for you <span class="count">${data.pending.length}</span></h2>${pend}<h2>Live on the blog <span class="count">${data.published.length}</span></h2>${pub}
       <p style="margin-top:30px"><button id="logoutBtn">Log out</button></p>`;
+    const cp = document.getElementById('copyEmails');
+    if (cp) cp.onclick = () => { navigator.clipboard.writeText(list.map(c => c.email).join('\n')); cp.textContent = 'Copied'; };
     document.getElementById('logoutBtn').onclick = () => netlifyIdentity.logout();
   }
 
