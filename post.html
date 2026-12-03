@@ -1172,6 +1172,20 @@
             </div>
           </div>
 
+          <div class="lh-consult sr sr-up">
+            <div class="lh-consult-eye">✦ Coming soon</div>
+            <h3 class="lh-consult-title">AI consulting, <em>done for you.</em></h3>
+            <p class="lh-consult-text">I run 3 companies with Claude, from my morning briefing to the bot that answers my creators 24/7. Soon, I'm opening my calendar to help solo founders set up the same kind of system for their own business.</p>
+            <ul class="lh-consult-list">
+              <li><b>Claude setup:</b> your projects, skills and connected apps, built around how you work</li>
+              <li><b>Your AI agents:</b> morning briefings, email drafts, trackers and research on autopilot</li>
+              <li><b>Your bots:</b> 24/7 helpers for customer questions and repeat tasks</li>
+              <li><b>Your website:</b> a beautiful site with AI built in</li>
+            </ul>
+            <button type="button" class="lh-consult-btn" data-open-signup>Be first to know →</button>
+            <p class="lh-consult-note">Join The Haven and you'll hear about it before anyone else.</p>
+          </div>
+
           ${buildPostNav(posts, slug)}
           ${buildRelated(posts, slug)}
 
@@ -1288,6 +1302,21 @@
 @media (max-width:900px){.blog-header{flex-direction:column;align-items:stretch;}.lh-search{max-width:none;flex:none;}}
 </style>
 <style id="post-extras-css">
+
+.lh-consult{margin:44px 0 8px;padding:30px 28px;border-radius:22px;background:#0A0A0A;color:#F2EDE6;position:relative;overflow:hidden;}
+.lh-consult:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#0A0A0A,#3D1E25,#C47E8A);}
+.lh-consult-eye{font:700 11px/1.3 "Inter",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#E8C4CB;}
+.lh-consult-title{font:800 28px/1.15 "Playfair Display",Georgia,serif;margin:10px 0 12px;color:#fff;}
+.lh-consult-title em{font-weight:400;font-style:italic;color:#C47E8A;}
+.lh-consult-text{font-size:15.5px;line-height:1.65;color:#d9cfd1;margin:0 0 16px;}
+.lh-consult-list{list-style:none;margin:0 0 22px;padding:0;}
+.lh-consult-list li{position:relative;padding:9px 0 9px 26px;border-top:1px solid rgba(255,255,255,.1);font-size:14.5px;line-height:1.55;color:#d9cfd1;}
+.lh-consult-list li:before{content:"✦";position:absolute;left:2px;top:9px;color:#C47E8A;}
+.lh-consult-list b{color:#fff;}
+.lh-consult-btn{background:linear-gradient(90deg,#C47E8A,#A35F6D);color:#fff;border:0;padding:15px 28px;font:700 12px "Inter",sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;}
+.lh-consult-btn:hover{opacity:.88;}
+.lh-consult-note{font-size:13px;color:#9d9194;margin:12px 0 0;}
+@media (max-width:600px){.lh-consult{padding:24px 20px;}.lh-consult-title{font-size:23px;}}
 .post-affiliate-note{margin:42px 0 0;padding-top:22px;border-top:1px solid rgba(196,126,138,0.25);font-size:13.5px;line-height:1.6;color:#8a847d;}
 .post-affiliate-note a{color:#A35F6D;text-decoration:underline;text-underline-offset:3px;}
 .post-search-block{margin:34px 0 8px;display:flex;flex-direction:column;gap:12px;}
