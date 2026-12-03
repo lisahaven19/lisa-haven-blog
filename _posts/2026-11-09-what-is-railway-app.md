@@ -237,7 +237,7 @@ And honestly? Some people pick sides in politics. My side is AI. If you are agai
 
 ## Your next step
 
-Pick 1 repetitive job in your business today. Just 1. Write down how you want it done, then paste the prompt above into Claude or ChatGPT and build your first bot this week. If you want to see the full system behind my creator program, read [how to manage UGC creators with AI](https://lisahaven.co/blog/how-to-manage-ugc-creators-with-ai/?ref=blog-railway-app).
+Pick 1 repetitive job in your business today. Just 1. Write down how you want it done, then paste the prompt above into Claude or ChatGPT and build your first bot this week. If you want to see the full system behind my creator program, read [how to manage UGC creators with AI](https://lisahaven.co/blog/how-to-manage-ugc-creators-with-ai/?ref=blog-railway-app). Not sure if you need a bot or an AI agent? Take the 30 second quiz in [AI agent vs chatbot](https://lisahaven.co/blog/ai-agent-vs-chatbot/).
 
 ## FAQ
 

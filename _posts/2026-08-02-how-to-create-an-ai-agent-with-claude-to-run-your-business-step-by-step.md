@@ -21,7 +21,7 @@ So grab your coffee. This is a full guide, and by the time you finish it you'll 
 
 Let me clear up the buzzword first. "AI agent" gets thrown around so much online that it has almost stopped meaning anything.
 
-A chatbot answers your questions when you ask them. An agent gets work done without you asking. That's the whole difference, and it's a big one.
+A chatbot answers your questions when you ask them. An agent gets work done without you asking. That's the whole difference, and it's a big one. I break it down side by side, with a live demo and a quiz, in [AI agent vs chatbot](https://lisahaven.co/blog/ai-agent-vs-chatbot/).
 
 When you use AI the usual way, you're the engine. You open the chat, come up with the question, type it, read the answer, follow up. The AI is smart, but everything still depends on you showing up and driving. An agent turns that around. You give it a job once, connect it to your tools once, set a schedule once, and after that it runs by itself and reports back to you. You stop operating the AI and start managing it.
 
