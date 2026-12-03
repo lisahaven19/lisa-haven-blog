@@ -238,6 +238,13 @@
    "title": "What to do after",
    "accent": "your app launches.",
    "sub": "My real week 1 numbers, and how AI runs it all."
+  },
+  "ai-agent-vs-chatbot": {
+   "eyebrow": "lisahaven.co · AI & Tech",
+   "title": "AI agent vs chatbot.",
+   "accent": "Which one do you need?",
+   "sub": "My $5 bot, my AI agent, a live demo and a quiz.",
+   "photo": "/images/uploads/ai-agent-vs-chatbot-lisa-centered.jpg"
   }
  }
 }

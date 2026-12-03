@@ -1,0 +1,44 @@
+{
+ "slug": "ai-agent-vs-chatbot",
+ "category": "AI & Tech",
+ "cover": {
+  "title": "AI Agent vs Chatbot:",
+  "accent": "Which One Do You Need?",
+  "subtitle": "The $5 bot and the AI agent that help me run 3 companies",
+  "tagline": "Live demo and quiz inside.",
+  "vs": "Bot|Agent"
+ },
+ "pins": [
+  {
+   "title": "AI Agent vs Chatbot:",
+   "accent": "The Simple Difference",
+   "subtitle": "Explained like you are 12, with a live demo",
+   "tagline": "I run 3 companies with AI."
+  },
+  {
+   "title": "My $5 Bot Replaced",
+   "accent": "My Creator Manager",
+   "subtitle": "How I built it with Claude, GitHub and Railway",
+   "tagline": "Mom. CEO. AI."
+  },
+  {
+   "title": "The AI Agent That",
+   "accent": "Works While I Sleep",
+   "subtitle": "It reads my emails and drafts every reply",
+   "tagline": "I run 3 companies with AI.",
+   "photo": "../images/uploads/lisa-circle-photo.jpg"
+  },
+  {
+   "title": "Bot or Agent?",
+   "accent": "Take the 30 Second Quiz",
+   "subtitle": "Find out which one your business needs first",
+   "tagline": "Free quiz inside."
+  },
+  {
+   "title": "Build Your First Bot",
+   "accent": "With 1 Prompt",
+   "subtitle": "Copy it into Claude or ChatGPT tonight",
+   "tagline": "Prompt included."
+  }
+ ]
+}
