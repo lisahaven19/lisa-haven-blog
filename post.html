@@ -237,6 +237,8 @@
     .post-photo video { position:relative; z-index:1; display:block; width:100%; height:auto; }
     .sound-btn { position:absolute; z-index:2; right:14px; bottom:14px; display:flex; align-items:center; gap:8px; padding:10px 16px; background:rgba(10,10,10,0.78); color:#F2EDE6; border:1px solid rgba(232,196,203,0.5); border-radius:999px; font:600 12px/1 Inter,sans-serif; letter-spacing:0.12em; text-transform:uppercase; cursor:pointer; backdrop-filter:blur(6px); }
     .sound-btn:hover { background:#0A0A0A; }
+    .video-tease { text-align:center; margin:0 auto 12px; font:600 12px/1.4 Inter,sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#C47E8A; }
+    .post-video video { -webkit-user-select:none; user-select:none; }
 
     /* ── Photo gallery ── */
     .post-gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:30px 0 36px; }
@@ -1059,7 +1061,7 @@
         const d = new Date(post.date);
         const dateStr = d.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
         const photo = post.video
-          ? `<div class="post-photo post-video"><video src="${esc(post.video)}"${post.image ? ` poster="${esc(post.image)}"` : ''} autoplay muted loop playsinline preload="auto" aria-label="${esc(post.title)}"></video><button type="button" class="sound-btn" aria-label="Turn sound on">&#128263; Tap for sound</button></div>`
+          ? (post.videoTease ? `<p class="video-tease">&#10022; ${esc(post.videoTease)}</p>` : '') + `<div class="post-photo post-video"><video src="${esc(post.video)}"${post.image ? ` poster="${esc(post.image)}"` : ''} autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate noremoteplayback" aria-label="${esc(post.title)}"></video><button type="button" class="sound-btn" aria-label="Turn sound on">&#128263; Tap for sound</button></div>`
           : (post.image ? `<div class="post-photo"><img src="${esc(post.image)}" alt="${esc(post.title)}"></div>` : '');
 
         let bodyHtml = post.body && post.body.trim() ? marked.parse(post.body) : '<p><em>Full story coming soon. Stay tuned! ✨</em></p>';
@@ -1259,6 +1261,21 @@
       })
       .catch(comingSoon);
 
+    // No-skip videos: no controls, no right-click menu, no jumping ahead or back, no speed up.
+    // The loop back to the start and the "Tap for sound" restart are allowed.
+    document.addEventListener('contextmenu', function (e) { if (e.target.closest('.post-video')) e.preventDefault(); });
+    document.addEventListener('timeupdate', function (e) {
+      const v = e.target; if (!v.closest || !v.closest('.post-video')) return;
+      if (!v.seeking) v._last = v.currentTime;
+    }, true);
+    document.addEventListener('seeking', function (e) {
+      const v = e.target; if (!v.closest || !v.closest('.post-video')) return;
+      const last = v._last || 0;
+      if (v.currentTime > 0.3 && Math.abs(v.currentTime - last) > 1.5) v.currentTime = last;
+    }, true);
+    document.addEventListener('ratechange', function (e) {
+      const v = e.target; if (v.closest && v.closest('.post-video') && v.playbackRate !== 1) v.playbackRate = 1;
+    }, true);
     // Footer scroll reveal (for elements already in DOM)
     document.addEventListener('click', function (e) {
       const b = e.target.closest('.sound-btn'); if (!b) return;
