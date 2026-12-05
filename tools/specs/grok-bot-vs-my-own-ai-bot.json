@@ -1,0 +1,38 @@
+{
+ "slug": "grok-bot-vs-my-own-ai-bot",
+ "category": "AI & Tech",
+ "cover": {
+  "title": "Grok Bot vs My Own AI Bot:",
+  "accent": "Which Wins?",
+  "subtitle": "What Grok Bot really does, what it costs now, and the bot I built with Claude",
+  "tagline": "Live demo and quiz inside.",
+  "vs": "Grok|Mine"
+ },
+ "pins": [
+  {
+   "title": "Grok Bot vs My Own AI Bot:",
+   "accent": "Which Wins?",
+   "subtitle": "An honest breakdown from a founder who runs 3 companies with AI",
+   "tagline": "I run 3 companies with AI.",
+   "photo": "../images/uploads/lisa-circle-photo.jpg"
+  },
+  {
+   "title": "Is Grok Bot",
+   "accent": "Worth It?",
+   "subtitle": "What it does, what it costs now, and who should get it",
+   "tagline": "Quiz inside."
+  },
+  {
+   "title": "My AI Bot Does",
+   "accent": "95% of My Creator Work",
+   "subtitle": "It answers in about a minute, day or night",
+   "tagline": "Mom. CEO. AI."
+  },
+  {
+   "title": "The Prompt I Use",
+   "accent": "To Check on My Bot",
+   "subtitle": "4 quick check-ins a day keep it sharp",
+   "tagline": "Prompt included."
+  }
+ ]
+}

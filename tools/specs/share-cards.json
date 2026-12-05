@@ -245,6 +245,13 @@
    "accent": "Which one do you need?",
    "sub": "My $5 bot, my AI agent, a live demo and a quiz.",
    "photo": "/images/uploads/ai-agent-vs-chatbot-lisa-centered.jpg"
+  },
+  "grok-bot-vs-my-own-ai-bot": {
+   "eyebrow": "lisahaven.co · AI & Tech",
+   "title": "Grok Bot vs my own AI bot.",
+   "accent": "Which one wins?",
+   "sub": "What Grok Bot costs now, my bot's live demo and a quiz.",
+   "photo": "/images/uploads/grok-bot-vs-my-own-ai-bot-lisa.jpg"
   }
  }
 }
