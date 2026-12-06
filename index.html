@@ -2132,6 +2132,22 @@
   .nx-hero .shine{background-image:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.7) 46%,#fff 50%,rgba(255,255,255,.7) 54%,transparent 60%)!important;filter:drop-shadow(0 0 14px rgba(255,255,255,.85)) drop-shadow(0 0 30px rgba(255,255,255,.45))}
 
   .nx-hero .shine{animation:sweep 4s cubic-bezier(.45,0,.2,1) 1.75s infinite!important}
+
+  /* hero styled like the footer statement */
+  .nx-hero .hero-ey{font:700 12px/1 "Inter",sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#C47E8A;margin-bottom:28px;opacity:0;animation:fade 1.2s ease .1s forwards}
+  .nx-hero .name,.nx-hero .shine{font-weight:700}
+  .nx-hero .name{color:#fff!important}
+  .nx-hero .name .hv,.nx-hero .shine .hv{font-style:italic;font-weight:400;padding-right:.04em}
+  .nx-hero .name .hv{background-image:linear-gradient(90deg,#C47E8A 0%,#dbb0b8 25%,#f0dde1 50%,#dbb0b8 75%,#C47E8A 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+  .nx-hero .heart{display:none!important}
+  .nx-hero .tag .t1{font:400 clamp(15px,1.4vw,18px)/1.5 "Inter",sans-serif;text-transform:none;letter-spacing:.02em!important;color:rgba(255,255,255,.85);animation:none}
+  .nx-hero .hsoc{display:flex;justify-content:center;gap:14px;margin-top:34px}
+  .nx-hero .hsoc a{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.9);transition:all .3s cubic-bezier(.22,1,.36,1);animation:iconFloat 3.6s ease-in-out infinite}
+  .nx-hero .hsoc a:nth-child(2){animation-delay:.45s}.nx-hero .hsoc a:nth-child(3){animation-delay:.9s}.nx-hero .hsoc a:nth-child(4){animation-delay:1.35s}
+  .nx-hero .hsoc a:hover{background:#C47E8A;border-color:#C47E8A;color:#fff;animation-play-state:paused}
+  .nx-hero .hsoc svg{width:17px;height:17px}
+  #nx-about{scroll-margin-top:72px}
+  @media(max-width:600px){.nx-hero .hero-ey{font-size:10px;letter-spacing:.2em;margin-bottom:20px}.nx-hero .tag .t1{padding:0 28px}}
   .nx-hero .name-wrap{animation:nameBloom 1.4s ease-out 1.7s both}
   @keyframes nameBloom{0%{filter:none}25%{filter:drop-shadow(0 0 22px rgba(255,255,255,.95)) drop-shadow(0 0 60px rgba(255,255,255,.5)) brightness(1.25)}100%{filter:none}}
   .qb-posts .qb-hl,.qb-posts .qb-hl.fx-line,.qb-posts .qb-hl.fx-line.fx-in{background-image:linear-gradient(90deg,#C47E8A 0%,#dbb0b8 50%,#C47E8A 100%)!important;background-size:100% 100%!important}
@@ -2457,7 +2473,7 @@
     <ul class="nav-links">
       <li><a href="/start-here">Start Here</a></li>
       <li><a href="/blog">Blog</a></li>
-      <li><a href="#about">About</a></li>
+      <li><a href="#nx-about">About</a></li>
       <li><a href="#about">My Story</a></li>
       <li><a href="/contact">Contact</a></li>
     </ul>
@@ -2474,7 +2490,7 @@
     <nav class="mobile-nav-links">
       <a href="/start-here" class="mobile-nav-link">Start Here</a>
       <a href="/blog"       class="mobile-nav-link">Blog</a>
-      <a href="#about"      class="mobile-nav-link">About</a>
+      <a href="#nx-about"   class="mobile-nav-link">About</a>
       <a href="#about"    class="mobile-nav-link">My Story</a>
       <a href="/contact"    class="mobile-nav-link">Contact</a>
       <a href="#newsletter" class="mobile-nav-link mobile-nav-cta">Join the Inner Circle 🖤</a>
@@ -2487,12 +2503,26 @@
   <div class="hero-stage" id="heroStage">
     <canvas id="sky"></canvas>
     <div class="lede">
+      <div class="hero-ey">Founder · Mom · Entrepreneur · Florida</div>
       <div class="name-wrap" id="nameWrap">
         <h1 class="name" id="name" aria-label="Lisa Haven"></h1>
         <div class="shine" id="shine" aria-hidden="true"></div>
       </div>
     </div>
-    <div class="tag"><div class="t1">My life, my businesses, and the AI that helps me run it all</div><div class="t2">Faith first. Mom of 3. Founder, CEO and Blogger.</div><div class="t3">☀ Boca Raton ☀</div></div>
+    <div class="tag"><div class="t1">Sharing the real journey: the wins, the mess, and everything in between.</div><div class="hsoc">
+        <a href="https://www.instagram.com/havenly1920" class="footer-icon-btn" target="_blank" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/lisahaven" class="footer-icon-btn" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://www.pinterest.com/lisahavenco" class="footer-icon-btn" target="_blank" aria-label="Pinterest">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+        </a>
+        <a href="/#newsletter" class="footer-icon-btn" aria-label="Newsletter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+      </div></div>
     <div class="scroll-cue">Scroll ↓</div>
   </div>
 </section>
@@ -2624,7 +2654,7 @@
   <div class="grid-head">
     <div class="nx-eyebrow">✦ Fresh from the journal</div>
     <h2>Latest <em>Stories.</em></h2>
-    <a class="btn-ghost vall" href="#all-posts">View All Posts</a>
+    <a class="btn-ghost vall" href="/blog">View All Posts</a>
 
     <div class="gf-bar">
       <label class="gf-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg><input type="search" id="gfSearch" placeholder="Search all 40+ stories" aria-label="Search the blog" autocomplete="off"></label>
@@ -2904,28 +2934,6 @@
   document.getElementById('lmCopy').addEventListener('click',e=>{const t=out.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{e.target.textContent='Copied ✓';setTimeout(()=>e.target.textContent='Copy prompt',1800)}).catch(()=>{e.target.textContent='Select and copy'})});
 })();
 </script>
-  <!-- ── AI CORNER POLL ──────────────────────────── -->
-  <section class="ai-corner" id="ai-corner">
-    <div class="ai-corner-inner">
-      <div class="ai-corner-copy reveal">
-        <span class="section-label">The AI Corner</span>
-        <h2 class="section-title">Which AI do <em>you use?</em></h2>
-        <p>I run 3 businesses with AI every day, and I use both ChatGPT and Claude. Tell me yours. Results update live. Not sure which one is right for you? Read my honest <a href="/blog/claude-vs-chatgpt/">Claude vs ChatGPT</a> breakdown.</p>
-      </div>
-      <div class="poll-card" id="pollCard" data-poll="ai-2026">
-        <p class="poll-q">Which AI do you use the most?</p>
-        <div class="poll-opts">
-          <button type="button" class="poll-opt" data-choice="chatgpt"><i class="fill"></i><span>ChatGPT</span><span class="pct">0%</span></button>
-          <button type="button" class="poll-opt" data-choice="claude"><i class="fill"></i><span>Claude</span><span class="pct">0%</span></button>
-          <button type="button" class="poll-opt" data-choice="both"><i class="fill"></i><span>Both, depends on the job</span><span class="pct">0%</span></button>
-          <button type="button" class="poll-opt" data-choice="whats-claude"><i class="fill"></i><span>Wait, what's Claude?</span><span class="pct">0%</span></button>
-        </div>
-        <p class="poll-foot" id="pollFoot" aria-live="polite">Tap to vote. 1 vote per person.</p>
-      </div>
-    </div>
-  </section>
-
-
   <!-- ── QUOTE ───────────────────────────────────── -->
 
 
@@ -2986,33 +2994,6 @@
     <!-- Beehiiv form is placed here by /haven-signup.js -->
     <div class="newsletter-form-embed reveal" id="beehiivForm" data-haven-signup style="max-width:520px;margin:0 auto;min-height:60px;"></div>
     <p class="newsletter-note" id="newsletterNote">Free · No spam · Unsubscribe anytime</p>
-  </section>
-
-  <!-- ── ALL BLOG POSTS ──────────────────────────── -->
-  <section class="blog-section" id="all-posts">
-    <div class="blog-header reveal">
-      <div>
-        <span class="section-label">The Blog</span>
-        <h2 class="section-title">The real <em>playbook.</em></h2>
-      </div>
-      <div class="lh-search" id="lhSearch" role="search">
-        <svg class="lh-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
-        <input type="search" id="lhSearchInput" placeholder="Search the blog" aria-label="Search the blog" autocomplete="off">
-        <div class="lh-search-results" id="lhSearchResults" role="listbox" hidden></div>
-      </div>
-    </div>
-
-    <div class="blog-cats reveal" id="blogCats">
-      <button class="cat-btn active">All Posts</button>
-    </div>
-
-    <!-- Filterable posts grid -->
-    <div id="allPostsGrid" class="all-posts-grid reveal">
-
-      <!-- posts load from blog-posts.json -->
-      <div class="carousel-track" id="carouselTrack" style="display:none"></div>
-    </div>
-
   </section>
 
   <!-- ── QUOTE 2 ─────────────────────────────────── -->
@@ -3660,7 +3641,7 @@ const name=document.getElementById('name'),shine=document.getElementById('shine'
 const letters=[];
 const HEART='<svg viewBox="0 0 24 22"><path d="M12 21.3 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.3z" fill="currentColor"/></svg>';
 [...'Lisa Haven'].forEach((ch,i)=>{
-  const mk=()=>{const s=document.createElement('span');if(ch===' '){s.className='sp'}else{s.className='l';s.textContent=ch}return s};
+  const mk=()=>{const s=document.createElement('span');if(ch===' '){s.className='sp'}else{s.className=i>4?'l hv':'l';s.textContent=ch}return s};
   shine.appendChild(mk());
   const s=mk();name.appendChild(s);if(ch===' ')return;
   s.style.animationDelay=(0.15+i*0.11)+'s';
@@ -3669,6 +3650,12 @@ const HEART='<svg viewBox="0 0 24 22"><path d="M12 21.3 10.6 20C5.4 15.4 2 12.3 
 const heart=document.createElement('span');heart.className='heart';heart.innerHTML=HEART;heart.style.animationDelay='1.45s';
 heart.addEventListener('animationend',e=>{if(e.animationName==='hpop')heart.classList.add('landed')});
 name.appendChild(heart);const hs=document.createElement('span');hs.className='heart';shine.appendChild(hs);
+/* Haven: soft rose gradient that shimmers, like the footer */
+(function(){const hv=[...name.querySelectorAll('.hv')];let W=0,x0=0;
+  function measure(){if(!hv.length)return;x0=hv[0].offsetLeft;const last=hv[hv.length-1];W=last.offsetLeft+last.offsetWidth-x0;hv.forEach(h=>{h.style.backgroundSize=(W*2)+'px 100%'})}
+  measure();(document.fonts&&document.fonts.ready||Promise.resolve()).then(measure);addEventListener('resize',measure);
+  function tick(ts){const ph=(1-Math.cos(ts/6000*Math.PI*2))/2;hv.forEach(h=>{h.style.backgroundPosition=(-(h.offsetLeft-x0)-ph*W)+'px 0'});requestAnimationFrame(tick)}
+  requestAnimationFrame(tick)})();
 const rand=(a,b)=>a+Math.random()*(b-a);
 const tag=document.querySelector('.tag'),cue=document.querySelector('.scroll-cue');
 let introDone=false;setTimeout(()=>{[tag,cue].forEach(x=>{x.style.animation='none';x.style.opacity=1});introDone=true},3800);
@@ -3908,13 +3895,7 @@ function setup(){
   for(let i=0;i<cd.length;i++){cd[i]=(Math.random()*2-1)*.012;if(Math.random()<.0006)cd[i]+=(Math.random()*2-1)*.5}
   crackleSrc=ac.createBufferSource();crackleSrc.buffer=cb;crackleSrc.loop=true;
   const cf=ac.createBiquadFilter();cf.type='bandpass';cf.frequency.value=2500;cf.Q.value=.6;
-  const cg=ac.createGain();cg.gain.value=.35;crackleSrc.connect(cf);cf.connect(cg);cg.connect(master);crackleSrc.start();
-  /* soft rain on the window */
-  const rb=ac.createBuffer(2,ac.sampleRate*6,ac.sampleRate);
-  for(let c=0;c<2;c++){const d=rb.getChannelData(c);let b=0;for(let i=0;i<d.length;i++){b=b*.985+(Math.random()*2-1)*.06;d[i]=b*.9+(Math.random()*2-1)*.012;if(Math.random()<.0009)d[i]+=(Math.random()*2-1)*.18}}
-  const rain=ac.createBufferSource();rain.buffer=rb;rain.loop=true;
-  const rf=ac.createBiquadFilter();rf.type='bandpass';rf.frequency.value=1400;rf.Q.value=.4;
-  const rg=ac.createGain();rg.gain.value=.55;rain.connect(rf);rf.connect(rg);rg.connect(master);rain.start();
+  const cg=ac.createGain();cg.gain.value=.16;crackleSrc.connect(cf);cf.connect(cg);cg.connect(master);crackleSrc.start();
   /* tape wobble on the keys */
   wob=ac.createOscillator();wob.frequency.value=.35;wobG=ac.createGain();wobG.gain.value=6;wob.connect(wobG);wob.start();
 }
@@ -3929,11 +3910,18 @@ function keys(t,notes){ /* mellow electric piano */
 function bass(t,n,d){const o=ac.createOscillator(),g=ac.createGain(),f=ac.createBiquadFilter();o.type='triangle';o.frequency.value=N(n);f.type='lowpass';f.frequency.value=380;
   g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.32,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(f);f.connect(g);out(g,0);o.start(t);o.stop(t+d+.05)}
 function kick(t){const o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(110,t);o.frequency.exponentialRampToValueAtTime(42,t+.14);
-  g.gain.setValueAtTime(.34,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g);out(g,0);o.start(t);o.stop(t+.35)}
+  g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g);out(g,0);o.start(t);o.stop(t+.35)}
 function hit(t,type){const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=noise;
-  if(type==='snare'){f.type='bandpass';f.frequency.value=1300;f.Q.value=.9;g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.2)}
-  else{f.type='highpass';f.frequency.value=6500;g.gain.setValueAtTime(type==='hatAcc'?.022:.012,t);g.gain.exponentialRampToValueAtTime(.001,t+.05)}
+  if(type==='snare'){f.type='bandpass';f.frequency.value=1800;f.Q.value=.5;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.035,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+.28)}
+  else{f.type='highpass';f.frequency.value=6500;g.gain.setValueAtTime(type==='hatAcc'?.012:.006,t);g.gain.exponentialRampToValueAtTime(.001,t+.05)}
   s.connect(f);f.connect(g);out(g,type==='snare'?.4:0);s.start(t);s.stop(t+.25)}
+/* soft jazzy melody, like a muted vibraphone */
+const MEL=[[[0,76],[3,74],[6,72],[10,69]],[[2,71],[6,74],[8,76],[12,74]],[[0,74],[4,71],[8,67],[14,71]],[[2,70],[6,69],[10,67],[12,64]]];
+function vibe(t,n,d){const g=ac.createGain(),o=ac.createOscillator(),o2=ac.createOscillator(),f=ac.createBiquadFilter();
+  o.type='sine';o2.type='sine';o.frequency.value=N(n);o2.frequency.value=N(n+12);const g2=ac.createGain();g2.gain.value=.18;
+  f.type='lowpass';f.frequency.value=1800;o.connect(f);o2.connect(g2);g2.connect(f);f.connect(g);
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+d);
+  out(g,.7);o.start(t);o2.start(t);o.stop(t+d+.05);o2.stop(t+d+.05)}
 function schedule(){
   while(nextT<ac.currentTime+.15){
     const s=step%64,bar=Math.floor(s/16),b=s%16,sw=(b%2)?S16*.22:0,t=nextT+sw;
@@ -3942,7 +3930,8 @@ function schedule(){
     if(b===0)bass(t,BASS[bar],1.1);
     if(b===7)bass(t,BASS[bar]+7,.4);
     if(b===10)bass(t,BASS[bar],.9);
-    if(b===0||b===7||b===10)kick(t);
+    if(step%128>=64)MEL[bar].forEach(([at,n])=>{if(at===b)vibe(t,n,1.6)});
+    if(b===0||b===10)kick(t);
     if(b===4||b===12)hit(t,'snare');
     if(b%2===0)hit(t,b%4===2?'hatAcc':'hat');
     nextT+=S16;step++;
