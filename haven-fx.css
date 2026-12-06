@@ -112,9 +112,3 @@ footer .fs-name em { font-style: italic; background: linear-gradient(90deg, #C47
   footer .footer-copy { font-size: 10px !important; white-space: nowrap; }
   html body footer .footer-tagline { font-size: 14px !important; text-align: left !important; margin: 0 !important; }
 }
-
-/* Bottom bar (signature + copyright) in black, links area stays cream */
-html body footer .footer-bottom { background: #080808 !important; border-top: 0 !important; }
-html body footer .footer-bottom .fs-name { color: #ffffff !important; }
-html body footer .footer-bottom .footer-copy { color: rgba(255,255,255,0.6) !important; }
-html body footer .footer-bottom .footer-tagline { color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; }
