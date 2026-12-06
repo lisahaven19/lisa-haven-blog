@@ -2168,6 +2168,8 @@
   .nx-about .why{margin-top:28px;font-family:"Playfair Display",serif;font-style:italic;font-size:20px;line-height:1.5;color:var(--ink);border-top:1px solid var(--rule);padding-top:16px;max-width:none}
   .nx-about .why b{color:var(--rose-text);font-weight:600}
   .nx-about .pol2 .cap{border-top:3px double var(--ink);margin-top:10px;padding:12px 6px 16px;font-family:"Playfair Display",serif;font-style:italic;font-size:19px}
+  .nx-about .pol2 .dl{border-bottom:0!important;padding-bottom:4px}
+  .nx-about .pol2 .cap{border-top:0!important;padding-bottom:26px!important}
   
   .nx-about h2{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(44px,5.6vw,88px);line-height:1.02}
   .nx-about h2 em{font-weight:600;color:var(--rose-text)}
@@ -2191,7 +2193,9 @@
   @media (max-width:760px){.nx-about .cols{grid-template-columns:1fr;gap:40px}.nx-about .photos{height:118vw}}
   .gather{height:560vh;position:relative}
   .shut{position:absolute;inset:0;z-index:6;pointer-events:none}
-  .shut{perspective:1000px}
+  .shut{perspective:1000px;background:#0b0b0b}
+  .shut svg,.shut .lbl{display:none!important}
+  .shut video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
   .shut svg{width:100%;height:100%;display:block;will-change:transform;transform-origin:50% 50%;overflow:visible}
   .shut .lbl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;z-index:2;text-shadow:0 2px 12px rgba(0,0,0,.6);text-align:center;font-size:12px;letter-spacing:.42em;text-transform:uppercase;font-weight:600;white-space:nowrap}
   .shut .lbl b{display:block;margin-top:14px;font-family:"Playfair Display",serif;font-weight:900;letter-spacing:.02em;text-transform:none;font-size:clamp(40px,5vw,78px);line-height:1}
@@ -2477,7 +2481,7 @@
       </div>
     </div>
     <div class="paper" id="paper"></div>
-    <div class="shut" id="shut"><svg id="lensSvg" viewBox="-100 -100 200 200" preserveAspectRatio="xMidYMid slice">
+    <div class="shut" id="shut"><video id="lensVid" poster="images/uploads/lens-tunnel.jpg" muted playsinline preload="auto" aria-hidden="true"><source src="images/uploads/lens-tunnel.webm" type="video/webm"><source src="images/uploads/lens-tunnel.mp4" type="video/mp4"></video><svg id="lensSvg" viewBox="-100 -100 200 200" preserveAspectRatio="xMidYMid slice">
       <defs>
         <clipPath id="hole"><circle r="47"/></clipPath>
         <radialGradient id="body" r="1" cx="0" cy="0" gradientUnits="userSpaceOnUse" gradientTransform="scale(140)"><stop offset=".3" stop-color="#1c1c1c"/><stop offset="1" stop-color="#050505"/></radialGradient>
@@ -3415,13 +3419,10 @@ function frame(){
     pileSpot=wide?pileSpotD:pileSpotM;
     const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight;
     const P0=clamp(-r.top/total),tp=clamp(P0/0.34),p=clamp((P0-0.25)/0.75),e=ease(clamp(p/0.4)),v=clamp((p-0.8)/0.2);
-    { /* a 3D camera lens: it tilts toward you, the iris opens, and you fly through it */
-      const op=outE(clamp((tp-0.1)/0.5)),rad=op*50,spin=op*1.25;iris(rad,spin);
-      const fly=clamp((tp-0.55)/0.45),S=1+fly*fly*9,now=performance.now();
-      const sv=document.getElementById('lensSvg'),sh=document.getElementById('shut');
-      sv.style.transform=`rotateX(${(1-op)*18+Math.sin(now*.0007)*2*(1-fly)}deg) rotateY(${(1-op)*-14+Math.cos(now*.0006)*2*(1-fly)}deg) scale(${(1.15+0.1*op)*S})`;
-      sh.style.opacity=fly>=0.98?0:1;sh.style.visibility=fly>=0.98?'hidden':'visible';
-      shutLbl.style.opacity=1-clamp(op*2.5);shutLbl.style.transform=`translate(-50%,-50%) scale(${1+op*0.3})`;
+    { /* a real lens video: scroll opens the shutter and flies you through the tunnel */
+      const lv=document.getElementById('lensVid'),sh=document.getElementById('shut');
+      if(lv&&lv.duration){const t=Math.min(lv.duration-0.05,clamp(tp/0.88)*lv.duration);if(Math.abs(lv.currentTime-t)>0.03)lv.currentTime=t;}
+      const fo=clamp((tp-0.86)/0.14);sh.style.opacity=1-fo;sh.style.visibility=fo>=0.99?'hidden':'visible';
       paper.style.display='none';
     }
     const W=stage.clientWidth,H=stage.clientHeight;
@@ -3446,6 +3447,7 @@ function frame(){
     intro.style.transform='none';intro.style.opacity=1;hwEls.forEach(w=>{w.style.opacity=1;w.style.filter='';w.style.transform='none'});hshine.classList.add('go');hshine.style.opacity=1;rests.forEach(el=>{el.style.opacity=1;el.style.transform='none'});bar.style.transform='scaleX(1)';
   }
   requestAnimationFrame(frame);
+{const lv=document.getElementById('lensVid');if(lv){const wake=()=>{lv.play().then(()=>lv.pause()).catch(()=>{});removeEventListener('touchstart',wake);removeEventListener('scroll',wake)};addEventListener('touchstart',wake,{passive:true});addEventListener('scroll',wake,{passive:true});}}
 }
 requestAnimationFrame(frame);
 
