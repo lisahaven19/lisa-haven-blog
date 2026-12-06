@@ -2118,6 +2118,25 @@
   .card h3{margin-top:14px!important}
   .card .ex{margin-top:14px!important}
   .card .ftl{margin-top:26px!important;padding-top:18px!important}
+  /* phones: Hi, I'm Lisa first, then photos, then the girls */
+  @media (max-width:900px){
+    .nx-about .cols{display:flex!important;flex-direction:column!important}
+    .nx-about .duo,.nx-about .txt{display:contents!important}
+    .nx-about .txt>*{order:6}
+    .nx-about .txt>h2{order:1}.nx-about .txt>.kicker{order:2}.nx-about .txt>.lead{order:3}
+    .nx-about .photos{order:4;position:relative!important;width:100%;margin:26px 0 0}
+    .nx-about .why{order:5;margin-top:28px!important;margin-bottom:28px!important}
+  }
+  /* phones: 2 stories side by side */
+  @media (max-width:640px){
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;padding:0 2px}
+    .card .ph{aspect-ratio:4/5}
+    .card .body{padding:14px 12px 14px!important}
+    .card .nx-cat,.card .cat{flex-direction:column!important;align-items:flex-start!important;gap:5px!important;font-size:8.5px!important;letter-spacing:.12em!important}
+    .card h3{font-size:15px!important;line-height:1.22!important;margin-top:9px!important}
+    .card p{display:none!important}
+    .card .ftl{margin-top:12px!important;padding-top:10px!important;font-size:11px!important}
+  }
   .nx-graphs{grid-template-columns:1fr!important;gap:22px!important;margin-top:30px!important}
   .gcard{padding:28px 30px 26px!important}
   .gcard h4{margin:0 0 40px!important}
