@@ -2068,7 +2068,8 @@
     }
       .hero-body a.hero-brand-link { color: inherit; text-decoration: underline; text-decoration-color: #C47E8A; text-underline-offset: 3px; }
     .hero-body a.hero-brand-link:hover { color: #C47E8A; }
-  </style>
+    .marquee-track{will-change:transform;backface-visibility:hidden;transform:translateZ(0)} .marquee-wrap{contain:paint} /*nx-mq-smooth*/
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
 <script>
@@ -2124,7 +2125,7 @@
   @keyframes trSheen{to{transform:translateX(300%)}}
 
   /* speckled paper texture, only behind Latest Stories */
-  .gather .stage,.grid-wrap{background-color:#EFE9E1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3  0 0 0 0 .25  0 0 0 0 .2  0 0 0 .1 0'/%3E%3C/filter%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='1' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25  0 0 0 0 .2  0 0 0 0 .17  0 0 0 9 -6.2'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23a)'/%3E%3Crect width='260' height='260' filter='url(%23b)' opacity='.35'/%3E%3C/svg%3E");background-size:260px 260px}
+  .gather .stage,.grid-wrap{background-color:#F2EDE6;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55  0 0 0 0 .48  0 0 0 0 .42  0 0 0 .055 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23a)'/%3E%3C/svg%3E");background-size:220px 220px}
   .grid-head{border:0!important;padding:0!important}
 
 
@@ -2230,7 +2231,7 @@
   .nx-about li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #cfc8bd;font-size:15px}
   .nx-about li b{font-family:"Playfair Display",serif;font-size:19px}
   @media (max-width:760px){.nx-about .cols{grid-template-columns:1fr;gap:40px}.nx-about .photos{height:118vw}}
-  .gather{height:760vh;position:relative}
+  .gather{height:560vh;position:relative}
   .shut{position:absolute;inset:0;z-index:6;pointer-events:none}
   .shut{perspective:1000px;background:#0b0b0b}
   .shut svg,.shut .lbl{display:none!important}
@@ -3440,13 +3441,13 @@ function frame(){
   if(true){
     pileSpot=wide?pileSpotD:pileSpotM;
     const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight;
-    const lead=innerHeight*1.6,P0raw=clamp((lead-r.top)/(total+lead));window.__gp=(window.__gp==null?P0raw:window.__gp+(P0raw-window.__gp)*0.06);if(Math.abs(P0raw-window.__gp)<0.0005)window.__gp=P0raw;const P0=window.__gp,p=P0,e=ease(clamp(p/0.36)),v=clamp((p-0.5)/0.48);
+    const lead=innerHeight*2.2,P0raw=clamp((lead-r.top)/(total+lead));window.__gp=(window.__gp==null?P0raw:window.__gp+(P0raw-window.__gp)*0.14);if(Math.abs(P0raw-window.__gp)<0.0005)window.__gp=P0raw;const P0=window.__gp,p=P0,e=ease(clamp(p/0.24)),v=clamp((p-0.27)/0.66);
     paper.style.display='none';
     const W=stage.clientWidth,H=stage.clientHeight;
     pols.forEach((el,i)=>{
       const s=scatter[i],k=pileSpot[i],w=el.offsetWidth,h=el.offsetHeight;
       const x=k[0]/100*W-w/2,y=k[1]/100*H-h/2,rot=k[2];
-      const vi=ease(clamp(v*1.2-i*0.02)),now=performance.now(),hold=clamp((p-0.3)/0.08),drift=(p-0.36)*H*0.12*((i%3)-1),
+      const vi=clamp(v*1.15-i*0.025),now=performance.now(),hold=clamp((p-0.12)/0.08),drift=(p-0.2)*H*0.12*((i%3)-1),
         fl=Math.sin(now*.0011+i*.9)*7*hold,fr=Math.sin(now*.0009+i*1.3)*1.6*hold,fan=(i-4)*hold*6*(0.5+0.5*Math.sin(now*.0006));/* posts vanish one by one */
       const so=i*2.39996+1.1,ein=1-outE(clamp(e*1.15-i*0.015)),sc=vi+ein,dx=Math.cos(so)*sc*W*0.75,dy=Math.sin(so)*sc*H*0.8;/* they fly in from every direction and scatter back out the same way */
       el.style.transform=`translate(${x+fan+dx}px,${y+fl+dy+drift}px) rotate(${rot+fr+fan*.25+sc*(i%2?40:-40)}deg) scale(${1.08+sc*0.25})`;
