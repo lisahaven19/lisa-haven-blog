@@ -2256,7 +2256,7 @@
   .nx-about li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #cfc8bd;font-size:15px}
   .nx-about li b{font-family:"Playfair Display",serif;font-size:19px}
   @media (max-width:760px){.nx-about .cols{grid-template-columns:1fr;gap:40px}.nx-about .photos{height:118vw}}
-  .gather{height:560vh;position:relative}
+  .gather{height:460vh;position:relative}
   .shut{position:absolute;inset:0;z-index:6;pointer-events:none}
   .shut{perspective:1000px;background:#0b0b0b}
   .shut svg,.shut .lbl{display:none!important}
@@ -3465,7 +3465,7 @@ function frame(){
   if(true){
     pileSpot=wide?pileSpotD:pileSpotM;
     const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight;
-    const lead=innerHeight*1.0,P0raw=clamp((lead-r.top)/(total+lead));window.__gp=(window.__gp==null?P0raw:window.__gp+(P0raw-window.__gp)*0.14);if(Math.abs(P0raw-window.__gp)<0.0005)window.__gp=P0raw;const P0=window.__gp,p=P0,e=ease(clamp(p/0.36)),v=clamp((p-0.36)/0.56);
+    const lead=innerHeight*1.0,P0raw=clamp((lead-r.top)/(total+lead));window.__gp=(window.__gp==null?P0raw:window.__gp+(P0raw-window.__gp)*0.14);if(Math.abs(P0raw-window.__gp)<0.0005)window.__gp=P0raw;const P0=window.__gp,p=P0,e=ease(clamp(p/0.36)),v=clamp((p-0.42)/0.44);
     paper.style.display='none';
     const W=stage.clientWidth,H=stage.clientHeight;
     pols.forEach((el,i)=>{
@@ -3475,7 +3475,7 @@ function frame(){
         fl=Math.sin(now*.0011+i*.9)*7*hold,fr=Math.sin(now*.0009+i*1.3)*1.6*hold,fan=(i-4)*hold*6*(0.5+0.5*Math.sin(now*.0006));/* posts vanish one by one */
       const so=i*2.39996+1.1,ein=1-outE(clamp(e*1.15-i*0.015)),sc=vi+ein,dx=Math.cos(so)*sc*W*0.75,dy=Math.sin(so)*sc*H*0.8;/* they fly in from every direction and scatter back out the same way */
       el.style.transform=`translate(${x+fan+dx}px,${y+fl+dy+drift}px) rotate(${rot+fr+fan*.25+sc*(i%2?40:-40)}deg) scale(${1.08+sc*0.25})`;
-      el.style.opacity=(1-ein*0.55)*(1-vi*0.55)*(1-clamp((p-0.86)/0.12));
+      el.style.opacity=(1-ein*0.55)*(1-vi*0.55)*(1-clamp((p-0.84)/0.12));
     });
     intro.style.transform=`translateY(calc(-50% - ${clamp((p-0.9)/0.1)*H*0.2}px))`;intro.style.opacity=Math.min(clamp((p-0.08)/0.08),1-clamp((p-0.9)/0.1));
     bar.style.transform=`scaleX(${outE(clamp((p-0.18)/0.12))})`;
