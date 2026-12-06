@@ -2114,6 +2114,20 @@
   .card .nx-cat>span:first-child,.card .cat>span:first-child{color:#111;letter-spacing:.2em}
   .card .dt{font-size:13px;letter-spacing:0!important;text-transform:none;color:#8a8079!important;font-weight:400}
   .card h3 em{font-style:italic;font-weight:500}
+
+  .card .body{padding:30px 32px 28px!important}
+  .card h3{margin-top:14px!important}
+  .card .ex{margin-top:14px!important}
+  .card .ftl{margin-top:26px!important;padding-top:18px!important}
+  .nx-graphs{grid-template-columns:1fr!important;gap:22px!important;margin-top:30px!important}
+  .gcard{padding:28px 30px 26px!important}
+  .gcard h4{margin:0 0 40px!important}
+  .gbars{height:150px!important;gap:12px!important}
+  .gbars i b{top:-22px!important;font-size:12px!important}
+  .gbars i.last::after{top:-44px!important}
+  .glab{gap:12px!important;margin-top:10px!important}
+  .gcat{gap:14px 16px!important;font-size:14px!important}
+  .gcat .tr{height:10px!important}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
@@ -2198,7 +2212,10 @@
 
   :root{--rose-text:#a35f6d;--paper-bg:#F2EDE6;--ink:#0A0A0A;--paper:#FFFFFF;--rule:#0A0A0A;--muted:#5b5752}
   @media (prefers-reduced-motion:reduce){.nx-scope *,.nx-scope *::before,.nx-scope *::after{animation:none!important;transition:none!important}}
-  .nx-hero{height:560vh;position:relative}
+  .nx-hero{height:210vh;position:relative}
+  .nx-reel{height:520vh;position:relative;background:#0a0a0a}
+  .reel-stage{position:sticky;top:0;height:100vh;overflow:hidden}
+  .nx-reel .lines .ey{color:#fff}
 .hero-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 6vw 30px}
   .lede{position:relative;z-index:2;text-align:center}
   #sky{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
@@ -2441,42 +2458,13 @@
       </div>
     </div>
     <div class="tag"><div class="t1">My life, my businesses, and the AI that helps me run it all</div><div class="t2">Faith first. Mom of 3. Founder, CEO and Blogger.</div><div class="t3">☀ Boca Raton ☀</div></div>
-    <div class="meet" id="meetWrap">
-      <div class="lines" id="lines"><div class="ey">✦ Meet Lisa</div></div>
-      <div class="stack" id="stack"></div>
-      <div class="flash" id="flash"></div>
-    </div>
     <div class="scroll-cue">Scroll ↓</div>
   </div>
 </section>
 
 
 
-<section class="nx-about" id="nx-about">
-  <div class="head"><span>✦ About Lisa</span><span>3x Founder · Mom · Florida</span></div>
-  <div class="cols">
-    <div class="duo">
-      <div class="photos">
-        <div class="pol2 p-me"><div class="dl"><span>Lisa Haven ♥</span><span>The Founder</span></div><div class="ph tall"><img src="/images/uploads/lisa-photo.jpg" alt="Lisa Haven"></div><div class="cap">Lisa Haven</div></div>
-        <div class="pol2 p-kids"><div class="dl"><span>Lisa Haven ♥</span><span>My Why</span></div><div class="ph tall"><img src="/images/uploads/family-photo.jpg" alt="Valentina, Mili, Scarlett, and Lucky"></div><div class="cap">Valentina, Mili, Scarlett &amp; Lucky</div></div>
-      </div>
-      <p class="why">Every decision I make starts with 3 names: <b>Valentina, Mili, and Scarlett.</b> My daughters are my biggest purpose, the reason behind every business, every early morning, every leap of faith.</p>
-    </div>
-    <div class="txt">
-      <h2>Hi, I'm <em>Lisa.</em></h2>
-      <p class="kicker">Three businesses. Three daughters. One relentless vision. Building something extraordinary, on my own terms.</p>
-      <p class="lead">I'm a 41-year-old Brazilian founder, a mother of 3, and a serial entrepreneur based in Florida. I spent 8 years as a professional photographer before building 3 brands at the intersection of technology, beauty, and women's empowerment.</p>
-      <ul>
-        <li><a href="https://www.vixaapp.ai" target="_blank" rel="noopener"><b>VIXA</b></a><span>An artificial intelligence dating clarity app</span></li>
-        <li><a href="https://www.lumaprompt.ai" target="_blank" rel="noopener"><b>LUMAPROMPT.AI</b></a><span>A prompt generator plus a human-written prompt library, built for women</span></li>
-        <li><a href="https://www.havenly.co" target="_blank" rel="noopener"><b>HAVENLY</b></a><span>A Gen Z makeup remover wipe with its eyes on Sephora shelves <em class="dream">(hey, a girl can dream ✨)</em></span></li>
-      </ul>
-      <p>This blog is where I share the real journey: building 3 brands while raising my 3 daughters, using artificial intelligence every day to work smarter (tips included), closet pieces up for resale, and the places I travel, with itineraries worth saving. No filter. No apologies.</p>
-      <div class="stats" id="nxStats"><div><b data-to="3">3</b><span>Businesses</span></div><div><b data-to="3">3</b><span>Daughters</span></div><div><b data-k="posts" data-to="0">0</b><span>Posts</span></div><div><b><span class="inf">∞</span></b><span>Drive</span></div></div><div class="nx-graphs" id="nxGraphs"></div>
-      <div class="links"><a class="btn-primary" href="/blog">Read the Blog</a><a class="btn-ghost" href="#founder">My Story</a></div>
-    </div>
-  </div>
-</section>
+
 </div>
 
   <!-- ── MARQUEE ─────────────────────────────────── -->
@@ -2668,6 +2656,49 @@
   .lm-copy{padding:10px 18px;border-radius:999px;border:1px solid #141414;background:#fff;font:500 13px Roboto,Inter,sans-serif;cursor:pointer}
   .lm-cta{padding:10px 18px;border-radius:999px;background:#fae1a5;color:#974c24;text-decoration:none;font:500 13px Roboto,Inter,sans-serif}
   .lm-sign{font:400 12px Roboto,Inter,sans-serif;color:#8a857d;margin-top:18px}
+
+  .tk-opts{display:block!important;border-bottom:1px solid #d6ccc0}
+  .tk-opt{display:flex!important;align-items:center;gap:22px;width:100%;background:transparent!important;border:0!important;border-top:1px solid #d6ccc0!important;padding:22px 8px!important;font-family:"Playfair Display",serif!important;font-size:clamp(19px,1.9vw,24px)!important;font-weight:600!important;color:#0a0a0a;box-shadow:none!important;transform:none;position:relative;overflow:hidden;transition:padding .45s cubic-bezier(.2,.8,.2,1),color .3s!important}
+  .tk-opt::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a0a0a,#3a1a24 65%,#c47e8a);transform:scaleX(0);transform-origin:left;transition:transform .55s cubic-bezier(.2,.8,.2,1);z-index:0}
+  .tk-opt>*{position:relative;z-index:1}
+  .tk-opt .n{font:600 11px/1 Inter,sans-serif;letter-spacing:.2em;color:#a35f6d;min-width:26px}
+  .tk-opt .t{flex:1;text-align:left}
+  .tk-opt .ar{font-family:Inter,sans-serif;font-weight:400;font-size:20px;transition:transform .45s}
+  .tk-opt:hover{padding-left:26px!important;color:#fff}
+  .tk-opt:hover::before{transform:scaleX(1)}
+  .tk-opt:hover .n{color:#e0aab5}
+  .tk-opt:hover .ar{transform:translateX(-10px)}
+  .tk-panel#tk-finder{background:#fff!important;border:1px solid #ebe4da}
+
+  .tk-panel#tk-calc{background:#fff!important;border:1px solid #ebe4da}
+  .tk-calc{gap:56px!important;align-items:stretch!important}
+  .tk-field{margin-bottom:34px!important}
+  .tk-field label{align-items:baseline;font-size:11px!important;letter-spacing:.22em!important;color:#6b635c!important;margin-bottom:16px!important}
+  .tk-field label b{font-style:italic;font-weight:500!important;font-size:30px!important;color:#0a0a0a!important}
+  .tk-range{height:2px!important;background:linear-gradient(90deg,#0a0a0a,#c47e8a) 0/var(--pct,25%) 100% no-repeat,#e6ded4!important;border-radius:2px}
+  .tk-range::-webkit-slider-thumb{width:16px!important;height:16px!important;border:0!important;background:#0a0a0a!important;box-shadow:0 0 0 6px rgba(196,126,138,.18)!important;transition:box-shadow .3s}
+  .tk-range::-webkit-slider-thumb:hover{box-shadow:0 0 0 10px rgba(196,126,138,.22)!important}
+  .tk-range::-moz-range-thumb{width:16px;height:16px;border:0;background:#0a0a0a;box-shadow:0 0 0 6px rgba(196,126,138,.18)}
+  .tk-seg{gap:26px!important;border-bottom:1px solid #e6ded4}
+  .tk-seg button{flex:0 0 auto!important;min-width:0!important;border:0!important;background:none!important;color:#8a8079!important;padding:6px 0 14px!important;font:italic 500 19px "Playfair Display",serif!important;position:relative}
+  .tk-seg button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,#0a0a0a,#c47e8a);transform:scaleX(0);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  .tk-seg button.on{color:#0a0a0a!important}.tk-seg button.on::after{transform:scaleX(1)}
+  .tk-out{position:relative;overflow:hidden;padding:clamp(28px,3.4vw,46px)!important;background:#0a0a0a!important}
+  .tk-out::before{content:"";position:absolute;width:420px;height:420px;right:-160px;top:-180px;background:radial-gradient(circle,rgba(196,126,138,.35),transparent 65%);pointer-events:none}
+  .tk-out>*{position:relative}
+  .tk-out .v{font-size:clamp(64px,7vw,104px)!important;letter-spacing:-.02em;margin:14px 0 6px!important}
+  .tk-out .v small{font-style:italic;font-weight:500;font-size:.38em;letter-spacing:0;margin-left:10px;color:#e0aab5}
+  .tk-bars{display:block!important;height:auto!important;margin:22px 0 26px!important}
+  .tk-cmp{margin-bottom:14px}
+  .tk-cmp .l{display:flex;justify-content:space-between;font:500 11px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:8px}
+  .tk-cmp .tr{height:4px;background:rgba(255,255,255,.1);border-radius:4px;overflow:hidden}
+  .tk-cmp .tr i{display:block;height:100%;width:var(--w);border-radius:4px;transition:width .9s cubic-bezier(.2,.8,.2,1);background:rgba(255,255,255,.55)}
+  .tk-cmp.ai .tr i{background:linear-gradient(90deg,#e0aab5,#a35f6d)}
+  .tk-out .row{border-top:1px solid rgba(255,255,255,.14)!important;padding-top:22px!important}
+  .tk-out .row div b{font-size:36px!important}
+  .tk-out .tk-link.ghost{border:0!important;padding:14px 0 4px!important;border-bottom:1px solid #e0aab5!important;color:#fff!important}
+  .lm-visit{padding:9px 16px;border-radius:999px;background:#5130ec;color:#fff;text-decoration:none;font:500 13px Roboto,Inter,sans-serif;transition:transform .3s,box-shadow .3s}
+  .lm-visit:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(81,48,236,.25)}
 </style>
 <section class="tk" id="ai-tools">
   <div class="tk-in">
@@ -2696,7 +2727,7 @@
         </div>
         <div class="tk-out">
           <div class="k">Time back every year</div>
-          <div class="v"><span id="tkY">0</span> hours</div>
+          <div class="v"><span id="tkY">0</span><small>hours</small></div>
           <div class="tk-bars" id="tkBars"></div>
           <div class="row"><div><b id="tkW">0</b><span>hours back each week</span></div><div><b id="tkD">$0</b><span>worth of your time each year</span></div></div>
           <div class="note" id="tkN"></div>
@@ -2708,7 +2739,7 @@
 
     <div class="tk-panel" id="tk-luma" style="background:transparent;padding:0">
       <div class="lm">
-        <div class="lm-top"><div class="lm-mark"><span>Luma</span>Prompt</div><span class="lm-chip">Free mini version</span></div>
+        <div class="lm-top"><a class="lm-mark" href="https://www.lumaprompt.ai" target="_blank" rel="noopener" style="text-decoration:none"><span>Luma</span>Prompt</a><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><span class="lm-chip">Free mini version</span><a class="lm-visit" href="https://www.lumaprompt.ai" target="_blank" rel="noopener">Visit lumaprompt.ai →</a></div></div>
         <h3>The art of asking,<em>perfected for AI.</em></h3>
         <p class="lm-txt">LUMAPROMPT.AI is my prompt generator and library of prompts written by real human experts, made for women who expect more from AI. Better questions, better results. Try a mini version right here.</p>
         <div class="lm-form">
@@ -2751,7 +2782,7 @@
   const F=document.getElementById('tkF');let step=0,score={};
   function ask(){
     const [q,opts]=Q[step];
-    F.innerHTML=`<div class="tk-step">Question ${step+1} of ${Q.length}</div><div class="tk-bar"><i style="width:${step/Q.length*100}%"></i></div><div class="tk-q">${q}</div><div class="tk-opts">${opts.map((o,i)=>`<button class="tk-opt" data-i="${i}" style="animation-delay:${i*70}ms"><span>${o[0]}</span>${o[1]}</button>`).join('')}</div>`;
+    F.innerHTML=`<div class="tk-step">Question ${step+1} of ${Q.length}</div><div class="tk-bar"><i style="width:${step/Q.length*100}%"></i></div><div class="tk-q">${q}</div><div class="tk-opts">${opts.map((o,i)=>`<button class="tk-opt" data-i="${i}" style="animation-delay:${i*70}ms"><span class="n">0${i+1}</span><span class="t">${o[1]}</span><span class="ar">→</span></button>`).join('')}</div>`;
     requestAnimationFrame(()=>{const b=F.querySelector('.tk-bar i');if(b)b.style.width=((step)/Q.length*100)+'%'});
     F.querySelectorAll('.tk-opt').forEach(b=>b.addEventListener('click',()=>{
       const w=opts[+b.dataset.i][2];for(const k in w)score[k]=(score[k]||0)+w[k];
@@ -2766,7 +2797,7 @@
   ask();
   /* Savings calculator */
   const H=document.getElementById('tkH'),Rt=document.getElementById('tkR'),S=document.getElementById('tkS'),bars=document.getElementById('tkBars');
-  bars.innerHTML='<i></i><i></i><i></i><i></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i>';
+  bars.innerHTML='<div class="tk-cmp"><div class="l"><span>Busywork now</span><span id="tkB1"></span></div><div class="tr"><i id="tkI1"></i></div></div><div class="tk-cmp ai"><div class="l"><span>With AI</span><span id="tkB2"></span></div><div class="tr"><i id="tkI2"></i></div></div>';
   let share=.5,cur={y:0,w:0,d:0};
   const fmt=n=>Math.round(n).toLocaleString('en-US');
   function tween(id,from,to,pre){const el=document.getElementById(id),t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/700),v=from+(to-from)*(1-Math.pow(1-k,3));el.textContent=(pre||'')+fmt(v);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
@@ -2775,7 +2806,7 @@
     document.getElementById('tkHv').textContent=h;document.getElementById('tkRv').textContent='$'+r;
     tween('tkY',cur.y,y);tween('tkW',cur.w,w);tween('tkD',cur.d,d,'$');cur={y,w,d};
     const weeks=y/40;document.getElementById('tkN').textContent=weeks>=1?`That is about ${fmt(weeks)} full work week${weeks>=1.5?'s':''} back every year.`:'Every hour back counts.';
-    const bs=bars.querySelectorAll('i');bs.forEach((b,i)=>{const before=i<4;b.style.height=(before?100:Math.max(6,(1-share)*100))*(.72+((i%4)*.09))+'%'});
+    document.getElementById('tkI1').style.setProperty('--w',(h/40*100)+'%');document.getElementById('tkI2').style.setProperty('--w',Math.max(2,h*(1-share)/40*100)+'%');document.getElementById('tkB1').textContent=h+' hrs a week';document.getElementById('tkB2').textContent=Math.round(h*(1-share)*10)/10+' hrs a week';H.style.setProperty('--pct',((h-1)/39*100)+'%');Rt.style.setProperty('--pct',((r-10)/290*100)+'%');
   }
   [H,Rt].forEach(e=>e.addEventListener('input',calc));
   S.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{S.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));share=+b.dataset.v;calc()}));
@@ -2830,6 +2861,45 @@
       <img src="images/uploads/about-white.jpg" alt="Lisa Haven in a white cape dress" onerror="this.style.display='none'">
     </div>
   </section>
+<div class="nx-scope">
+<section class="nx-reel" id="nx-reel">
+  <div class="reel-stage">
+    <div class="meet" id="meetWrap">
+      <div class="lines" id="lines"><div class="ey">✦ Meet Lisa</div></div>
+      <div class="stack" id="stack"></div>
+      <div class="flash" id="flash"></div>
+    </div>
+  </div>
+</section>
+</div>
+<div class="nx-scope nx-white">
+<section class="nx-about" id="nx-about">
+  <div class="head"><span>✦ About Lisa</span><span>3x Founder · Mom · Florida</span></div>
+  <div class="cols">
+    <div class="duo">
+      <div class="photos">
+        <div class="pol2 p-me"><div class="dl"><span>Lisa Haven ♥</span><span>The Founder</span></div><div class="ph tall"><img src="/images/uploads/lisa-photo.jpg" alt="Lisa Haven"></div><div class="cap">Lisa Haven</div></div>
+        <div class="pol2 p-kids"><div class="dl"><span>Lisa Haven ♥</span><span>My Why</span></div><div class="ph tall"><img src="/images/uploads/family-photo.jpg" alt="Valentina, Mili, Scarlett, and Lucky"></div><div class="cap">Valentina, Mili, Scarlett &amp; Lucky</div></div>
+      </div>
+      <p class="why">Every decision I make starts with 3 names: <b>Valentina, Mili, and Scarlett.</b> My daughters are my biggest purpose, the reason behind every business, every early morning, every leap of faith.</p>
+    </div>
+    <div class="txt">
+      <h2>Hi, I'm <em>Lisa.</em></h2>
+      <p class="kicker">Three businesses. Three daughters. One relentless vision. Building something extraordinary, on my own terms.</p>
+      <p class="lead">I'm a 41-year-old Brazilian founder, a mother of 3, and a serial entrepreneur based in Florida. I spent 8 years as a professional photographer before building 3 brands at the intersection of technology, beauty, and women's empowerment.</p>
+      <ul>
+        <li><a href="https://www.vixaapp.ai" target="_blank" rel="noopener"><b>VIXA</b></a><span>An artificial intelligence dating clarity app</span></li>
+        <li><a href="https://www.lumaprompt.ai" target="_blank" rel="noopener"><b>LUMAPROMPT.AI</b></a><span>A prompt generator plus a human-written prompt library, built for women</span></li>
+        <li><a href="https://www.havenly.co" target="_blank" rel="noopener"><b>HAVENLY</b></a><span>A Gen Z makeup remover wipe with its eyes on Sephora shelves <em class="dream">(hey, a girl can dream ✨)</em></span></li>
+      </ul>
+      <p>This blog is where I share the real journey: building 3 brands while raising my 3 daughters, using artificial intelligence every day to work smarter (tips included), closet pieces up for resale, and the places I travel, with itineraries worth saving. No filter. No apologies.</p>
+      <div class="stats" id="nxStats"><div><b data-to="3">3</b><span>Businesses</span></div><div><b data-to="3">3</b><span>Daughters</span></div><div><b data-k="posts" data-to="0">0</b><span>Posts</span></div><div><b><span class="inf">∞</span></b><span>Drive</span></div></div><div class="nx-graphs" id="nxGraphs"></div>
+      <div class="links"><a class="btn-primary" href="/blog">Read the Blog</a><a class="btn-ghost" href="#founder">My Story</a></div>
+    </div>
+  </div>
+</section>
+</div>
+
 
   <!-- ── MEET THE FOUNDER ───────────────────────── -->
   <section class="founder" id="founder">
@@ -3678,19 +3748,20 @@ function frame(){
   drawSky(performance.now(),hp);
   if(!reduce){
     nameWrap.style.transform=`scale(${1-hp*0.12})`;
-    shine.style.opacity=1-clamp(hp*25);if(introDone){tag.style.opacity=1-clamp(hp*15-0.9);}tag.style.translate=`0 ${-clamp(hp*15-0.9)*30}px`;
+    shine.style.opacity=1-clamp(hp*6);if(introDone){tag.style.opacity=1-clamp(hp*4-0.6);}tag.style.translate=`0 ${-clamp(hp*4-0.6)*30}px`;
     [...letters,heart].forEach((l,i)=>{ if(!l.classList.contains('landed'))return;
-      const t=clamp(hp*11-i*0.11);/* even wave, left to right */
+      const t=clamp(hp*3.2-0.35-i*0.05);/* even wave, left to right */
       l.style.translate=`0 ${-t*46}px`;l.style.opacity=1-t;l.style.filter=t>0?`blur(${t*10}px)`:'';
       if(t>0.25&&!l._f){l._f=1;dissolve(l)} if(t<0.05)l._f=0;
     });
   }
   { /* photos float up into the air as the name fades */
     const BP=window.__bps||[],LN=window.__lns||[],mw=document.getElementById('meetWrap'),N=BP.length||1;
-    const s0=0.14,slot=(0.97-s0)/N;let fl=0;
-    mw.querySelector('.ey').style.opacity=clamp((hp-s0+0.02)/0.05);
+    const RL=document.getElementById('nx-reel'),rp=clamp(-RL.getBoundingClientRect().top/(RL.offsetHeight-innerHeight));
+    const s0=0.02,slot=(0.97-s0)/N;let fl=0;
+    mw.querySelector('.ey').style.opacity=clamp((rp+0.02)/0.05);
     BP.forEach((el,i)=>{ /* each photo rises big over the last one, out of a blur, with a soft camera flash */
-      const loc=(hp-s0-i*slot)/slot,inn=outE(clamp(loc/0.45)),nxt=clamp((hp-s0-(i+1)*slot)/slot/0.45);
+      const loc=(rp-s0-i*slot)/slot,inn=outE(clamp(loc/0.45)),nxt=clamp((rp-s0-(i+1)*slot)/slot/0.45);
       if(loc>0&&loc<0.22)fl=Math.max(fl,Math.sin(Math.PI*loc/0.22)*0.45);
       const last=i===N-1;
       el.style.opacity=clamp(loc*6)*(last?1:1-nxt*0.6);
@@ -3702,7 +3773,7 @@ function frame(){
       const w=LN[i];if(w){const a=clamp((loc-0.03)/0.09),o=last?0:clamp((loc-0.97)/0.03);
         w.style.opacity=a*(1-o);w.style.filter=a<1?`blur(${(1-a)*10}px)`:(o>0?`blur(${o*8}px)`:'');w.style.transform=`translateY(${(1-a)*30-o*30+Math.sin(performance.now()*.0015+i)*4}px)`;}
     });
-    const ni=Math.min(N,Math.max(1,Math.floor((hp-s0)/slot)+1)),nm=document.getElementById('num');if(nm){nm.textContent=String(ni).padStart(2,'0')+' / '+String(N).padStart(2,'0');nm.style.opacity=clamp((hp-s0)/0.05);}
+    const ni=Math.min(N,Math.max(1,Math.floor((rp-s0)/slot)+1)),nm=document.getElementById('num');if(nm){nm.textContent=String(ni).padStart(2,'0')+' / '+String(N).padStart(2,'0');nm.style.opacity=clamp((rp-s0)/0.05);}
     document.getElementById('flash').style.opacity=reduce?0:fl;
     if(introDone)cue.style.opacity=1-clamp(hp*20);
   }
