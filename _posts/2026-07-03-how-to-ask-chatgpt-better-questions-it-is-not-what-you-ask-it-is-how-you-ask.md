@@ -5,9 +5,9 @@ emoji: 🧠
 date: 2026-07-03T11:43:00.000-04:00
 updated: 2026-10-28T21:30:00.000-04:00
 readTime: 9 min read
-excerpt: "How to ask ChatGPT a question the right way: 5 simple steps, real before and after prompts from my 3 companies, and a cheat sheet you can copy."
+excerpt: "How to ask ChatGPT a question the right way: 5 simple steps, real before and after prompts from my 3 businesses, and a cheat sheet you can copy."
 seoTitle: "How to Ask ChatGPT a Question and Get a Great Answer"
-metaDescription: "How to ask ChatGPT a question and get a great answer: 5 simple steps, real before and after prompts from my 3 companies, and easy copy and paste examples."
+metaDescription: "How to ask ChatGPT a question and get a great answer: 5 simple steps, real before and after prompts from my 3 businesses, and easy copy and paste examples."
 image: /images/uploads/how-to-ask-chatgpt-a-question-cover.jpg
 draft: false
 ---
@@ -17,7 +17,7 @@ That answer was only as good as my question. A lazy question gets you the same 1
 
 Here is the short answer on **how to ask ChatGPT a question** and get a great answer: tell it who to be, give it your real situation, say exactly what you want back, set your limits, and let it ask you questions before it answers. That is it. 5 steps, about 30 extra seconds, and a completely different answer.
 
-I write my own posts, I use AI to perfect them, and I use AI to design everything for my 3 companies: VIXA, Havenly and LUMAPROMPT.AI. I ask ChatGPT and Claude questions all day long, usually in 10 minute pieces between being a mom of 3. Below is exactly how I do it, with real before and after examples you can copy.
+I write my own posts, I use AI to perfect them, and I use AI to design everything for my 3 businesses: VIXA, Havenly and LUMAPROMPT.AI. I ask ChatGPT and Claude questions all day long, usually in 10 minute pieces between being a mom of 3. Below is exactly how I do it, with real before and after examples you can copy.
 
 ## Why your ChatGPT answers feel generic
 
@@ -73,7 +73,7 @@ Before you answer, ask me any questions you need to give me the best answer.
 
 **Here is something surprising.** In a 2022 study by researchers from the University of Tokyo and Google, adding 1 short sentence to the end of a question, "Let's think step by step," raised an AI model's score on a set of math word problems from 17.7% to 78.7% ([read the study](https://arxiv.org/abs/2205.11916)). Today's ChatGPT is much smarter and often reasons on its own. But the lesson still holds: how you ask changes what you get.
 
-## Before and after: how I ask ChatGPT questions for my 3 companies
+## Before and after: how I ask ChatGPT questions for my 3 businesses
 
 These are real questions from my real work week. Look at the before, then copy the after.
 
@@ -126,7 +126,7 @@ Want 10 more fill in the blank questions like these for home and family? Grab my
 
 Here is my honest confession. These days I barely type my questions at all.
 
-I run 3 companies and raise 3 daughters, so I move fast. I jump from window to window and I just talk to AI out loud, like I would talk to a business partner. Both ChatGPT and Claude have voice options, and talking is often faster than typing.
+I run 3 businesses and raise 3 daughters, so I move fast. I jump from window to window and I just talk to AI out loud, like I would talk to a business partner. Both ChatGPT and Claude have voice options, and talking is often faster than typing.
 
 ![How to ask ChatGPT a question: a woman's hands typing on a laptop with a chat open, next to an iced latte, an open notebook with a gold pen and dusty rose flowers.](/images/uploads/how-to-ask-chatgpt-a-question-photo.jpg)
 

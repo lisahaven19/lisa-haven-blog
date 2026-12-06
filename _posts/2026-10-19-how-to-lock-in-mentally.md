@@ -14,7 +14,7 @@ My workday does not happen in one long block. It happens in pieces. Real work, t
 
 So here is how to lock in mentally, in short: **pick 1 goal, decide exactly when and where you will work on it, remove the 1 thing that pulls you away, and protect short focus blocks until they become a habit.** Locking in is a setup you build, and you can build it today.
 
-If you have seen "locked in" all over TikTok and Instagram lately, you are not imagining it. It is one of the biggest mindset phrases of the year. Google Trends shows searches for "locked in" staying high and kept rising from July into October. Here is how I actually do it as a founder and mother of 3 running 3 companies with AI, and how you can start today.
+If you have seen "locked in" all over TikTok and Instagram lately, you are not imagining it. It is one of the biggest mindset phrases of the year. Google Trends shows searches for "locked in" staying high and kept rising from July into October. Here is how I actually do it as a founder and mother of 3 running 3 businesses with AI, and how you can start today.
 
 ## What does "lock in" mean?
 
@@ -45,7 +45,7 @@ Not 5. One. Ask yourself: "If I only moved 1 thing forward before December 31, w
 
 There are about 73 days left in 2026 after today. That is roughly 10 weeks. Ten focused weeks is more than enough time to finish a big project, launch something small, or build a habit that carries into next year.
 
-Write the goal in 1 sentence and make it measurable. "Finish my product page and get 50 people on the waitlist" works. "Get my life together" does not. Wishing is not a plan, which is the part I wrote about in [the truth about manifesting 3 companies](https://lisahaven.co/blog/i-manifested-three-companies-heres-the-part-the-law-of-attraction-crowd-wont-tell-you/).
+Write the goal in 1 sentence and make it measurable. "Finish my product page and get 50 people on the waitlist" works. "Get my life together" does not. Wishing is not a plan, which is the part I wrote about in [the truth about manifesting 3 businesses](https://lisahaven.co/blog/i-manifested-three-companies-heres-the-part-the-law-of-attraction-crowd-wont-tell-you/).
 
 ### Step 2: Write an if-then plan
 
@@ -116,7 +116,7 @@ No. And this matters.
 
 Hustle culture says work more, sleep less, prove yourself. Locking in says work on the right thing, with your full attention, for a set amount of time. Then stop.
 
-Locking in actually protects your rest. When you know you gave your 1 goal a real 45 minutes, you can close the laptop and be fully present with your family, at the gym, or at dinner. No guilt. No half attention. If you want the real picture of building with a full life, read [what nobody tells you about going from 0 to 3 companies](https://lisahaven.co/blog/from-zero-to-three-companies/).
+Locking in actually protects your rest. When you know you gave your 1 goal a real 45 minutes, you can close the laptop and be fully present with your family, at the gym, or at dinner. No guilt. No half attention. If you want the real picture of building with a full life, read [what nobody tells you about going from 0 to 3 businesses](https://lisahaven.co/blog/from-zero-to-three-companies/).
 
 The gym taught me this. You train hard, you leave, and you go live your life. Focus works the same way.
 

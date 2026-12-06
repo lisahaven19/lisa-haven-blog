@@ -243,7 +243,7 @@
    "slug": "from-zero-to-three-companies",
    "old": "from-zero-to-three-companies-chart.jpg",
    "out": "from-zero-to-three-companies-chart-v2.jpg",
-   "eyebrow": "3 kids, 3 companies",
+   "eyebrow": "3 kids, 3 businesses",
    "title": "A <i>real</i> day in my life",
    "blocks": [
     {
@@ -859,7 +859,7 @@
    "slug": "what-is-railway-app",
    "out": "what-is-railway-app-chart.jpg",
    "eyebrow": "What is Railway app",
-   "title": "1 tool, <i>3 companies</i>",
+   "title": "1 tool, <i>3 businesses</i>",
    "blocks": [
     {
      "type": "steps",

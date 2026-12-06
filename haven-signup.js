@@ -164,7 +164,7 @@
       + '<button type="button" class="hs-close" aria-label="Close">&#10005;</button>'
       + '<span class="hs-eyebrow">Join The Haven</span>'
       + '<h3 id="havenPopTitle">The unfiltered <em>insider letter.</em></h3>'
-      + '<p>My free weekly letter: how I run 3 companies with AI, what\'s working, and what I\'d do differently.</p>'
+      + '<p>My free weekly letter: how I run 3 businesses with AI, what\'s working, and what I\'d do differently.</p>'
       + '<div class="hs-form" id="havenPopForm"></div>'
       + '<p class="hs-note">Free · No spam · Unsubscribe anytime</p>'
       + '<button type="button" class="hs-later">Maybe later</button>'

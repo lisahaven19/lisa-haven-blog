@@ -78,7 +78,7 @@ So if you're looking for the best makeup remover wipes for Gen Z skin, including
 
 ## Why I Started a Beauty Brand as a Mom of 3
 
-People ask me all the time how I do it. 3 companies, 3 daughters, 0 co-founders, 0 days off.
+People ask me all the time how I do it. 3 businesses, 3 daughters, 0 co-founders, 0 days off.
 
 Honestly? I don't have a choice. I'm not complaining when I say that. I'm saying it because necessity is the strongest fuel I know, and building a beauty brand as a mom of 3 has sharpened my priorities in a way no business school could.
 

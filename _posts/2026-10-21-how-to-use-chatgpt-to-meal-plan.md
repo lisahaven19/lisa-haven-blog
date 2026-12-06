@@ -14,7 +14,7 @@ draft: false
 
 So here is how to use ChatGPT to meal plan for the week, in short: **tell it who you are feeding, how much time you have each night and your budget, ask for 7 dinners plus 1 grocery list sorted by store aisle, and then let it fix the plan when your week changes.** It takes about 10 minutes, once a week.
 
-I am a mother of 3 running 3 companies, and I eat carnivore, so dinner in my house has to work for more than 1 way of eating. AI already runs a lot of my business. It is just as good at taking the mental load out of the kitchen. Here is the system I would hand any busy mom.
+I am a mother of 3 running 3 businesses, and I eat carnivore, so dinner in my house has to work for more than 1 way of eating. AI already runs a lot of my business. It is just as good at taking the mental load out of the kitchen. Here is the system I would hand any busy mom.
 
 ## Can ChatGPT really make a meal plan?
 

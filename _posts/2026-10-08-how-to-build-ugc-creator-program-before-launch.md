@@ -43,7 +43,7 @@ A brand new social media account can't post on day 1 and go viral. It has to be 
 
 If I waited until launch day to find creators, I'd lose those 2 weeks at the exact moment they matter most. So my creators are warming up their accounts right now, and the day the app goes live, the videos go out.
 
-I'm a mother of 3 building 3 companies. I don't have time to waste, and I'm guessing you don't either.
+I'm a mother of 3 building 3 businesses. I don't have time to waste, and I'm guessing you don't either.
 
 ## 7 lessons for building a UGC creator program
 

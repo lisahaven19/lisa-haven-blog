@@ -10,7 +10,7 @@ image: "/images/uploads/gym-photo-up.jpg"
 ---
 I know, I know. The first thing people ask is, *"But where do you get your fiber?"*
 
-I just smile. 6 months ago I was exhausted and foggy, running 3 companies on stress and iced coffee. Now I wake up at 5am before my daughters, get my workout in and think more clearly than I have in years.
+I just smile. 6 months ago I was exhausted and foggy, running 3 businesses on stress and iced coffee. Now I wake up at 5am before my daughters, get my workout in and think more clearly than I have in years.
 
 ## What Is the Carnivore Diet?
 
@@ -26,7 +26,7 @@ By week 3, something changed. The brain fog I'd been dragging around like a heav
 
 ## As a Busy Mom and CEO
 
-Running a home with 3 daughters (one is 15 months old and still waking up at night) while building 3 companies takes a lot of energy. Not the jittery kind from caffeine, but real energy that lasts.
+Running a home with 3 daughters (one is 15 months old and still waking up at night) while building 3 businesses takes a lot of energy. Not the jittery kind from caffeine, but real energy that lasts.
 
 Carnivore gave me that. I meal prep on Sundays with ground beef, eggs, steak and sometimes chicken. It takes 30 minutes, and I'm fueled for the whole week without having to think about what to eat.
 

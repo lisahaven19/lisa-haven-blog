@@ -29,7 +29,7 @@ Here is exactly how I do it, my real before and after, and how to keep your acco
 
 I used to be a professional photographer. I know what a great product photo looks like, and I know how long it takes.
 
-Clothes sell better on a body. Buyers want to see the fit, the shape and how it looks on a real person. But I run 3 companies and I am a mom of 3. Doing my hair and makeup just to model a top for a resale listing is not happening.
+Clothes sell better on a body. Buyers want to see the fit, the shape and how it looks on a real person. But I run 3 businesses and I am a mom of 3. Doing my hair and makeup just to model a top for a resale listing is not happening.
 
 So now ChatGPT is my model. I still take every real photo myself. AI just gives me the "on a body" shot I never had time for.
 

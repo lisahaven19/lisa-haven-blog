@@ -4,7 +4,7 @@ category: AI & Tech
 emoji: 🎙️
 date: 2026-11-13T12:45:00.000-05:00
 readTime: 11 min read
-excerpt: "How to use Claude voice mode to plan your day, build your to-do list and time block your calendar while you get ready. My real morning routine as a mom of 3 running 3 companies."
+excerpt: "How to use Claude voice mode to plan your day, build your to-do list and time block your calendar while you get ready. My real morning routine as a mom of 3 running 3 businesses."
 image: /images/uploads/how-to-use-claude-voice-mode-cover.png
 seoTitle: "How to Use Claude Voice Mode as a Busy Mom (My Routine)"
 metaDescription: "How to use Claude voice mode, step by step. I plan my day, my CEO to-do list and my calendar by voice while doing my makeup. Settings, prompts and real tips."
@@ -20,7 +20,7 @@ That is how I use Claude voice mode. And once you learn it, you will never look 
 
 So, how do you use Claude voice mode? **Open the Claude app, tap the voice button next to the message box, pick a voice, and start talking. Claude listens, answers out loud, and saves the whole conversation as text in your chat.** That is it. The magic is in what you ask it to do.
 
-Here is exactly how I use it every morning as a mother of 3 running 3 companies, the settings I changed, and the prompts I use.
+Here is exactly how I use it every morning as a mother of 3 running 3 businesses, the settings I changed, and the prompts I use.
 
 **Key takeaways:**
 
@@ -100,7 +100,7 @@ At the end, give me a 3 line recap I can read later when I park.
 
 My CEO dashboard and to-do list.
 
-I am very structured. I like knowing exactly what my week looks like before it starts. So I built a CEO dashboard with Claude, mostly by talking to it. It holds my priorities for all 3 of my companies, my deadlines, and my to-do list.
+I am very structured. I like knowing exactly what my week looks like before it starts. So I built a CEO dashboard with Claude, mostly by talking to it. It holds my priorities for all 3 of my businesses, my deadlines, and my to-do list.
 
 Now it is the foundation of my whole week. Every morning I ask about it, and every Sunday I plan the next week from it.
 

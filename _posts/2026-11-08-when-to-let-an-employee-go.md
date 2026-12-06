@@ -14,7 +14,7 @@ This week I let someone on my team go. I had given 1 clear warning about a core 
 
 So here is when to let an employee go, in short: **when you set clear expectations, gave 1 fair warning in writing, and the same problem happened again.** That is the moment. Not the third time. Not the fifth. The second miss after a fair warning tells you everything you need to know.
 
-I know that sounds tough. I am kind, I pay bonuses, and I want my team to win. But I run my companies with 1 simple belief: the success of the company comes first, because if it does not succeed, nobody wins. Here is the exact rule I use, how I make it fair, and how AI helps me run it.
+I know that sounds tough. I am kind, I pay bonuses, and I want my team to win. But I run my businesses with 1 simple belief: the success of the company comes first, because if it does not succeed, nobody wins. Here is the exact rule I use, how I make it fair, and how AI helps me run it.
 
 ## Why firing is never personal
 
@@ -118,7 +118,7 @@ Keeping the wrong person has a hidden cost too. Your best people watch how you h
 
 ## How I use AI to make this fair
 
-I run 3 companies as a mother of 3, so I cannot afford messy, emotional team decisions. AI helps me keep them clear and fair.
+I run 3 businesses as a mother of 3, so I cannot afford messy, emotional team decisions. AI helps me keep them clear and fair.
 
 - **Writing the KPIs.** I ask Claude to turn a role into 5 measurable KPIs, so nothing is vague.
 - **Tracking the work.** I keep tasks and deadlines on Monday.com, so I can see what got done instead of guessing.

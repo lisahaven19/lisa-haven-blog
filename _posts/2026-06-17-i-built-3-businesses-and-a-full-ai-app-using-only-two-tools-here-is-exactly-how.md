@@ -106,7 +106,7 @@ Claude does the heavy lifting, but a few more tools changed my life too.
 
 **Instacart for groceries.** I do not go to the grocery store anymore. It takes too much time, and bringing a toddler to the store is a whole event. Instacart gives me that time back.
 
-**Uber and Uber Eats.** Rides when I need them and meals on the busiest days. Less running around means more time for my girls and my companies.
+**Uber and Uber Eats.** Rides when I need them and meals on the busiest days. Less running around means more time for my girls and my businesses.
 
 Here is how I think about it. Every hour I do not spend in a store or in traffic is an hour I can spend building or with my daughters. As a founder and a mom of 3, time is the 1 thing I can never get more of. So I buy it back wherever I can.
 

@@ -14,7 +14,7 @@ When I reach out to creators for VIXA, the replies come back with questions. How
 
 So here is how to use AI to answer customer emails, in short: **write your real answers down once, give them to AI with a few examples of how you talk, and let it draft every reply for you. You read it, fix 1 line if needed, and hit send.** AI does the typing. You stay the boss of what gets said.
 
-I run 3 companies with AI, and my inbox is where it saves me the most time. Here is the exact system I would hand any founder who is drowning in email.
+I run 3 businesses with AI, and my inbox is where it saves me the most time. Here is the exact system I would hand any founder who is drowning in email.
 
 ## Why fast email replies matter more than you think
 

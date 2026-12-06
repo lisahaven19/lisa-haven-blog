@@ -1,18 +1,18 @@
 ---
-title: From 0 to 3 Companies: What Nobody Tells You About Building While Raising Kids
+title: From 0 to 3 Businesses: What Nobody Tells You About Building While Raising Kids
 category: The Journey
 emoji: 🚀
 date: 2026-06-08
 readTime: 6 min read
-excerpt: Building three companies as a mom of three daughters taught me
+excerpt: Building three businesses as a mom of three daughters taught me
   things no business book ever could. Here's the unfiltered truth.
 image: /images/uploads/family-photo.jpg
 seoTitle: "How to Build a Business While Raising Kids: 0 to 3"
-metaDescription: "Building 3 companies as a mom of 3 daughters taught me what no business book could. The real lessons on time, focus and doing it anyway, unfiltered."
+metaDescription: "Building 3 businesses as a mom of 3 daughters taught me what no business book could. The real lessons on time, focus and doing it anyway, unfiltered."
 ---
 Everyone sees the [vision board](https://lisahaven.co/blog/i-manifested-three-companies-heres-the-part-the-law-of-attraction-crowd-wont-tell-you/). Nobody sees the 3am work while the baby sleeps and the rest of the house has finally gone quiet.
 
-I'm Lisa Haven, founder of **HAVENLY** ([www.havenly.co](https://www.havenly.co)), the makeup remover wipes brand built for Gen Z; **LUMAPROMPT.AI** ([www.lumaprompt.ai](https://www.lumaprompt.ai)), a premium prompt generator written for the way women actually think; and **VIXA** ([www.vixaapp.ai](https://www.vixaapp.ai)), the dating clarity app that hands women their power back. That's 3 companies and 3 daughters, and one woman in Florida building toward something that would make my girls proud.
+I'm Lisa Haven, founder of **HAVENLY** ([www.havenly.co](https://www.havenly.co)), the makeup remover wipes brand built for Gen Z; **LUMAPROMPT.AI** ([www.lumaprompt.ai](https://www.lumaprompt.ai)), a premium prompt generator written for the way women actually think; and **VIXA** ([www.vixaapp.ai](https://www.vixaapp.ai)), the dating clarity app that hands women their power back. That's 3 businesses and 3 daughters, and one woman in Florida building toward something that would make my girls proud.
 
 **The Lie They Sell You**
 
@@ -24,7 +24,7 @@ You do it anyway. That's really all there is to it.
 
 **The Real Struggle Nobody Talks About: Focus**
 
-This is the part the founder podcasts skip. Strategy and capital are hard, but the hardest thing about building 3 companies while raising 3 daughters is focus. I mean finding real, uninterrupted thinking time when your days belong to everyone but you.
+This is the part the founder podcasts skip. Strategy and capital are hard, but the hardest thing about building 3 businesses while raising 3 daughters is focus. I mean finding real, uninterrupted thinking time when your days belong to everyone but you.
 
 3 kids, school runs, meals, laundry, and a toddler who doesn't care that you have a paywall architecture to finalize. Every hour of my day is claimed before it even starts.
 
@@ -36,7 +36,7 @@ I'm not waiting for someone to teach me. I'm teaching myself, one quiet morning 
 
 **Why 3?**
 
-People ask me why I started 3 companies at once. The honest answer is that each one solves a problem I lived.
+People ask me why I started 3 businesses at once. The honest answer is that each one solves a problem I lived.
 
 **HAVENLY** came from my obsession with skincare. I noticed nobody had touched the wipe market for Gen Z, the generation that actually reads ingredient lists and cares about how things look.
 
@@ -44,11 +44,11 @@ People ask me why I started 3 companies at once. The honest answer is that each 
 
 **VIXA** came from too many conversations with my girlfriends, brilliant and successful women who were completely lost in the mixed signals of modern dating. We deserve clarity, not confusion.
 
-## What a normal day looks like with 3 kids and 3 companies
+## What a normal day looks like with 3 kids and 3 businesses
 
 People always ask me what my day actually looks like. So here it is, the real version.
 
-![A real day building 3 companies as a mom of 3: wake up before everyone at 5:30, morning brief from Claude, breakfast and school drop-off, deep work until 12, gym for 2 hours, school pickup and family time, laptop at night when needed.](/images/uploads/from-zero-to-three-companies-chart-v2.jpg)
+![A real day building 3 businesses as a mom of 3: wake up before everyone at 5:30, morning brief from Claude, breakfast and school drop-off, deep work until 12, gym for 2 hours, school pickup and family time, laptop at night when needed.](/images/uploads/from-zero-to-three-companies-chart-v2.jpg)
 
 **5:30 to 6 AM: I wake up before anyone else.** In the very beginning, when I was first building my businesses, I woke up at 3 in the morning and worked for hours until it was done. Now it is closer to 5:30 or 6.
 
@@ -74,7 +74,7 @@ I stop when the work is done, when 1 of my kids needs me, or when it is time for
 
 On the days my girls are not with me, I work much longer hours. I plan my week so the big tasks land on those days. And if I do not finish something during the day, I spend a couple of hours on my laptop at night.
 
-## How AI helps me run 3 companies as a mom
+## How AI helps me run 3 businesses as a mom
 
 I always have my laptop with me. I have a desktop, my phone, my iPad and my laptop, and the laptop goes everywhere, including my car, in case something needs to get done.
 
@@ -85,7 +85,7 @@ But the real secret is AI. Claude helps me with almost everything:
 - **My creator program**, which is 1 of the most important parts of launching VIXA right now
 - **Decisions**, because it helps me think through options fast and clearly
 
-That is how 1 woman runs 3 companies. Not by doing more, but by letting AI carry the busywork so I can focus on the work only I can do. Here are [the AI tools I actually use](/blog/ai-tools-for-entrepreneurs/).
+That is how 1 woman runs 3 businesses. Not by doing more, but by letting AI carry the busywork so I can focus on the work only I can do. Here are [the AI tools I actually use](/blog/ai-tools-for-entrepreneurs/).
 
 **What Keeps Me Going**
 
@@ -99,7 +99,7 @@ We're just getting started. 💸
 
 ## The hardest moment of a normal day
 
-The hardest part is doing it all with 3 kids. Some days everything lands on me at once: school, meals, homework, a toddler, and 3 companies.
+The hardest part is doing it all with 3 kids. Some days everything lands on me at once: school, meals, homework, a toddler, and 3 businesses.
 
 And here is the honest part. Even when I am with my girls, my work is on my mind. I love what I do. I am obsessed with my goals and my businesses, so they never fully leave my head.
 

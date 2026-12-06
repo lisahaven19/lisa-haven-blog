@@ -4,9 +4,9 @@ category: AI & Tech
 emoji: 🧰
 date: 2026-10-26T06:30:00.000-04:00
 readTime: 8 min read
-excerpt: "The AI tools for entrepreneurs I actually use to run 3 companies: 2 AI brains, the tools they plug into, and the free data that tells them what to do. No fluff list."
-seoTitle: "AI Tools for Entrepreneurs: 9 I Use to Run 3 Companies"
-metaDescription: "AI tools for entrepreneurs, from a founder who runs 3 companies with them: the 9 I use daily, what each one does, what is free, and how to build yours."
+excerpt: "The AI tools for entrepreneurs I actually use to run 3 businesses: 2 AI brains, the tools they plug into, and the free data that tells them what to do. No fluff list."
+seoTitle: "AI Tools for Entrepreneurs: 9 I Use to Run 3 Businesses"
+metaDescription: "AI tools for entrepreneurs, from a founder who runs 3 businesses with them: the 9 I use daily, what each one does, what is free, and how to build yours."
 image: /images/uploads/ai-tools-for-entrepreneurs-cover.png
 draft: false
 ---
@@ -16,7 +16,7 @@ That is what the right AI tools for entrepreneurs feel like. Not a shiny app you
 
 So here is my short answer: **the best AI tools for entrepreneurs are 1 or 2 AI assistants (I use Claude and ChatGPT) plus the everyday tools they plug into, like your project board, your team chat and your website. You do not need 50 apps. You need a small stack that talks to each other.**
 
-I run 3 companies with AI: VIXA, my dating clarity app, [Havenly, my Gen Z beauty brand](https://lisahaven.co/blog/why-i-created-havenly-makeup-remover-wipes-for-gen-z/), and LUMAPROMPT.AI, my prompt library for women. Below are the 9 tools I actually use, what each one does for me, and how to build your own stack without wasting money.
+I run 3 businesses with AI: VIXA, my dating clarity app, [Havenly, my Gen Z beauty brand](https://lisahaven.co/blog/why-i-created-havenly-makeup-remover-wipes-for-gen-z/), and LUMAPROMPT.AI, my prompt library for women. Below are the 9 tools I actually use, what each one does for me, and how to build your own stack without wasting money.
 
 ## Why most AI tool lists do not help you
 
@@ -66,7 +66,7 @@ My websites, including this blog and vixaapp.ai, live on [Netlify](https://www.n
 
 You do not need to understand code to use this. You need to understand what you want the page to say.
 
-For bots that need to stay on all day, like the one that answers my creators, I use Railway. Here is [what Railway app is and how I use it to automate 3 companies](https://lisahaven.co/blog/what-is-railway-app/).
+For bots that need to stay on all day, like the one that answers my creators, I use Railway. Here is [what Railway app is and how I use it to automate 3 businesses](https://lisahaven.co/blog/what-is-railway-app/).
 
 ## The workplace: where AI sees your business
 

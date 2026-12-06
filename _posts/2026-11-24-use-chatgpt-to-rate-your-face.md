@@ -178,7 +178,7 @@ Beauty is not about fixing yourself. It is about knowing what makes you shine an
 *Some links may be affiliate links. If you buy, I may earn a small commission at no extra cost to you.*
 
 - **[ChatGPT](https://chatgpt.com)**: my pick for analyzing photos and making images
-- **[Claude](https://claude.ai)**: what I use to write, plan and run my 3 companies (see my full [Claude vs ChatGPT](https://lisahaven.co/blog/claude-vs-chatgpt/) breakdown)
+- **[Claude](https://claude.ai)**: what I use to write, plan and run my 3 businesses (see my full [Claude vs ChatGPT](https://lisahaven.co/blog/claude-vs-chatgpt/) breakdown)
 - **[LUMAPROMPT.AI](https://www.lumaprompt.ai)**: ready to use prompts written by human experts, made for women
 
 ## Try It Today
