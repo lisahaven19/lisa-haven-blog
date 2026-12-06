@@ -2099,6 +2099,13 @@
   .intro p{border-top:0!important;position:relative;padding-top:22px!important}
   .intro p::before{content:"";position:absolute;left:0;top:0;width:min(320px,70%);height:1px;background:linear-gradient(90deg,#a35f6d,rgba(163,95,109,0))}
   .hshine .hw{will-change:auto!important;transform:none!important;filter:none!important}
+
+  /* black hero with white stars */
+  .nx-hero{background:#0a0a0a}
+  .nx-hero .name{color:#fff} .nx-hero .heart{color:#fff}
+  .nx-hero .shine{background-image:linear-gradient(105deg,transparent 42%,rgba(240,196,204,.95) 49%,rgba(240,196,204,.4) 52%,transparent 58%)!important}
+  .nx-hero .tag .t1{color:#f6f1ea} .nx-hero .tag .t2{color:#e0aab5} .nx-hero .tag .t3{color:rgba(255,255,255,.62)}
+  .nx-hero .scroll-cue{color:rgba(255,255,255,.6)} .nx-hero .lines .ey{color:#fff}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
@@ -3332,7 +3339,7 @@ const media=p=>p.video?`<video src="${esc(p.video)}"${(p.cardPhoto||p.cover)?` p
 /* ---- 1. Lisa Haven appears, with shining dots and diamonds ---- */
 const name=document.getElementById('name'),shine=document.getElementById('shine'),nameWrap=document.getElementById('nameWrap'),heroStage=document.getElementById('heroStage'),hero=document.getElementById('nx-hero');
 const letters=[];
-const HEART='<svg viewBox="0 0 24 22"><path d="M12 21.3 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.3z" fill="#0A0A0A"/></svg>';
+const HEART='<svg viewBox="0 0 24 22"><path d="M12 21.3 10.6 20C5.4 15.4 2 12.3 2 8.5 2 5.4 4.4 3 7.5 3c1.7 0 3.4.8 4.5 2.1C13.1 3.8 14.8 3 16.5 3 19.6 3 22 5.4 22 8.5c0 3.8-3.4 6.9-8.6 11.5L12 21.3z" fill="currentColor"/></svg>';
 [...'Lisa Haven'].forEach((ch,i)=>{
   const mk=()=>{const s=document.createElement('span');if(ch===' '){s.className='sp'}else{s.className='l';s.textContent=ch}return s};
   shine.appendChild(mk());
@@ -3374,20 +3381,20 @@ function diamond(x,y,r,glow,a,pink){
   }
   const g2=cx.createLinearGradient(-r,-r,r,r);g2.addColorStop(0,'#ffffff');g2.addColorStop(.5,pink?'#e3b5bd':'#b9b4ad');g2.addColorStop(1,'#2a2a2a');
   cx.fillStyle=g2;cx.beginPath();cx.moveTo(0,-r*1.3);cx.lineTo(r*.8,0);cx.lineTo(0,r*1.3);cx.lineTo(-r*.8,0);cx.closePath();cx.fill();
-  cx.strokeStyle='rgba(10,10,10,.55)';cx.lineWidth=.6;cx.stroke();cx.restore();
+  cx.strokeStyle='rgba(255,255,255,.35)';cx.lineWidth=.6;cx.stroke();cx.restore();
 }
 function drawSky(t,hp){
   cx.clearRect(0,0,W,H);
   field.forEach(p=>{
     const y=((p.y+t*p.sp*.006+hp*p.sp*6)%1+1)%1*H,x=(p.x+Math.sin(t*.0003+p.ph)*.006)*W;
     const tw=p.k==='dia'?Math.pow(.5+.5*Math.sin(t*.0012*p.tw*3+p.ph),3):.5+.5*Math.sin(t*.001*p.tw*3+p.ph);
-    if(p.k==='dot'){cx.globalAlpha=.25+.75*tw;cx.fillStyle=p.pk?'#C47E8A':p.dk?'#0a0a0a':'#8d877f';cx.beginPath();cx.arc(x,y,p.r*(.7+.5*tw),0,7);cx.fill();
+    if(p.k==='dot'){cx.globalAlpha=.25+.75*tw;cx.fillStyle=p.pk?'#e3a7b3':p.dk?'#ffffff':'#cfc8be';cx.beginPath();cx.arc(x,y,p.r*(.7+.5*tw),0,7);cx.fill();
       if(tw>.93){cx.globalAlpha=(tw-.93)*10;cx.fillStyle='#fff';cx.beginPath();cx.arc(x,y,p.r*2.6,0,7);cx.fill()}}
     else diamond(x,y,p.r*(.8+.3*tw),Math.pow(tw,3),.55+.45*tw,p.pk);
   });
   for(let i=burst.length-1;i>=0;i--){const b=burst[i];b.x+=b.vx;b.y+=b.vy;b.vx*=.965;b.vy=b.vy*.965+.03;b.life-=.007;
     if(b.life<=0){burst.splice(i,1);continue}
-    if(b.k==='dot'){cx.globalAlpha=b.life;cx.fillStyle=b.pk?'#C47E8A':'#0a0a0a';cx.beginPath();cx.arc(b.x,b.y,b.r,0,7);cx.fill()}
+    if(b.k==='dot'){cx.globalAlpha=b.life;cx.fillStyle=b.pk?'#e3a7b3':'#ffffff';cx.beginPath();cx.arc(b.x,b.y,b.r,0,7);cx.fill()}
     else diamond(b.x,b.y,b.r*1.6,.5+.5*Math.sin(t*.01+b.ph),b.life,b.pk)}
   cx.globalAlpha=1;
 }
