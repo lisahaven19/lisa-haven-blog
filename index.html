@@ -2127,6 +2127,25 @@
     .nx-about .photos{order:4;position:relative!important;width:100%;margin:26px 0 0}
     .nx-about .why{order:5;margin-top:28px!important;margin-bottom:28px!important}
   }
+  /* bottom of the page flows as 1 piece: cream shop, then the letter melts into the dark quote and footer */
+  .shop-teaser{background:#F2EDE6!important}
+  #newsletter{position:relative;overflow:hidden;padding-top:150px!important;padding-bottom:150px!important}
+  #newsletter>*{position:relative;z-index:1}
+  #newsletter::before,#newsletter::after{content:"";position:absolute;left:0;right:0;pointer-events:none;z-index:0}
+  #newsletter::before{top:0;height:170px;background:linear-gradient(180deg,#F2EDE6 0%,rgba(232,196,203,.55) 45%,rgba(196,126,138,0) 100%)}
+  #newsletter::after{bottom:0;height:170px;background:linear-gradient(0deg,#080808 0%,rgba(8,8,8,0) 100%)}
+  .quote-band:not(.qb-posts){background:#080808!important;padding-top:40px!important;padding-bottom:70px!important}
+  .quote-band:not(.qb-posts) .qb-text{color:#f2ede6!important}
+  .quote-band:not(.qb-posts) .qb-mark{color:rgba(196,126,138,.45)!important}
+  .quote-band:not(.qb-posts) .qb-attr{color:rgba(255,255,255,.55)!important}
+  footer .footer-statement{border-top:0!important}
+  /* bottom quote: no underline, just pink italic */
+  .quote-band:not(.qb-posts) .qb-hl,.quote-band:not(.qb-posts) .qb-hl.fx-line,.quote-band:not(.qb-posts) .qb-hl.fx-line.fx-in{background-image:linear-gradient(90deg,#C47E8A 0%,#e8c4cb 50%,#C47E8A 100%)!important;background-size:100% 100%!important;text-decoration:none!important;border:0!important}
+  .quote-band:not(.qb-posts) .qb-hl::after,.quote-band:not(.qb-posts) .qb-hl::before{display:none!important}
+  /* homepage footer: the big name block is already at the top of the page, so the footer starts with the links */
+  footer .footer-statement{display:none!important}
+  .nx-hero{height:128vh!important}
+  @media(max-width:760px){.nx-hero{height:115vh!important}}
   /* phones: 2 stories side by side */
   @media (max-width:640px){
     .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;padding:0 2px}
