@@ -2144,17 +2144,17 @@
   .scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);opacity:0;animation:fade 1s ease 2.6s forwards;z-index:2}
   @keyframes fade{to{opacity:1}}
   .meet{position:absolute;inset:0;z-index:4;pointer-events:none}
-  .stack{position:absolute;left:50%;top:calc(50% + 34px);height:min(74vh,800px);aspect-ratio:2/3;transform:translate(-50%,-50%)}
+  .stack{position:absolute;left:50%;top:calc(50% + 30px);height:min(84vh,900px);aspect-ratio:2/3;transform:translate(-50%,-50%)}
   .bp{position:absolute;inset:0;border-radius:6px;overflow:hidden;box-shadow:0 40px 90px rgba(40,30,20,.28),0 6px 14px rgba(40,30,20,.1);opacity:0;will-change:transform,opacity,filter}
   .bp img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);will-change:transform}
-  .lines{position:absolute;left:50%;top:calc(50% + 34px);height:min(74vh,800px);aspect-ratio:2/3;transform:translate(-50%,-50%);z-index:12;pointer-events:none}
+  .lines{position:absolute;left:50%;top:calc(50% + 30px);height:min(84vh,900px);aspect-ratio:2/3;transform:translate(-50%,-50%);z-index:12;pointer-events:none}
   .lines .ey{position:absolute;left:50%;top:-34px;transform:translateX(-50%);white-space:nowrap;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--ink);opacity:0}
-  .lines .ln2{position:absolute;left:-18%;right:-18%;bottom:9%;text-align:center;font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(28px,3.2vw,48px);line-height:1.12;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.45),0 1px 3px rgba(0,0,0,.35);opacity:0;will-change:transform,opacity,filter}
+  .lines .ln2{position:absolute;left:8%;right:8%;bottom:5%;text-align:center;font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(17px,1.5vw,22px);line-height:1.12;color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.45),0 1px 3px rgba(0,0,0,.35);opacity:0;will-change:transform,opacity,filter}
   .lines .ln2 em{font-weight:500;font-style:italic;color:#fff}
   .lines .num{position:absolute;left:50%;top:calc(100% + 14px);transform:translateX(-50%);font-size:11px;letter-spacing:.24em;color:var(--ink);opacity:0}
-  .bp::after{content:'';position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(10,10,10,.45));pointer-events:none}
+  .bp::after{content:'';position:absolute;inset:auto 0 0 0;height:28%;background:linear-gradient(transparent,rgba(10,10,10,.4));pointer-events:none}
   .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:30;mix-blend-mode:screen}
-  @media (max-width:760px){.stack,.lines{height:62vh;top:calc(50% + 30px)}.lines .ln2{font-size:23px;left:-4%;right:-4%}}
+  @media (max-width:760px){.stack,.lines{height:72vh;max-width:92vw;top:calc(50% + 30px)}.lines .ln2{font-size:15px;left:6%;right:6%}}
   .nx-about{padding:40px 6vw 120px;max-width:1240px;margin:0 auto}
   .nx-about .head span:first-child{color:var(--rose-text)}
   .nx-about .head{border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:14px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
@@ -3330,7 +3330,7 @@ function frame(){
       const side=i%2?1:-1;/* from one side, then the other */
       el.style.transform=`translateX(${(1-inn)*side*62}vw) rotate(${(1-inn)*side*10+(last?0:nxt*-side*5)}deg) scale(${(1+(1-inn)*0.08)*(1-nxt*0.1)})`;
       const gray=1-clamp((loc-0.3)/0.35);/* black and white, blooming into color once centered */
-      el.style.filter=(inn<1?`blur(${(1-inn)*10}px) `:'')+`grayscale(${gray})`+(nxt>0?` brightness(${1-nxt*0.3})`:'');
+      el.style.filter=(inn<1?`blur(${(1-inn)*10}px)`:'')+(nxt>0?` brightness(${1-nxt*0.3})`:'')||'none';
       el.style.zIndex=i;el.firstElementChild.style.transform=`scale(${1.15-0.15*clamp(loc)})`;
       const w=LN[i];if(w){const a=clamp((loc-0.35)/0.2),o=last?0:clamp((loc-0.82)/0.16);
         w.style.opacity=a*(1-o);w.style.filter=a<1?`blur(${(1-a)*10}px)`:(o>0?`blur(${o*8}px)`:'');w.style.transform=`translateY(${(1-a)*30-o*30+Math.sin(performance.now()*.0015+i)*4}px)`;}
@@ -3399,7 +3399,7 @@ const ph=[['lisa-rose-dress.jpg', '50% 25%'], ['lisa-black-jumpsuit.jpg', '50% 3
 const words=['Beyond the 3 companies,','I\'m a blogger, because I love sharing <em>what actually helps.</em>','I\'m in love with <em>design,</em>','and I create it all with <em>AI tools.</em>','with a photographer\'s eye for <em>every detail.</em>','Soft luxury. Quiet power. <em>High standards.</em>'];
 const st=document.getElementById('stack'),ln=document.getElementById('lines');
 st.innerHTML=ph.map(p=>`<div class="bp"><img src="/images/uploads/${p[0]}" alt="Lisa Haven" style="object-position:${p[1]}" loading="lazy"></div>`).join('');
-ln.insertAdjacentHTML('beforeend',words.map(w=>`<div class="ln2">${w}</div>`).join('')+'<div class="num" id="num">01 / 06</div>');
+ln.insertAdjacentHTML('beforeend',words.map(w=>`<div class="ln2">${w}</div>`).join('')+'');
 window.__bps=[...st.children];window.__lns=[...ln.querySelectorAll('.ln2')];
 }
 </script>
