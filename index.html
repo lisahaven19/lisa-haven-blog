@@ -2111,6 +2111,18 @@
 
 <!-- New homepage intro and Latest Stories (Dec 2026) -->
 <style id="nx-css">
+  .nx-about .links,.about .links{justify-content:flex-end}
+  .stats .inf{font-size:54px!important;line-height:40px;letter-spacing:0!important;text-transform:none!important;display:inline-block;background:linear-gradient(90deg,#111 30%,#c98a96 50%,#111 70%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:infShine 3.5s linear infinite,infBreath 3s ease-in-out infinite}
+  @keyframes infShine{from{background-position:120% 0}to{background-position:-120% 0}}
+  @keyframes infBreath{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+  .gon .gbars i{animation:barBob 3.2s ease-in-out infinite;animation-delay:calc(1.2s + var(--k,0)*.35s)}
+  @keyframes barBob{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.9)}}
+  .gbars i.last::after{content:"";position:absolute;left:50%;top:-36px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#a35f6d;box-shadow:0 0 0 0 rgba(163,95,109,.5);animation:livePulse 1.8s ease-out infinite}
+  @keyframes livePulse{0%{box-shadow:0 0 0 0 rgba(163,95,109,.55)}100%{box-shadow:0 0 0 10px rgba(163,95,109,0)}}
+  .gcat .tr{position:relative}
+  .gon .gcat .tr::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);width:40%;transform:translateX(-120%);animation:trSheen 2.8s ease-in-out 1.4s infinite}
+  @keyframes trSheen{to{transform:translateX(300%)}}
+
   /* speckled paper texture, only behind Latest Stories */
   .gather .stage,.grid-wrap{background-color:#EFE9E1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3  0 0 0 0 .25  0 0 0 0 .2  0 0 0 .1 0'/%3E%3C/filter%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='1' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .25  0 0 0 0 .2  0 0 0 0 .17  0 0 0 9 -6.2'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23a)'/%3E%3Crect width='260' height='260' filter='url(%23b)' opacity='.35'/%3E%3C/svg%3E");background-size:260px 260px}
   .grid-head{border:0!important;padding:0!important}
@@ -2415,7 +2427,7 @@
         <li><a href="https://www.havenly.co" target="_blank" rel="noopener"><b>HAVENLY</b></a><span>A Gen Z makeup remover wipe with its eyes on Sephora shelves <em class="dream">(hey, a girl can dream ✨)</em></span></li>
       </ul>
       <p>This blog is where I share the real journey: building 3 brands while raising my 3 daughters, using artificial intelligence every day to work smarter (tips included), closet pieces up for resale, and the places I travel, with itineraries worth saving. No filter. No apologies.</p>
-      <div class="stats" id="nxStats"><div><b data-to="3">3</b><span>Businesses</span></div><div><b data-to="3">3</b><span>Daughters</span></div><div><b data-k="posts" data-to="0">0</b><span>Posts</span></div><div><b data-k="mins" data-to="0">0</b><span>Minutes read</span></div></div><div class="nx-graphs" id="nxGraphs"></div>
+      <div class="stats" id="nxStats"><div><b data-to="3">3</b><span>Businesses</span></div><div><b data-to="3">3</b><span>Daughters</span></div><div><b data-k="posts" data-to="0">0</b><span>Posts</span></div><div><b><span class="inf">∞</span></b><span>Drive</span></div></div><div class="nx-graphs" id="nxGraphs"></div>
       <div class="links"><a class="btn-primary" href="/blog">Read the Blog</a><a class="btn-ghost" href="#founder">My Story</a></div>
     </div>
   </div>
@@ -3472,12 +3484,12 @@ function buildGrid(list){
 function nxStats(list){
   const box=document.getElementById('nxGraphs'),st=document.getElementById('nxStats');if(!box||!list.length)return;
   const mins=list.reduce((a,p)=>a+(parseInt(String(p.readTime||'').replace(/\D/g,''))||0),0);
-  st.querySelector('[data-k=posts]').dataset.to=list.length;st.querySelector('[data-k=mins]').dataset.to=mins;
+  st.querySelector('[data-k=posts]').dataset.to=list.length;
   const by={};list.forEach(p=>{const k=String(p.date).slice(0,7);by[k]=(by[k]||0)+1});
   const now=new Date(),ms=[];for(let i=5;i>=0;i--){const d=new Date(now.getFullYear(),now.getMonth()-i,1);ms.push([d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'),d.toLocaleString('en-US',{month:'short'})])}
   const mx=Math.max(1,...ms.map(m=>by[m[0]]||0));
   const cats={};list.forEach(p=>{const c=p.category||'Other';cats[c]=(cats[c]||0)+1});const top=Object.entries(cats).sort((a,b)=>b[1]-a[1]).slice(0,4),cm=top[0][1];
-  box.innerHTML=`<div class="gcard"><h4><span>Posts per month</span><em>Last 6 months</em></h4><div class="gbars">${ms.map((m,i)=>`<i class="${i==5?'last':''}" style="--h:${Math.max(4,(by[m[0]]||0)/mx*100)}%;transition-delay:${i*90}ms"><b>${by[m[0]]||0}</b></i>`).join('')}</div><div class="glab">${ms.map(m=>`<span>${m[1]}</span>`).join('')}</div></div>
+  box.innerHTML=`<div class="gcard"><h4><span>Posts per month</span><em>Last 6 months</em></h4><div class="gbars">${ms.map((m,i)=>`<i class="${i==5?'last':''}" style="--k:${i};--h:${Math.max(4,(by[m[0]]||0)/mx*100)}%;transition-delay:${i*90}ms"><b>${by[m[0]]||0}</b></i>`).join('')}</div><div class="glab">${ms.map(m=>`<span>${m[1]}</span>`).join('')}</div></div>
   <div class="gcard"><h4><span>What I write about</span><em>${list.length} posts</em></h4><div class="gcat">${top.map(([c,n],i)=>`<span>${c.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</span><div class="tr"><i class="${i?'':'r'}" style="--w:${n/cm*100}%;transition-delay:${i*120}ms"></i></div><b>${n}</b>`).join('')}</div></div>`;
   const run=()=>{box.classList.add('gon');st.querySelectorAll('b[data-to]').forEach(b=>{const to=+b.dataset.to,t0=performance.now();const tick=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));b.textContent=v.toLocaleString();if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})};
   const ob=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){run();ob.disconnect()}},{threshold:.3});ob.observe(box);
