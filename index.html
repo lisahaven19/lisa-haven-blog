@@ -2113,7 +2113,7 @@
 <style id="nx-css">
   :root{--rose-text:#a35f6d;--paper-bg:#F2EDE6;--ink:#0A0A0A;--paper:#FFFFFF;--rule:#0A0A0A;--muted:#5b5752}
   @media (prefers-reduced-motion:reduce){.nx-scope *,.nx-scope *::before,.nx-scope *::after{animation:none!important;transition:none!important}}
-  .nx-hero{height:330vh;position:relative}
+  .nx-hero{height:250vh;position:relative}
 .hero-stage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:70px 6vw 30px}
   .lede{position:relative;z-index:2;text-align:center}
   #sky{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
@@ -2161,6 +2161,7 @@
   .fp:hover .lbl,.fp.big .lbl{opacity:0}
   .meet .hd .about-me{max-width:640px;margin-top:10px;font-family:Inter,sans-serif;font-style:normal;font-size:16px;line-height:1.65;color:var(--ink)}
   .meet .hd .hint{margin-top:6px;font-size:14px}
+  .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:30;mix-blend-mode:screen}
   .fp:hover,.fp.big{z-index:20}
   .fp:hover .pic,.fp.big .pic{transform:scale(1.38);box-shadow:0 40px 80px rgba(40,30,20,.3)}
   .fp:hover .cap2,.fp.big .cap2{opacity:1}
@@ -2320,9 +2321,10 @@
     <div class="tag"><div class="t1">Running 3 companies with AI</div><div class="t2">Founder, CEO and mom of 3 · Boca Raton</div></div>
     <div class="meet" id="meetWrap">
     <div class="hd">
-    <div class="nx-eyebrow">✦ Meet Lisa</div><h2>Get to know <em>me.</em></h2><p class="about-me">Beyond the 3 companies, I'm a blogger and a photographer at heart. I design my own websites and my app, because design is how I think. I'm drawn to soft luxury, quiet power, and doing things with high standards.</p><p class="hint"><span class="dk">Hover over a photo to see it up close.</span><span class="mb">Tap a photo to see it up close.</span></p>
+    <div class="nx-eyebrow">✦ Meet Lisa</div><h2>Get to know <em>me.</em></h2><p class="about-me">Beyond the 3 companies, I'm a blogger, because I love sharing the things that actually help. I'm also in love with design, and I create it all with AI tools, from my websites to my app. Soft luxury, quiet power and high standards are the feeling I put into everything I make.</p><p class="hint"><span class="dk">Hover over a photo to see it up close.</span><span class="mb">Tap a photo to see it up close.</span></p>
   </div>
     <div class="sky2" id="sky2"></div>
+    <div class="flash" id="flash"></div>
     </div>
     <div class="scroll-cue">Scroll ↓</div>
   </div>
@@ -3311,21 +3313,26 @@ function frame(){
   drawSky(performance.now(),hp);
   if(!reduce){
     nameWrap.style.transform=`scale(${1-hp*0.12})`;
-    shine.style.opacity=1-clamp(hp*25);if(introDone){tag.style.opacity=1-clamp(hp*6-0.8);}tag.style.translate=`0 ${-clamp(hp*6-0.8)*30}px`;
+    shine.style.opacity=1-clamp(hp*25);if(introDone){tag.style.opacity=1-clamp(hp*7.5-0.9);}tag.style.translate=`0 ${-clamp(hp*7.5-0.9)*30}px`;
     [...letters,heart].forEach((l,i)=>{ if(!l.classList.contains('landed'))return;
-      const t=clamp(hp*4.4-i*0.11);/* even wave, left to right */
+      const t=clamp(hp*5.4-i*0.11);/* even wave, left to right */
       l.style.translate=`0 ${-t*46}px`;l.style.opacity=1-t;l.style.filter=t>0?`blur(${t*10}px)`:'';
       if(t>0.25&&!l._f){l._f=1;dissolve(l)} if(t<0.05)l._f=0;
     });
   }
   { /* photos float up into the air as the name fades */
     const F=window.__fps||[],mw=document.getElementById('meetWrap');
-    mw.firstElementChild.style.opacity=outE(clamp((hp-0.24)/0.12));
-    mw.firstElementChild.style.transform=`translateY(${(1-outE(clamp((hp-0.24)/0.12)))*30}px)`;
-    let all=1;
-    F.forEach((el,i)=>{const t=outE(clamp((hp-0.26-i*0.045)/0.2));if(t<1)all=0;
-      el.style.opacity=t;el.style.transform=`translateY(${(1-t)*65}vh) scale(${0.86+0.14*t})`;});
-    mw.classList.toggle('live',all===1||hp>0.6);
+    const hh=outE(clamp((hp-0.2)/0.1));mw.firstElementChild.style.opacity=hh;mw.firstElementChild.style.transform=`translateY(${(1-hh)*30}px)`;
+    const DIR=[[-60,20,-9],[-20,-50,7],[0,60,-6],[30,-45,8],[60,25,-7]];let all=1,fl=0;
+    F.forEach((el,i)=>{ /* each photo snaps in fast, like a camera shot: out of blur, into focus */
+      const raw=clamp((hp-0.24-i*0.035)/0.07),t=outE(raw),d=DIR[i%5];if(t<1)all=0;
+      if(raw>0&&raw<0.4)fl=Math.max(fl,Math.sin(Math.PI*raw/0.4)*0.55);
+      el.style.opacity=clamp(raw*3);
+      el.style.transform=`translate(${(1-t)*d[0]}vw,${(1-t)*d[1]}vh) rotate(${(1-t)*d[2]}deg) scale(${1+(1-t)*0.35})`;
+      el.style.filter=t<1?`blur(${(1-t)*14}px)`:'';
+    });
+    document.getElementById('flash').style.opacity=reduce?0:fl;
+    mw.classList.toggle('live',all===1||hp>0.5);
     if(introDone)cue.style.opacity=1-clamp(hp*8);
   }
   if(wide){
@@ -3380,7 +3387,7 @@ const ph=[['lisa-rose-dress.jpg','Soft luxury','I love design','50% 25%'],['lisa
 const D=[[4,10,15,'0s',-2,'left',.10],[22,2,18,'-2.5s',1.5,'center',-.06],[43,20,15,'-4s',-1,'center',.14],[61,4,17,'-1.2s',2,'center',-.04],[80,14,15,'-5.5s',-1.5,'right',.09]];
 const M=[[6,0,31,'0s',-2,'left',0],[60,3,31,'-2.5s',2,'right',0],[33,24,31,'-4s',1.5,'center',0],[6,50,31,'-1.2s',-1.5,'left',0],[60,53,31,'-5.5s',1,'right',0]];
 const sky=document.getElementById('sky2');
-sky.innerHTML=ph.map(p=>`<div class="fp" tabindex="0"><div class="in2"><div class="pic"><img src="/images/uploads/${p[0]}" alt="Lisa Haven, ${p[1]}" style="object-position:${p[3]}" loading="lazy"><div class="cap2"><b>${p[1]}</b><span>${p[2]}</span></div></div><div class="lbl">${p[1]}</div></div></div>`).join('');
+sky.innerHTML=ph.map(p=>`<div class="fp" tabindex="0"><div class="in2"><div class="pic"><img src="/images/uploads/${p[0]}" alt="Lisa Haven, ${p[1]}" style="object-position:${p[3]}" loading="lazy"></div></div></div>`).join('');
 const F=[...sky.children];
 function place(){const L=innerWidth>760?D:M;F.forEach((el,i)=>{const d=L[i];el.style.left=d[0]+'%';el.style.top=d[1]+'%';el.style.width=d[2]+'vw';
   el.style.setProperty('--d',d[3]);el.style.setProperty('--r0',d[4]+'deg');el.style.setProperty('--r1',(d[4]*-0.6)+'deg');el.style.setProperty('--o',d[5]);el._s=d[6]})}
