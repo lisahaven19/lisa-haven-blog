@@ -383,6 +383,76 @@
     }
   </style>
   <link rel="alternate" type="application/rss+xml" title="Lisa Haven" href="/feed.xml">
+
+  <style id="ct2-css">
+    main.ct2{max-width:none!important;padding:0!important;margin:0!important}
+    .ct2 h1,.ct2 h2{font-family:'Playfair Display',Georgia,serif}
+    .ct-hero{position:relative;background:#0A0A0A;color:#fff;overflow:hidden;padding:110px 6vw 100px}
+    #ctsky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+    .ct-hero-in{position:relative;z-index:2;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr;gap:60px;align-items:center}
+    .ct-ey,.ct-eyb{display:block;font:700 11px/1 'Inter',sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#C47E8A;margin-bottom:22px}
+    .ct-eyb{color:#a35f6d}
+    .ct-hero h1{font-size:clamp(42px,6vw,78px);font-weight:700;line-height:1.02;color:#fff;margin:0 0 26px}
+    .ct-hero h1 em{font-style:italic;font-weight:400;background:linear-gradient(90deg,#C47E8A,#dbb0b8,#f0dde1,#dbb0b8,#C47E8A);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:ctShim 6s ease-in-out infinite}
+    @keyframes ctShim{0%,100%{background-position:0% center}50%{background-position:100% center}}
+    .ct-hero p{color:rgba(255,255,255,.78);font-size:17px;line-height:1.75;max-width:520px;margin:0 0 32px}
+    .ct-btn{display:inline-block;padding:16px 32px;border-radius:100px;background:linear-gradient(135deg,#e8c4cb,#C47E8A 55%,#a35f6d);color:#0A0A0A!important;font:700 12px/1 'Inter',sans-serif;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .3s,box-shadow .3s}
+    .ct-btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(196,126,138,.45)}
+    .ct-pol{justify-self:center;background:#fff;padding:14px 14px 0;border-radius:5px;box-shadow:0 40px 90px rgba(0,0,0,.55);max-width:340px;transform:rotate(3deg);animation:ctFloat 6s ease-in-out infinite;margin:0}
+    .ct-pol img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}
+    .ct-pol figcaption{display:flex;flex-direction:column;gap:8px;padding:16px 6px 20px;font:italic 24px/1 'Playfair Display',serif;color:#0A0A0A}
+    .ct-pol figcaption>span{font:700 13px/1 'Playfair Display',serif;font-style:normal;color:#C47E8A}
+    @keyframes ctFloat{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(2deg) translateY(-12px)}}
+    .ct-hero-txt>*{opacity:0;animation:ctUp .8s cubic-bezier(.22,1,.36,1) forwards}
+    .ct-hero-txt>*:nth-child(2){animation-delay:.12s}.ct-hero-txt>*:nth-child(3){animation-delay:.24s}.ct-hero-txt>*:nth-child(4){animation-delay:.36s}
+    @keyframes ctUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+    .ct-body{max-width:1120px;margin:0 auto;padding:110px 28px 40px;display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+    .ct-left h2{font-size:clamp(32px,3.6vw,46px);line-height:1.1;margin:0 0 10px}
+    .ct-left h2 em{font-style:italic;font-weight:400;color:#a35f6d}
+    .ct-hint{font-size:14px;color:#888;margin:0 0 30px}
+    .ct-types{display:flex;flex-direction:column}
+    .ct-type{all:unset;cursor:pointer;display:grid;grid-template-columns:54px 1fr 24px;align-items:center;gap:6px;padding:22px 4px;border-top:1px solid rgba(10,10,10,.08);transition:padding .35s cubic-bezier(.22,1,.36,1)}
+    .ct-type:last-child{border-bottom:1px solid rgba(10,10,10,.08)}
+    .ct-num{font:italic 30px/1 'Playfair Display',serif;background:linear-gradient(90deg,#C47E8A,#e8c4cb);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+    .ct-tx b{display:block;font:600 17px/1.3 'Playfair Display',serif;color:#0A0A0A;margin-bottom:4px}
+    .ct-tx span{font-size:14px;color:#666}
+    .ct-ar{color:#a35f6d;opacity:0;transform:translateX(-8px);transition:all .35s}
+    .ct-type:hover,.ct-type.on{padding-left:14px}
+    .ct-type:hover .ct-ar,.ct-type.on .ct-ar{opacity:1;transform:none}
+    .ct-type.on .ct-tx b{color:#a35f6d}
+    .ct-card{background:#fff;border-radius:26px;padding:44px 42px;box-shadow:0 1px 2px rgba(10,10,10,.04),0 30px 70px -30px rgba(40,30,20,.25)}
+    .ct-card form{display:flex;flex-direction:column;gap:18px;margin:0}
+    .ct-card .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .ct-card input,.ct-card select,.ct-card textarea{width:100%;box-sizing:border-box;border:0!important;border-bottom:1px solid rgba(10,10,10,.15)!important;background:transparent!important;border-radius:0!important;padding:14px 2px!important;font:400 15px/1.4 'Inter',sans-serif;color:#0A0A0A;outline:none;transition:border-color .3s}
+    .ct-card input:focus,.ct-card select:focus,.ct-card textarea:focus{border-bottom-color:#C47E8A!important}
+    .ct-card textarea{min-height:140px;resize:vertical}
+    .ct-card select{appearance:none;-webkit-appearance:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23a35f6d' stroke-width='1.5'/%3E%3C/svg%3E") right 4px center no-repeat!important}
+    .ct-card button[type=submit]{margin-top:8px;align-self:flex-start;border:0;cursor:pointer;padding:17px 36px;border-radius:100px;background:#0A0A0A;color:#fff;font:700 12px/1 'Inter',sans-serif;letter-spacing:.18em;text-transform:uppercase;transition:transform .3s,box-shadow .3s,background .3s}
+    .ct-card button[type=submit]:hover{transform:translateY(-3px);background:linear-gradient(135deg,#C47E8A,#a35f6d);box-shadow:0 12px 30px rgba(196,126,138,.45)}
+    .ct-card .form-note{font-size:12px;color:#999;margin:0}
+    .ct-after{max-width:640px;margin:0 auto;padding:60px 28px 110px;text-align:center}
+    .ct-after::before{content:"";display:block;width:120px;height:1px;margin:0 auto 40px;background:linear-gradient(90deg,transparent,#C47E8A,transparent)}
+    .ct-after-tx{font-size:15px;color:#555;line-height:1.8;margin:0 0 26px}
+    .ct-after-tx a{color:#a35f6d}
+    .ct-quote{font:italic 22px/1.5 'Playfair Display',serif;color:#0A0A0A;margin:0}
+    .ct-quote em{color:#a35f6d}
+    .ct-reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+    .ct-reveal.in{opacity:1;transform:none}
+    @media(max-width:900px){
+      .ct-hero{padding:80px 22px 70px}.ct-hero-in{grid-template-columns:1fr;gap:44px}.ct-pol{max-width:280px}
+      .ct-body{grid-template-columns:1fr;gap:50px;padding:80px 20px 30px}.ct-card{padding:32px 24px}.ct-card .form-row{grid-template-columns:1fr}
+    }
+    @media(prefers-reduced-motion:reduce){.ct-pol,.ct-hero h1 em{animation:none}}
+  </style>
+  <script>
+  document.addEventListener('DOMContentLoaded',function(){
+    var c=document.getElementById('ctsky');if(c){var x=c.getContext('2d'),W,H,st=[];function rs(){W=c.width=c.offsetWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio;st=[];var n=Math.round(c.offsetWidth*c.offsetHeight/5200);for(var i=0;i<n;i++)st.push({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*1.1+.3)*devicePixelRatio,p:Math.random()*6.28,s:.4+Math.random()*1.2})}rs();addEventListener('resize',rs);(function f(t){x.clearRect(0,0,W,H);x.fillStyle='#fff';st.forEach(function(s){x.globalAlpha=.35+.65*Math.abs(Math.sin(s.p+t/1000*s.s));x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill()});x.globalAlpha=1;requestAnimationFrame(f)})(0)}
+    var sel=document.querySelector('.ct-card select[name="inquiry-type"]');
+    document.querySelectorAll('.ct-type').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.ct-type').forEach(function(o){o.classList.remove('on')});b.classList.add('on');if(sel){var v=b.getAttribute('data-pick').replace(/&amp;/g,'&');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===v){sel.selectedIndex=i;break}}}var f=document.querySelector('.ct-card input[name="first-name"]');if(f&&innerWidth<900){document.querySelector('.ct-card').scrollIntoView({behavior:'smooth',block:'start'})}else if(f){f.focus({preventScroll:true})}})});
+    var els=document.querySelectorAll('.ct-left,.ct-card,.ct-after');els.forEach(function(e){e.classList.add('ct-reveal')});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)});
+  });
+  </script>
 </head>
 <body>
   <nav class="navbar">
@@ -390,8 +460,8 @@
     <ul class="nav-links">
       <li><a href="/start-here">Start Here</a></li>
       <li><a href="/blog">Blog</a></li>
-      <li><a href="/#about">About</a></li>
-      <li><a href="/#founder">My Story</a></li>
+      <li><a href="/#nx-about">About</a></li>
+      <li><a href="/#about">My Story</a></li>
       <li><a href="/contact" class="active">Contact</a></li>
     </ul>
     <a href="/#newsletter" class="nav-cta">Join the Inner Circle</a>
@@ -405,8 +475,8 @@
     <nav class="mobile-nav-links">
       <a href="/start-here" class="mobile-nav-link">Start Here</a>
       <a href="/blog"      class="mobile-nav-link">Blog</a>
-      <a href="/#about"     class="mobile-nav-link">About</a>
-      <a href="/#founder"   class="mobile-nav-link">My Story</a>
+      <a href="/#nx-about"  class="mobile-nav-link">About</a>
+      <a href="/#about"     class="mobile-nav-link">My Story</a>
       <a href="/contact"    class="mobile-nav-link">Contact</a>
       <a href="/#newsletter" class="mobile-nav-link mobile-nav-cta">Join the Inner Circle 🖤</a>
     </nav>
@@ -425,47 +495,34 @@
       }
     });
   </script>
-  <main>
-    <span class="eyebrow">Get in Touch</span>
-    <h1>Let's tell this story <em>together.</em></h1>
-    <p class="sub">I'm seeking collaborations, press, partnerships, and conversations that open new doors. I respond within 24 hours.</p>
+  <main class="ct2">
+    <section class="ct-hero">
+      <canvas id="ctsky" aria-hidden="true"></canvas>
+      <div class="ct-hero-in">
+        <div class="ct-hero-txt">
+          <span class="ct-ey">✦ Get in touch</span>
+          <h1>Let's tell this story <em>together.</em></h1>
+          <p>I'm seeking collaborations, press, partnerships, and conversations that open new doors. I personally read every message and respond within 24 hours.</p>
+          <a class="ct-btn" href="#ct-form">Send me a message ↓</a>
+        </div>
+        <figure class="ct-pol"><img src="/images/uploads/lisa-photo.jpg" alt="Lisa Haven"><figcaption><span>Lisa <span class="lhv">Haven</span> ♥</span>Let's talk</figcaption></figure>
+      </div>
+    </section>
 
-    <div class="contact-grid">
-      <div>
-        <div class="photo-wrap">
-          <img src="/images/uploads/lisa-photo.jpg" alt="Lisa Haven">
-        </div>
-        <div class="contact-type">
-          <span class="contact-type-icon">📰</span>
-          <div>
-            <p class="contact-type-title">Press &amp; Media</p>
-            <p class="contact-type-desc">Feature stories, interviews, editorial coverage</p>
-          </div>
-        </div>
-        <div class="contact-type">
-          <span class="contact-type-icon">🤝</span>
-          <div>
-            <p class="contact-type-title">Partnerships &amp; Brand</p>
-            <p class="contact-type-desc">Co-marketing, brand collaborations, sponsorships</p>
-          </div>
-        </div>
-        <div class="contact-type">
-          <span class="contact-type-icon">🎙️</span>
-          <div>
-            <p class="contact-type-title">Podcasts &amp; Speaking</p>
-            <p class="contact-type-desc">Guest appearances, panels, keynote opportunities</p>
-          </div>
-        </div>
-        <div class="contact-type">
-          <span class="contact-type-icon">💗</span>
-          <div>
-            <p class="contact-type-title">Community &amp; Connection</p>
-            <p class="contact-type-desc">Women on the same path are always welcome</p>
-          </div>
+    <section class="ct-body" id="ct-form">
+      <div class="ct-left">
+        <span class="ct-eyb">✦ What I'm open to</span>
+        <h2>Pick what <em>brings you here.</em></h2>
+        <p class="ct-hint">Tap one and I'll fill it in for you.</p>
+        <div class="ct-types">
+          <button type="button" class="ct-type" data-pick="Press &amp; Media"><span class="ct-num">01</span><span class="ct-tx"><b>📰 Press &amp; Media</b><span>Feature stories, interviews, editorial coverage</span></span><span class="ct-ar">→</span></button>
+          <button type="button" class="ct-type" data-pick="Brand Partnership"><span class="ct-num">02</span><span class="ct-tx"><b>🤝 Partnerships &amp; Brand</b><span>Co-marketing, brand collaborations, sponsorships</span></span><span class="ct-ar">→</span></button>
+          <button type="button" class="ct-type" data-pick="Podcasts &amp; Speaking"><span class="ct-num">03</span><span class="ct-tx"><b>🎙️ Podcasts &amp; Speaking</b><span>Guest appearances, panels, keynote opportunities</span></span><span class="ct-ar">→</span></button>
+          <button type="button" class="ct-type" data-pick="Community &amp; Connection"><span class="ct-num">04</span><span class="ct-tx"><b>💗 Community &amp; Connection</b><span>Women on the same path are always welcome</span></span><span class="ct-ar">→</span></button>
         </div>
       </div>
-
-      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/contact-thanks.html">
+      <div class="ct-card">
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/contact-thanks.html">
         <input type="hidden" name="form-name" value="contact">
         <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
         <div class="form-row">
@@ -491,14 +548,14 @@
         <button type="submit">Send Message &rarr;</button>
         <p class="form-note">I do not share your information with third parties.</p>
 
-        <div class="after-form">
-          <div class="after-line"></div>
-          <p class="after-title">While you're here...</p>
-          <p class="after-text">I personally read every message and respond within 24 hours. In the meantime, browse the <a href="/press-kit">press kit</a>, join <a href="/#newsletter" target="_blank">The Haven</a>, my free weekly letter on building with artificial intelligence, or come say hi on <a href="https://www.instagram.com/havenly1920" target="_blank">Instagram</a>.</p>
-          <p class="after-quote">"Your mind must arrive at your destination <em>before your life does.</em>" 🖤</p>
-        </div>
       </form>
-    </div>
+      </div>
+    </section>
+
+    <section class="ct-after">
+      <p class="ct-after-tx">In the meantime, browse the <a href="/press-kit">press kit</a>, join <a href="/#newsletter">The Haven</a>, my free weekly letter on building with AI, or come say hi on <a href="https://www.instagram.com/havenly1920" target="_blank" rel="noopener">Instagram</a>.</p>
+      <p class="ct-quote">"Your mind must arrive at your destination <em>before your life does.</em>" 🖤</p>
+    </section>
   </main>
   <footer>
 
@@ -532,7 +589,7 @@
         <a href="/">Home</a>
         <a href="/blog">Blog</a>
         <a href="/#about">My Story</a>
-        <a href="/#founder">Meet the Founder</a>
+        <a href="/#nx-about">Meet the Founder</a>
         <a href="/#newsletter">Newsletter</a>
       </div>
       <div class="footer-col" style="transition-delay: 0.15s;">
