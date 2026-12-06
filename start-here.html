@@ -301,7 +301,7 @@
     @media(max-width:900px){
       .s2-hero{padding:80px 22px 70px}
       .s2-hero-in{grid-template-columns:1fr;gap:44px}
-      .s2-pol{order:-1;max-width:300px}
+
       .s2-steps,.s2-brands,.s2-cards{grid-template-columns:1fr}
       .s2-wrap{padding:72px 20px 0}
       .s2-work{padding:34px 28px}
@@ -328,7 +328,22 @@
     .s2-pt{font:700 13px/1 var(--serif);font-style:normal;color:#0A0A0A;order:-1}
     .s2-pol{padding-top:16px}
     @media(max-width:900px){.s2-cards .s2-card.sh-reveal.visible{transform:rotate(-1deg)}.s2-cards .s2-card.sh-reveal.visible:nth-child(2){transform:rotate(1deg)}}
-    @media(prefers-reduced-motion:reduce){.s2-pol,.s2-hero h1 em{animation:none}}
+
+    /* 2 Polaroids: Lisa + her daughters */
+    .s2-pols{position:relative;justify-self:center;width:100%;max-width:460px;height:560px}
+    .s2-pols .s2-pol{position:absolute;width:300px;max-width:none}
+    .s2-pols .p1{left:0;top:0;transform:rotate(-4deg);animation:s2f1 6s ease-in-out infinite}
+    .s2-pols .p2{right:0;bottom:0;transform:rotate(5deg);animation:s2f2 7s ease-in-out infinite}
+    @keyframes s2f1{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(-3deg) translateY(-12px)}}
+    @keyframes s2f2{0%,100%{transform:rotate(5deg) translateY(0)}50%{transform:rotate(4deg) translateY(-10px)}}
+    .s2-pols .p2 img{object-position:center 40%}
+    @media(max-width:900px){
+      .s2-pols{order:2;height:auto;max-width:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+      .s2-pols .s2-pol{position:static;width:auto;padding:9px 9px 0}
+      .s2-pols .s2-pol figcaption{padding:12px 2px 14px;font-size:16px;gap:6px}
+      .s2-pols .s2-pt{font-size:10px}
+    }
+    @media(prefers-reduced-motion:reduce){.s2-pol,.s2-pols .s2-pol,.s2-hero h1 em{animation:none}}
   </style>
   <script>
   (function(){function go(){var c=document.getElementById('s2sky');if(!c)return;var x=c.getContext('2d'),W,H,st=[];
@@ -390,7 +405,10 @@
           <p class="s2-lead">If you want to get more done in less time with AI, you're in the right place.</p>
           <div class="s2-btns"><a class="s2-btn" href="#s2-read">Read my best posts ↓</a><a class="s2-btn ghost" href="/#nx-about">Meet Lisa</a></div>
         </div>
-        <figure class="s2-pol"><img src="/images/uploads/hero-red.jpg" alt="Lisa Haven"><figcaption><span class="s2-pt">Lisa Haven ♥</span>The Founder</figcaption></figure>
+        <div class="s2-pols">
+          <figure class="s2-pol p1"><img src="/images/uploads/lisa-rose-dress.jpg" alt="Lisa Haven"><figcaption><span class="s2-pt">Lisa Haven ♥</span>The Founder</figcaption></figure>
+          <figure class="s2-pol p2"><img src="/images/uploads/family-photo.jpg" alt="Valentina, Mili, Scarlett and Lucky"><figcaption><span class="s2-pt">Lisa Haven ♥</span>My Why</figcaption></figure>
+        </div>
       </div>
     </section>
 
