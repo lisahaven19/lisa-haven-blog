@@ -201,3 +201,10 @@ a.hb-book, .hb-book a { text-decoration: none; color: inherit; }
 .shop-product-visual .hb-feature { padding: 10px 24px 30px; }
 @media (max-width: 1060px) { .shop-product, .shop-product.flip { column-gap: 56px !important; } .hb-feature .hb-book { --w: 250px; } }
 @media (max-width: 700px) { .shop-product, .shop-product.flip { row-gap: 40px !important; padding: 56px 0 !important; } }
+
+/* phones: the covers slide left as you scroll down the page (no sideways swiping needed) */
+@media (max-width: 700px) {
+  .hb-shelf-wrap.hb-scrolly { overflow: hidden; }
+  .hb-shelf-wrap.hb-scrolly .hb-shelf { overflow: visible; scroll-snap-type: none; width: max-content; will-change: transform; }
+  .hb-shelf-wrap.hb-scrolly + .hb-swipe, .hb-scrolly .hb-swipe { display: none !important; }
+}
