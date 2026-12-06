@@ -2583,6 +2583,226 @@
 </section>
 </div>
 
+<!-- ── FREE AI TOOLS ─────────────────────────────── -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap">
+<style id="tk-css">
+  .tk{padding:110px 6vw 120px;background:#fff;position:relative;overflow:hidden}
+  .tk-in{max-width:1080px;margin:0 auto}
+  .tk-head{text-align:center;max-width:680px;margin:0 auto 40px}
+  .tk-eye{font:600 12px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#a35f6d}
+  .tk-head h2{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(38px,4.6vw,64px);line-height:1.05;margin:14px 0 14px;color:#0a0a0a}
+  .tk-head h2 em{font-style:italic;font-weight:500;color:#a35f6d}
+  .tk-head p{font:400 17px/1.7 Inter,sans-serif;color:#6b635c}
+  .tk-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+  @media (max-width:640px){.tk-tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px;-webkit-overflow-scrolling:touch}.tk-tab{flex:0 0 auto;padding:13px 16px;font-size:11px}}
+  .tk-tab{font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:15px 22px;border:1px solid #0a0a0a;background:#fff;color:#0a0a0a;cursor:pointer;transition:background .3s,color .3s,transform .3s}
+  .tk-tab:hover{transform:translateY(-2px)}
+  .tk-tab.on{background:linear-gradient(90deg,#0a0a0a,#3a1a24 60%,#c47e8a);color:#fff;border-color:transparent}
+  .tk-panel{display:none;background:#F2EDE6;padding:clamp(26px,4vw,52px);min-height:420px}
+  .tk-panel.on{display:block;animation:tkIn .6s cubic-bezier(.2,.8,.2,1)}
+  @keyframes tkIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .tk-q{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(24px,2.6vw,34px);line-height:1.2;color:#0a0a0a;margin:6px 0 22px}
+  .tk-q em{font-style:italic;font-weight:500}
+  .tk-step{font:600 11px/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8079}
+  .tk-bar{height:3px;background:#e2dad0;margin:14px 0 22px}.tk-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0a0a0a,#c47e8a);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+  .tk-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+  .tk-opt{text-align:left;background:#fff;border:1px solid #e2dad0;padding:18px 18px;font:500 15px/1.4 Inter,sans-serif;color:#0a0a0a;cursor:pointer;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .3s;opacity:0;animation:tkIn .55s cubic-bezier(.2,.8,.2,1) forwards}
+  .tk-opt span{display:block;font-size:22px;margin-bottom:8px}
+  .tk-opt:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(40,30,20,.12);border-color:#c47e8a}
+  .tk-res{background:#fff;padding:clamp(24px,3vw,40px);animation:tkIn .6s cubic-bezier(.2,.8,.2,1)}
+  .tk-res .big{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(40px,5vw,68px);line-height:1;margin:10px 0 12px}
+  .tk-res .big em{font-style:italic;font-weight:500;color:#a35f6d}
+  .tk-res p{font:400 16px/1.7 Inter,sans-serif;color:#4c4540;max-width:620px}
+  .tk-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .tk-link{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;background:#0a0a0a;color:#fff;text-decoration:none;font:600 12px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;transition:transform .3s}
+  .tk-link.ghost{background:#fff;color:#0a0a0a;border:1px solid #0a0a0a}
+  .tk-link:hover{transform:translateY(-2px)}
+  .tk-again{margin-top:18px;background:none;border:0;font:500 13px Inter,sans-serif;color:#8a8079;text-decoration:underline;cursor:pointer}
+  /* savings calculator */
+  .tk-calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+  @media (max-width:820px){.tk-calc{grid-template-columns:1fr}}
+  .tk-field{margin-bottom:26px}
+  .tk-field label{display:flex;justify-content:space-between;font:600 12px/1.3 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#0a0a0a;margin-bottom:12px}
+  .tk-field label b{font-family:"Playfair Display",serif;font-size:22px;letter-spacing:0;text-transform:none;color:#a35f6d}
+  .tk-range{width:100%;-webkit-appearance:none;appearance:none;height:3px;background:#d9d0c5;outline:none}
+  .tk-range::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#0a0a0a;border:3px solid #fff;box-shadow:0 0 0 1px #0a0a0a;cursor:pointer}
+  .tk-range::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#0a0a0a;border:3px solid #fff;cursor:pointer}
+  .tk-seg{display:flex;gap:8px;flex-wrap:wrap}
+  .tk-seg button{flex:1;min-width:90px;padding:12px 10px;border:1px solid #0a0a0a;background:#fff;font:600 12px Inter,sans-serif;cursor:pointer}
+  .tk-seg button.on{background:#0a0a0a;color:#fff}
+  .tk-out{background:#0a0a0a;color:#fff;padding:clamp(24px,3vw,38px)}
+  .tk-out .k{font:600 11px/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#e0aab5}
+  .tk-out .v{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(44px,5.2vw,72px);line-height:1;margin:10px 0 18px}
+  .tk-out .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;border-top:1px solid rgba(255,255,255,.18);padding-top:16px}
+  .tk-out .row div b{display:block;font-family:"Playfair Display",serif;font-size:30px}
+  .tk-out .row div span{font:400 12px Inter,sans-serif;color:rgba(255,255,255,.65)}
+  .tk-out .note{font:italic 400 15px/1.5 "Playfair Display",serif;color:#e0aab5;margin-top:18px}
+  .tk-out .fine{font:400 11px/1.5 Inter,sans-serif;color:rgba(255,255,255,.5);margin-top:12px}
+  .tk-bars{display:flex;align-items:flex-end;gap:8px;height:70px;margin:6px 0 18px}
+  .tk-bars i{flex:1;background:rgba(255,255,255,.18);transition:height .7s cubic-bezier(.2,.8,.2,1)}
+  .tk-bars i.ai{background:linear-gradient(#e0aab5,#a35f6d)}
+  /* Luma prompt generator (Luma brand: no pink) */
+  .lm{background:#fffefa;border:1px solid #ece8e0;border-radius:32px;padding:clamp(24px,4vw,48px);position:relative;overflow:hidden;font-family:Roboto,Inter,sans-serif}
+  .lm::before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-220px;background:radial-gradient(circle,rgba(155,162,223,.45),rgba(249,217,146,.25) 45%,transparent 70%);filter:blur(10px);pointer-events:none}
+  .lm>*{position:relative}
+  .lm-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .lm-mark{font:400 26px/1 Inter,sans-serif;letter-spacing:-.01em;color:#141414}.lm-mark span{color:#a5abe2}
+  .lm-chip{font:500 11px/1 Roboto,Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px;background:#e6f3e3;color:#336e33}
+  .lm h3{font:300 clamp(28px,3.2vw,42px)/1.15 Inter,sans-serif;color:#141414;margin:22px 0 10px}
+  .lm h3 em{display:block;font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;background:linear-gradient(90deg,#5130ec,#9ba2df 55%,#f9d992);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lm p.lm-txt{font:400 16px/1.7 Roboto,Inter,sans-serif;color:#57534d;max-width:640px}
+  .lm-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+  @media (max-width:720px){.lm-form{grid-template-columns:1fr}}
+  .lm-form label{font:500 12px Roboto,Inter,sans-serif;color:#8a857d;display:block;margin-bottom:6px}
+  .lm-form select,.lm-form input{width:100%;padding:14px 16px;border:1px solid #ece8e0;border-radius:14px;background:#fff;font:400 15px Roboto,Inter,sans-serif;color:#141414;outline:none}
+  .lm-form select:focus,.lm-form input:focus{border-color:#5130ec}
+  .lm-tones{display:flex;gap:8px;flex-wrap:wrap;grid-column:1/-1}
+  .lm-tones button{padding:10px 16px;border-radius:999px;border:1px solid #ece8e0;background:#fff;font:500 13px Roboto,Inter,sans-serif;color:#57534d;cursor:pointer}
+  .lm-tones button.on{background:#f3f5fe;border-color:#5130ec;color:#5130ec}
+  .lm-go{grid-column:1/-1;justify-self:start;padding:15px 26px;border-radius:999px;border:0;background:#5130ec;color:#fff;font:500 15px Roboto,Inter,sans-serif;cursor:pointer;transition:transform .3s,box-shadow .3s}
+  .lm-go:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(81,48,236,.28)}
+  .lm-card{margin-top:22px;background:#fff;border:1px solid #ece8e0;border-radius:20px;padding:22px 24px;box-shadow:0 20px 50px rgba(20,20,20,.06);display:none}
+  .lm-card.on{display:block;animation:tkIn .5s ease}
+  .lm-card pre{white-space:pre-wrap;font:400 15px/1.7 Roboto,Inter,sans-serif;color:#141414;margin:12px 0 16px;min-height:60px}
+  .lm-card .lm-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .lm-copy{padding:10px 18px;border-radius:999px;border:1px solid #141414;background:#fff;font:500 13px Roboto,Inter,sans-serif;cursor:pointer}
+  .lm-cta{padding:10px 18px;border-radius:999px;background:#fae1a5;color:#974c24;text-decoration:none;font:500 13px Roboto,Inter,sans-serif}
+  .lm-sign{font:400 12px Roboto,Inter,sans-serif;color:#8a857d;margin-top:18px}
+</style>
+<section class="tk" id="ai-tools">
+  <div class="tk-in">
+    <div class="tk-head">
+      <div class="tk-eye">✦ Free AI tools</div>
+      <h2>Try it <em>yourself.</em></h2>
+      <p>3 free tools to help you find your AI, see your time back, and write better prompts. No sign up needed.</p>
+    </div>
+    <div class="tk-tabs" role="tablist">
+      <button class="tk-tab on" data-tk="finder" role="tab">🔎 AI Tool Finder</button>
+      <button class="tk-tab" data-tk="calc" role="tab">⏳ AI Savings Calculator</button>
+      <button class="tk-tab" data-tk="luma" role="tab">✨ Prompt Generator</button>
+    </div>
+
+    <div class="tk-panel on" id="tk-finder"><div id="tkF"></div></div>
+
+    <div class="tk-panel" id="tk-calc">
+      <div class="tk-calc">
+        <div>
+          <div class="tk-q">How much time could <em>AI give you back?</em></div>
+          <div class="tk-field"><label>Hours a week on busywork <b id="tkHv">10</b></label><input class="tk-range" id="tkH" type="range" min="1" max="40" value="10" aria-label="Hours a week on busywork"></div>
+          <div class="tk-field"><label>What your hour is worth <b id="tkRv">$50</b></label><input class="tk-range" id="tkR" type="range" min="10" max="300" step="5" value="50" aria-label="What your hour is worth"></div>
+          <div class="tk-field"><label>How much you hand to AI</label>
+            <div class="tk-seg" id="tkS"><button data-v="0.25">A little</button><button data-v="0.5" class="on">About half</button><button data-v="0.7">Most of it</button></div></div>
+          <p style="font:400 14px/1.6 Inter,sans-serif;color:#6b635c">Busywork means emails, scheduling, captions, research, invoices and first drafts.</p>
+        </div>
+        <div class="tk-out">
+          <div class="k">Time back every year</div>
+          <div class="v"><span id="tkY">0</span> hours</div>
+          <div class="tk-bars" id="tkBars"></div>
+          <div class="row"><div><b id="tkW">0</b><span>hours back each week</span></div><div><b id="tkD">$0</b><span>worth of your time each year</span></div></div>
+          <div class="note" id="tkN"></div>
+          <div class="fine">A simple estimate to help you plan, not a promise.</div>
+          <div class="tk-links"><a class="tk-link ghost" style="background:transparent;color:#fff;border-color:#fff" href="/blog/ai-tools-for-entrepreneurs/">The 9 AI tools I use →</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tk-panel" id="tk-luma" style="background:transparent;padding:0">
+      <div class="lm">
+        <div class="lm-top"><div class="lm-mark"><span>Luma</span>Prompt</div><span class="lm-chip">Free mini version</span></div>
+        <h3>The art of asking,<em>perfected for AI.</em></h3>
+        <p class="lm-txt">LUMAPROMPT.AI is my prompt generator and library of prompts written by real human experts, made for women who expect more from AI. Better questions, better results. Try a mini version right here.</p>
+        <div class="lm-form">
+          <div><label for="lmT">What do you need?</label>
+            <select id="lmT"><option value="caption">An Instagram caption</option><option value="email">An email to a client</option><option value="plan">A simple business plan</option><option value="product">A product description</option><option value="meal">A weekly meal plan</option><option value="job">A job post to hire help</option></select></div>
+          <div><label for="lmA">What is it about?</label><input id="lmA" placeholder="My new candle launch" maxlength="120"></div>
+          <div class="lm-tones" id="lmTone"><button class="on">Warm</button><button>Confident</button><button>Playful</button><button>Professional</button></div>
+          <button class="lm-go" id="lmGo">Generate my prompt</button>
+        </div>
+        <div class="lm-card" id="lmCard">
+          <span class="lm-chip" style="background:#e9e8fb;color:#3a33a8">Your prompt</span>
+          <pre id="lmOut"></pre>
+          <div class="lm-row"><button class="lm-copy" id="lmCopy">Copy prompt</button><a class="lm-cta" href="https://www.lumaprompt.ai" target="_blank" rel="noopener">Get the full prompt library at lumaprompt.ai →</a></div>
+        </div>
+        <div class="lm-sign">Built by a woman, for women.</div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+(()=>{
+  const B='';
+  document.querySelectorAll('.tk-tab').forEach(t=>t.addEventListener('click',()=>{
+    document.querySelectorAll('.tk-tab').forEach(x=>x.classList.toggle('on',x===t));
+    document.querySelectorAll('.tk-panel').forEach(p=>p.classList.toggle('on',p.id==='tk-'+t.dataset.tk));
+  }));
+  /* AI Tool Finder */
+  const Q=[
+    ['What do you want AI to help with <em>most?</em>',[['✍️','Writing and emails',{claude:2,chatgpt:1}],['🖼️','Images and photos',{chatgpt:3}],['🔍','Research and answers',{perplexity:3,gemini:1}],['💼','Running my business',{bot:2,claude:1}],['👩‍👧','Busy mom life',{chatgpt:2,claude:1}]]],
+    ['How do you like to <em>work?</em>',[['🎙️','Talk to it by voice',{claude:2,chatgpt:1}],['💬','Type and chat',{chatgpt:1,claude:1}],['▶️','Inside Google, Gmail and YouTube',{gemini:3}],['⚙️','Set it up once, let it run',{bot:3}]]],
+    ['What matters most to <em>you?</em>',[['🤍','Sounding like a real human',{claude:3}],['⚡','Fast answers with sources',{perplexity:2,gemini:1}],['💸','Free to start',{chatgpt:1,gemini:1,perplexity:1}],['🔒','Privacy and safety',{claude:2,bot:1}]]]
+  ];
+  const R={
+    claude:['Claude','Your perfect match is','Claude writes like a real person, thinks things through, and is what I use to build my blog and run my businesses by voice.',[['Claude vs ChatGPT','claude-vs-chatgpt'],['How I use Claude voice mode','how-to-use-claude-voice-mode']]],
+    chatgpt:['ChatGPT','Your perfect match is','ChatGPT is the all-rounder: great for everyday questions, images and quick help, and it is what most people start with.',[['How to ask ChatGPT better questions','how-to-ask-chatgpt-better-questions'],['30 ChatGPT codes for business','chatgpt-codes']]],
+    gemini:['Gemini','Your perfect match is','Gemini lives inside Google, so it is amazing with YouTube, Gmail and Docs. I use it to turn long videos into step by step plans.',[['Summarize YouTube videos with Gemini','summarize-youtube-videos-with-gemini'],['The 9 AI tools I use','ai-tools-for-entrepreneurs']]],
+    perplexity:['Perplexity','Your perfect match is','Perplexity is like Google with answers: fast research with sources you can check. Perfect when you need facts, not fluff.',[['The 9 AI tools I use','ai-tools-for-entrepreneurs'],['Claude vs ChatGPT','claude-vs-chatgpt']]],
+    bot:['Your own AI bot','You are ready for','You do not need another chat app. You need a bot that works for you all day. Mine runs my creator program for about $5 a month.',[['My AI bot vs Grok','grok-bot-vs-my-own-ai-bot'],['AI agent vs chatbot','ai-agent-vs-chatbot']]]
+  };
+  const F=document.getElementById('tkF');let step=0,score={};
+  function ask(){
+    const [q,opts]=Q[step];
+    F.innerHTML=`<div class="tk-step">Question ${step+1} of ${Q.length}</div><div class="tk-bar"><i style="width:${step/Q.length*100}%"></i></div><div class="tk-q">${q}</div><div class="tk-opts">${opts.map((o,i)=>`<button class="tk-opt" data-i="${i}" style="animation-delay:${i*70}ms"><span>${o[0]}</span>${o[1]}</button>`).join('')}</div>`;
+    requestAnimationFrame(()=>{const b=F.querySelector('.tk-bar i');if(b)b.style.width=((step)/Q.length*100)+'%'});
+    F.querySelectorAll('.tk-opt').forEach(b=>b.addEventListener('click',()=>{
+      const w=opts[+b.dataset.i][2];for(const k in w)score[k]=(score[k]||0)+w[k];
+      step++;step<Q.length?ask():show();
+    }));
+  }
+  function show(){
+    const best=Object.entries(score).sort((a,b)=>b[1]-a[1])[0][0],r=R[best];
+    F.innerHTML=`<div class="tk-bar"><i style="width:100%"></i></div><div class="tk-res"><div class="tk-step">${r[1]}</div><div class="big">${r[0].replace(/(\S+)$/,'<em>$1</em>')}</div><p>${r[2]}</p><div class="tk-links">${r[3].map((l,i)=>`<a class="tk-link${i?' ghost':''}" href="${B}/blog/${l[1]}/">${l[0]} →</a>`).join('')}</div><button class="tk-again" id="tkAgain">Take it again</button></div>`;
+    document.getElementById('tkAgain').onclick=()=>{step=0;score={};ask()};
+  }
+  ask();
+  /* Savings calculator */
+  const H=document.getElementById('tkH'),Rt=document.getElementById('tkR'),S=document.getElementById('tkS'),bars=document.getElementById('tkBars');
+  bars.innerHTML='<i></i><i></i><i></i><i></i><i class="ai"></i><i class="ai"></i><i class="ai"></i><i class="ai"></i>';
+  let share=.5,cur={y:0,w:0,d:0};
+  const fmt=n=>Math.round(n).toLocaleString('en-US');
+  function tween(id,from,to,pre){const el=document.getElementById(id),t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/700),v=from+(to-from)*(1-Math.pow(1-k,3));el.textContent=(pre||'')+fmt(v);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+  function calc(){
+    const h=+H.value,r=+Rt.value,w=h*share,y=w*48,d=y*r;
+    document.getElementById('tkHv').textContent=h;document.getElementById('tkRv').textContent='$'+r;
+    tween('tkY',cur.y,y);tween('tkW',cur.w,w);tween('tkD',cur.d,d,'$');cur={y,w,d};
+    const weeks=y/40;document.getElementById('tkN').textContent=weeks>=1?`That is about ${fmt(weeks)} full work week${weeks>=1.5?'s':''} back every year.`:'Every hour back counts.';
+    const bs=bars.querySelectorAll('i');bs.forEach((b,i)=>{const before=i<4;b.style.height=(before?100:Math.max(6,(1-share)*100))*(.72+((i%4)*.09))+'%'});
+  }
+  [H,Rt].forEach(e=>e.addEventListener('input',calc));
+  S.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{S.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));share=+b.dataset.v;calc()}));
+  const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){calc();io.disconnect()}},{threshold:.2});io.observe(document.getElementById('ai-tools'));
+  document.querySelector('[data-tk="calc"]').addEventListener('click',()=>{cur={y:0,w:0,d:0};calc()});
+  /* Luma mini prompt generator */
+  let tone='Warm';
+  document.querySelectorAll('#lmTone button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#lmTone button').forEach(x=>x.classList.toggle('on',x===b));tone=b.textContent}));
+  const T={
+    caption:['a social media strategist for women-led brands','Write 3 Instagram caption options','Start each with a hook in the first line, keep it under 120 words, end with a simple question to get comments, and add 5 relevant hashtags.'],
+    email:['a client relations expert','Write a short email to a client','Keep it clear and kind, under 150 words, with 1 clear next step and a friendly sign-off.'],
+    plan:['a small business coach','Write a 1-page business plan','Include who it is for, the problem it solves, pricing, 3 ways to get the first 10 customers, and a 30-day action list.'],
+    product:['an ecommerce copywriter','Write a product description','Lead with the feeling and the result, list 3 benefits, answer 1 common objection, and end with a gentle call to action.'],
+    meal:['a nutrition-savvy family meal planner','Make a 7-day dinner plan','Keep each dinner under 30 minutes, reuse ingredients to save money, and finish with 1 grocery list grouped by store section.'],
+    job:['a hiring expert for small businesses','Write a job post','Make it warm and clear: what they will do, who thrives in this role, the pay range placeholder, and how to apply in 1 step.']
+  };
+  const out=document.getElementById('lmOut'),card=document.getElementById('lmCard');let timer;
+  document.getElementById('lmGo').addEventListener('click',()=>{
+    const k=document.getElementById('lmT').value,a=(document.getElementById('lmA').value.trim()||'my business').slice(0,120),t=T[k];
+    const text=`Act as ${t[0]}. ${t[1]} about "${a}". Use a ${tone.toLowerCase()} tone that sounds like a real woman talking, not like AI. ${t[2]} Before you write, ask me 2 quick questions if anything important is missing.`;
+    card.classList.add('on');clearInterval(timer);out.textContent='';let i=0;
+    timer=setInterval(()=>{i+=3;out.textContent=text.slice(0,i);if(i>=text.length)clearInterval(timer)},16);
+  });
+  document.getElementById('lmCopy').addEventListener('click',e=>{const t=out.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{e.target.textContent='Copied ✓';setTimeout(()=>e.target.textContent='Copy prompt',1800)}).catch(()=>{e.target.textContent='Select and copy'})});
+})();
+</script>
+
   <!-- ── QUOTE ───────────────────────────────────── -->
   <section class="quote-band">
     <div class="quote-band-inner reveal">
