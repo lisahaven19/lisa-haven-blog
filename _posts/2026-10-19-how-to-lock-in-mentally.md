@@ -128,6 +128,8 @@ A well known study from University College London found it took people an averag
 
 So if you start this week, you could finish 2026 with a habit that runs on its own. That is a real head start on next year.
 
+Locking in gets easier once you know [how to build mental toughness as a woman](https://lisahaven.co/blog/how-to-build-mental-toughness-as-a-woman/), 1 hard thing at a time.
+
 ## Tools I use to stay locked in
 
 *Some links below may be affiliate links, which means I may earn a small commission at no extra cost to you. I only share tools I really use.*

@@ -150,6 +150,8 @@ Write down 1 area where you need to keep fighting, and 1 area where you need to 
 
 And if you want more on this way of thinking, read [the part of the law of attraction nobody tells you](https://lisahaven.co/blog/i-manifested-three-companies-heres-the-part-the-law-of-attraction-crowd-wont-tell-you/).
 
+Want to go deeper? Here is [how to build mental toughness as a woman](https://lisahaven.co/blog/how-to-build-mental-toughness-as-a-woman/), with the cookie jar trick I use every time I want to quit.
+
 ## FAQ
 
 ### Who said "how you do one thing is how you do everything"?
