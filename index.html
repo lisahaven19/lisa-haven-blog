@@ -3908,13 +3908,7 @@ function setup(){
   for(let i=0;i<cd.length;i++){cd[i]=(Math.random()*2-1)*.012;if(Math.random()<.0006)cd[i]+=(Math.random()*2-1)*.5}
   crackleSrc=ac.createBufferSource();crackleSrc.buffer=cb;crackleSrc.loop=true;
   const cf=ac.createBiquadFilter();cf.type='bandpass';cf.frequency.value=2500;cf.Q.value=.6;
-  const cg=ac.createGain();cg.gain.value=.35;crackleSrc.connect(cf);cf.connect(cg);cg.connect(master);crackleSrc.start();
-  /* soft rain on the window */
-  const rb=ac.createBuffer(2,ac.sampleRate*6,ac.sampleRate);
-  for(let c=0;c<2;c++){const d=rb.getChannelData(c);let b=0;for(let i=0;i<d.length;i++){b=b*.985+(Math.random()*2-1)*.06;d[i]=b*.9+(Math.random()*2-1)*.012;if(Math.random()<.0009)d[i]+=(Math.random()*2-1)*.18}}
-  const rain=ac.createBufferSource();rain.buffer=rb;rain.loop=true;
-  const rf=ac.createBiquadFilter();rf.type='bandpass';rf.frequency.value=1400;rf.Q.value=.4;
-  const rg=ac.createGain();rg.gain.value=.55;rain.connect(rf);rf.connect(rg);rg.connect(master);rain.start();
+  const cg=ac.createGain();cg.gain.value=.16;crackleSrc.connect(cf);cf.connect(cg);cg.connect(master);crackleSrc.start();
   /* tape wobble on the keys */
   wob=ac.createOscillator();wob.frequency.value=.35;wobG=ac.createGain();wobG.gain.value=6;wob.connect(wobG);wob.start();
 }
@@ -3929,11 +3923,18 @@ function keys(t,notes){ /* mellow electric piano */
 function bass(t,n,d){const o=ac.createOscillator(),g=ac.createGain(),f=ac.createBiquadFilter();o.type='triangle';o.frequency.value=N(n);f.type='lowpass';f.frequency.value=380;
   g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.32,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(f);f.connect(g);out(g,0);o.start(t);o.stop(t+d+.05)}
 function kick(t){const o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(110,t);o.frequency.exponentialRampToValueAtTime(42,t+.14);
-  g.gain.setValueAtTime(.34,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g);out(g,0);o.start(t);o.stop(t+.35)}
+  g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g);out(g,0);o.start(t);o.stop(t+.35)}
 function hit(t,type){const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=noise;
-  if(type==='snare'){f.type='bandpass';f.frequency.value=1300;f.Q.value=.9;g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.2)}
-  else{f.type='highpass';f.frequency.value=6500;g.gain.setValueAtTime(type==='hatAcc'?.022:.012,t);g.gain.exponentialRampToValueAtTime(.001,t+.05)}
+  if(type==='snare'){f.type='bandpass';f.frequency.value=1800;f.Q.value=.5;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.035,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+.28)}
+  else{f.type='highpass';f.frequency.value=6500;g.gain.setValueAtTime(type==='hatAcc'?.012:.006,t);g.gain.exponentialRampToValueAtTime(.001,t+.05)}
   s.connect(f);f.connect(g);out(g,type==='snare'?.4:0);s.start(t);s.stop(t+.25)}
+/* soft jazzy melody, like a muted vibraphone */
+const MEL=[[[0,76],[3,74],[6,72],[10,69]],[[2,71],[6,74],[8,76],[12,74]],[[0,74],[4,71],[8,67],[14,71]],[[2,70],[6,69],[10,67],[12,64]]];
+function vibe(t,n,d){const g=ac.createGain(),o=ac.createOscillator(),o2=ac.createOscillator(),f=ac.createBiquadFilter();
+  o.type='sine';o2.type='sine';o.frequency.value=N(n);o2.frequency.value=N(n+12);const g2=ac.createGain();g2.gain.value=.18;
+  f.type='lowpass';f.frequency.value=1800;o.connect(f);o2.connect(g2);g2.connect(f);f.connect(g);
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+d);
+  out(g,.7);o.start(t);o2.start(t);o.stop(t+d+.05);o2.stop(t+d+.05)}
 function schedule(){
   while(nextT<ac.currentTime+.15){
     const s=step%64,bar=Math.floor(s/16),b=s%16,sw=(b%2)?S16*.22:0,t=nextT+sw;
@@ -3942,7 +3943,8 @@ function schedule(){
     if(b===0)bass(t,BASS[bar],1.1);
     if(b===7)bass(t,BASS[bar]+7,.4);
     if(b===10)bass(t,BASS[bar],.9);
-    if(b===0||b===7||b===10)kick(t);
+    if(step%128>=64)MEL[bar].forEach(([at,n])=>{if(at===b)vibe(t,n,1.6)});
+    if(b===0||b===10)kick(t);
     if(b===4||b===12)hit(t,'snare');
     if(b%2===0)hit(t,b%4===2?'hatAcc':'hat');
     nextT+=S16;step++;
