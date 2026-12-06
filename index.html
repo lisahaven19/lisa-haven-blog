@@ -2239,14 +2239,26 @@
   .pol .cap,.card .body{border-top:3px double var(--ink);margin-top:10px}
   .pol .cap{padding:14px 4px 18px;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(15px,1.2vw,19px);line-height:1.3;min-height:68px}
   @media (max-width:760px){
-    .shut,.paper{display:none}
     .snd{bottom:12px;right:12px;padding:8px 12px}
     .scroll-cue{display:none}
-    .gather{height:auto}
-    .stage{position:relative;height:auto;padding:60px 6vw 40px}
-    .intro{position:relative;left:auto;top:auto;transform:none;max-width:none;margin-bottom:30px}
-    .pile-m{display:flex;gap:14px;overflow-x:auto;padding:20px 4px 30px;scroll-snap-type:x mandatory}
-    .pol{position:relative;flex:0 0 74vw;scroll-snap-align:center;transform:rotate(var(--r))!important}
+    /* phones: same shutter, newspaper and Polaroid pile, sized for a small screen */
+    .intro{left:6vw;right:6vw;top:31%;max-width:none}
+    .intro h2{font-size:34px}
+    .intro p{font-size:15px;margin-top:14px;padding-top:12px}
+    .intro p::first-letter{font-size:44px}
+    .intro .btn-primary{margin-top:16px;padding:13px 26px}
+    .pol{width:46vw}
+    .pol .cap{font-size:12px;min-height:44px;padding:9px 2px 10px}
+    .dl span:first-child{font-size:10px}.dl{font-size:8px}
+    .paper{width:92vw;height:76vh;padding:16px 16px}
+    .paper .top span:nth-child(3),.paper .sub span:nth-child(2){display:none}
+    .paper .mast{font-size:44px}
+    .paper .body2{grid-template-columns:1fr;gap:12px;height:calc(100% - 150px)}
+    .paper .lead{grid-template-columns:1fr;border-right:0;padding-right:0;grid-template-rows:auto 1fr auto}
+    .paper .lead h3{font-size:22px}
+    .paper .lead p{font-size:12.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .paper .side{display:none}
+    .shut .lbl b{font-size:40px}
   }
   .grid-wrap{padding:110px 6vw 140px}
   .grid-head{text-align:center;margin:0 auto 64px;max-width:1240px;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:18px 0 14px}
@@ -3294,7 +3306,9 @@ const hwEls=[...h2.querySelectorAll('.hw')],rests=[...document.querySelectorAll(
 
 /* Polaroids: the newest posts; videos sit on top of the pile */
 const scatter=[[9,26,-3],[31,22,2],[55,24,-2],[80,26,3],[14,72,2.5],[38,68,-2.5],[64,66,2],[88,70,-3],[52,98,1]];
-const pileSpot=[[70,49,-5],[77,47,4],[69,54,2],[78,53,-4],[73,46,5],[68,51,-3],[79,50,3],[72,53,-1.5],[74,51,1]];
+const pileSpotD=[[70,49,-5],[77,47,4],[69,54,2],[78,53,-4],[73,46,5],[68,51,-3],[79,50,3],[72,53,-1.5],[74,51,1]];
+const pileSpotM=[[44,78,-5],[56,76,4],[46,80,2],[57,79,-4],[50,75,5],[43,77,-3],[58,78,3],[48,79,-1.5],[52,77,1]];
+let pileSpot=pileSpotD;
 const pile=document.getElementById('pile');let pols=[];
 const paper=document.getElementById('paper'),blades=document.getElementById('blades'),shutLbl=document.getElementById('shutLbl');
 const BL=[...Array(8)].map(()=>{const p=document.createElementNS('http://www.w3.org/2000/svg','polygon');p.setAttribute('fill','url(#bl)');p.setAttribute('stroke','#3a3a3a');p.setAttribute('stroke-width','.5');blades.appendChild(p);return p});
@@ -3359,7 +3373,8 @@ function frame(){
     document.getElementById('flash').style.opacity=reduce?0:fl;
     if(introDone)cue.style.opacity=1-clamp(hp*20);
   }
-  if(wide){
+  if(true){
+    pileSpot=wide?pileSpotD:pileSpotM;
     const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight;
     const P0=clamp(-r.top/total),tp=clamp(P0/0.5),p=clamp((P0-0.45)/0.55),e=ease(clamp(p/0.5)),v=clamp((p-0.8)/0.2);
     { /* camera shutter: the iris opens onto her newspaper front page */
