@@ -2111,6 +2111,23 @@
 
 <!-- New homepage intro and Latest Stories (Dec 2026) -->
 <style id="nx-css">
+  .stats{flex-wrap:wrap}
+  .stats div{min-width:25%}
+  .nx-graphs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+  @media (max-width:640px){.nx-graphs{grid-template-columns:1fr}.stats div{min-width:50%}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid #cfc8bd}}
+  .gcard{background:#fff;border:1px solid #e9e3db;padding:16px 18px 14px}
+  .gcard h4{font-size:10px;letter-spacing:.16em;white-space:nowrap;gap:8px;text-transform:uppercase;font-weight:600;color:var(--muted);margin:0 0 12px;display:flex;justify-content:space-between}
+  .gcard h4 em{font-style:normal;color:var(--rose-text)}
+  .gbars{display:flex;align-items:flex-end;gap:6px;height:92px}
+  .gbars i{flex:1;background:#111;height:var(--h);transform:scaleY(0);transform-origin:bottom;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);position:relative}
+  .gbars i.last{background:linear-gradient(#a35f6d,#c98a96)}
+  .gbars i b{position:absolute;top:-16px;left:50%;transform:translateX(-50%);font:600 10px Inter,sans-serif;color:#111;opacity:0;transition:opacity .4s .9s}
+  .glab{display:flex;gap:6px;margin-top:6px}.glab span{flex:1;text-align:center;font-size:9px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+  .gcat{display:grid;grid-template-columns:auto 1fr auto;gap:7px 10px;align-items:center;font-size:12px}
+  .gcat .tr{height:8px;background:#f1ece5;overflow:hidden}.gcat .tr i{display:block;height:100%;width:var(--w);background:#111;transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+  .gcat .tr i.r{background:linear-gradient(90deg,#a35f6d,#c98a96)}.gcat b{font-weight:600}
+  .gon .gbars i{transform:scaleY(1)}.gon .gbars i b{opacity:1}.gon .gcat .tr i{transform:scaleX(1)}
+
   /* paper texture on cream sections, clean white first section */
   body{background-color:var(--cream)!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .25  0 0 0 .09 0'/%3E%3C/filter%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .05' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .3  0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23f)'/%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")!important;background-size:300px 300px}
   .ai-corner,.quote-band,.founder,.contact{background:transparent!important}
@@ -2359,7 +2376,7 @@
         <div class="shine" id="shine" aria-hidden="true"></div>
       </div>
     </div>
-    <div class="tag"><div class="t1">Running 3 businesses with AI</div><div class="t2">Faith first. Mom of 3. Founder, CEO and AI blogger.</div><div class="t3">☀ Boca Raton ☀</div></div>
+    <div class="tag"><div class="t1">My life, my businesses, and the AI that helps me run it all</div><div class="t2">Faith first. Mom of 3. Founder, CEO and AI blogger.</div><div class="t3">☀ Boca Raton ☀</div></div>
     <div class="meet" id="meetWrap">
       <div class="lines" id="lines"><div class="ey">✦ Meet Lisa</div></div>
       <div class="stack" id="stack"></div>
@@ -2379,11 +2396,11 @@
         <div class="pol2 p-me"><div class="dl"><span>Lisa Haven ♥</span><span>The Founder</span></div><div class="ph tall"><img src="/images/uploads/lisa-photo.jpg" alt="Lisa Haven"></div><div class="cap">Lisa Haven</div></div>
         <div class="pol2 p-kids"><div class="dl"><span>Lisa Haven ♥</span><span>My Why</span></div><div class="ph tall"><img src="/images/uploads/family-photo.jpg" alt="Valentina, Mili, Scarlett, and Lucky"></div><div class="cap">Valentina, Mili, Scarlett &amp; Lucky</div></div>
       </div>
-      <p class="why">Every decision I make starts with 3 names: <b>Valentina, Mili, and Scarlett.</b> My daughters are my biggest purpose, the reason behind every company, every early morning, every leap of faith.</p>
+      <p class="why">Every decision I make starts with 3 names: <b>Valentina, Mili, and Scarlett.</b> My daughters are my biggest purpose, the reason behind every business, every early morning, every leap of faith.</p>
     </div>
     <div class="txt">
       <h2>Hi, I'm <em>Lisa.</em></h2>
-      <p class="kicker">Three companies. Three daughters. One relentless vision. Building something extraordinary, on my own terms.</p>
+      <p class="kicker">Three businesses. Three daughters. One relentless vision. Building something extraordinary, on my own terms.</p>
       <p class="lead">I'm a 41-year-old Brazilian founder, a mother of 3, and a serial entrepreneur based in Florida. I spent 8 years as a professional photographer before building 3 brands at the intersection of technology, beauty, and women's empowerment.</p>
       <ul>
         <li><a href="https://www.vixaapp.ai" target="_blank" rel="noopener"><b>VIXA</b></a><span>An artificial intelligence dating clarity app</span></li>
@@ -2391,7 +2408,7 @@
         <li><a href="https://www.havenly.co" target="_blank" rel="noopener"><b>HAVENLY</b></a><span>A Gen Z makeup remover wipe with its eyes on Sephora shelves <em class="dream">(hey, a girl can dream ✨)</em></span></li>
       </ul>
       <p>This blog is where I share the real journey: building 3 brands while raising my 3 daughters, using artificial intelligence every day to work smarter (tips included), closet pieces up for resale, and the places I travel, with itineraries worth saving. No filter. No apologies.</p>
-      <div class="stats"><div><b>3</b><span>Companies</span></div><div><b>3</b><span>Daughters</span></div><div><b>∞</b><span>Drive</span></div></div>
+      <div class="stats" id="nxStats"><div><b data-to="3">3</b><span>Businesses</span></div><div><b data-to="3">3</b><span>Daughters</span></div><div><b data-k="posts" data-to="0">0</b><span>Posts</span></div><div><b data-k="mins" data-to="0">0</b><span>Minutes read</span></div></div><div class="nx-graphs" id="nxGraphs"></div>
       <div class="links"><a class="btn-primary" href="/blog">Read the Blog</a><a class="btn-ghost" href="#founder">My Story</a></div>
     </div>
   </div>
@@ -2548,7 +2565,7 @@
         <h2 class="founder-name">Lisa Haven</h2>
         <p class="founder-title">Founder &amp; Chief Executive Officer · HAVENLY · VIXA · LUMAPROMPT.AI</p>
 
-        <p class="founder-body">Every decision I make starts with three names: <strong>Valentina, Mili, and Scarlett</strong>. My daughters are my biggest purpose, the reason behind every company, every early morning, every leap of faith. I think of them before anything else, because they matter the most. My oldest is fifteen and about to get her driving permit. Time flies, and it reminds me every single day why I'm building this now, not someday.</p>
+        <p class="founder-body">Every decision I make starts with three names: <strong>Valentina, Mili, and Scarlett</strong>. My daughters are my biggest purpose, the reason behind every business, every early morning, every leap of faith. I think of them before anything else, because they matter the most. My oldest is fifteen and about to get her driving permit. Time flies, and it reminds me every single day why I'm building this now, not someday.</p>
 
         <p class="founder-body">HAVENLY is truly a family company: I'm building it <strong>with my two older daughters</strong>, who will be right beside me in the marketing and appearances as the brand grows. Watch our growth! And through every late night, <strong>Lucky</strong>, my dog and most loyal teammate, is curled up next to me. One day I'll launch a pet product in his honor… but for now, my whole focus is on the three.</p>
 
@@ -3444,9 +3461,22 @@ function buildGrid(list){
   grid.querySelectorAll('.card').forEach(c=>io.observe(c));
   grid.querySelectorAll('video').forEach(v=>{v.muted=true;const pl=v.play();if(pl&&pl.catch)pl.catch(()=>{})});
 }
+function nxStats(list){
+  const box=document.getElementById('nxGraphs'),st=document.getElementById('nxStats');if(!box||!list.length)return;
+  const mins=list.reduce((a,p)=>a+(parseInt(String(p.readTime||'').replace(/\D/g,''))||0),0);
+  st.querySelector('[data-k=posts]').dataset.to=list.length;st.querySelector('[data-k=mins]').dataset.to=mins;
+  const by={};list.forEach(p=>{const k=String(p.date).slice(0,7);by[k]=(by[k]||0)+1});
+  const now=new Date(),ms=[];for(let i=5;i>=0;i--){const d=new Date(now.getFullYear(),now.getMonth()-i,1);ms.push([d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'),d.toLocaleString('en-US',{month:'short'})])}
+  const mx=Math.max(1,...ms.map(m=>by[m[0]]||0));
+  const cats={};list.forEach(p=>{const c=p.category||'Other';cats[c]=(cats[c]||0)+1});const top=Object.entries(cats).sort((a,b)=>b[1]-a[1]).slice(0,4),cm=top[0][1];
+  box.innerHTML=`<div class="gcard"><h4><span>Posts per month</span><em>Last 6 months</em></h4><div class="gbars">${ms.map((m,i)=>`<i class="${i==5?'last':''}" style="--h:${Math.max(4,(by[m[0]]||0)/mx*100)}%;transition-delay:${i*90}ms"><b>${by[m[0]]||0}</b></i>`).join('')}</div><div class="glab">${ms.map(m=>`<span>${m[1]}</span>`).join('')}</div></div>
+  <div class="gcard"><h4><span>What I write about</span><em>${list.length} posts</em></h4><div class="gcat">${top.map(([c,n],i)=>`<span>${c.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</span><div class="tr"><i class="${i?'':'r'}" style="--w:${n/cm*100}%;transition-delay:${i*120}ms"></i></div><b>${n}</b>`).join('')}</div></div>`;
+  const run=()=>{box.classList.add('gon');st.querySelectorAll('b[data-to]').forEach(b=>{const to=+b.dataset.to,t0=performance.now();const tick=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));b.textContent=v.toLocaleString();if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)})};
+  const ob=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){run();ob.disconnect()}},{threshold:.3});ob.observe(box);
+}
 fetch('/blog-posts.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(d=>{
   const list=(d||[]).filter(p=>!p.draft).sort((a,b)=>new Date(b.date)-new Date(a.date));
-  buildPaper(list.map(p=>Object.assign({},p,{title:esc(p.title),excerpt:esc(p.excerpt||''),dt:esc(fmt(p.date))})),media);buildPile(list);buildGrid(list);
+  buildPaper(list.map(p=>Object.assign({},p,{title:esc(p.title),excerpt:esc(p.excerpt||''),dt:esc(fmt(p.date))})),media);buildPile(list);buildGrid(list);nxStats(list);
 }).catch(()=>{});
 }
 </script>
