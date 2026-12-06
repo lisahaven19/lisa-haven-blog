@@ -100,3 +100,15 @@ footer .footer-col a:hover, footer .footer-essentials a:hover { color: #C47E8A !
 footer .footer-essentials a + a::before { color: #C47E8A !important; }
 footer .footer-copy { color: rgba(10,10,10,0.55) !important; }
 html body footer .footer-bottom .footer-tagline, html body footer .footer-tagline { color: #0A0A0A !important; -webkit-text-fill-color: #0A0A0A !important; background: none !important; text-shadow: none !important; }
+
+/* Signature name at the bottom left of the footer */
+html body footer .footer-bottom { display: flex !important; flex-direction: row !important; align-items: flex-end !important; justify-content: space-between !important; text-align: left !important; gap: 16px !important; }
+footer .footer-sign { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+footer .fs-name { font-family: "Playfair Display", Georgia, serif; font-size: 30px; line-height: 1; color: #0A0A0A; font-weight: 400; letter-spacing: -0.01em; }
+footer .fs-name em { font-style: italic; background: linear-gradient(90deg, #C47E8A, #e8c4cb 50%, #C47E8A); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+@media (max-width: 760px) {
+  html body footer .footer-bottom { flex-direction: column !important; align-items: flex-start !important; padding: 22px 22px 28px !important; gap: 10px !important; }
+  footer .fs-name { font-size: 26px; }
+  footer .footer-copy { font-size: 10px !important; white-space: nowrap; }
+  html body footer .footer-tagline { font-size: 14px !important; text-align: left !important; margin: 0 !important; }
+}
