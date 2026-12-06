@@ -2189,10 +2189,11 @@
   .nx-about li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #cfc8bd;font-size:15px}
   .nx-about li b{font-family:"Playfair Display",serif;font-size:19px}
   @media (max-width:760px){.nx-about .cols{grid-template-columns:1fr;gap:40px}.nx-about .photos{height:118vw}}
-  .gather{height:620vh;position:relative}
+  .gather{height:560vh;position:relative}
   .shut{position:absolute;inset:0;z-index:6;pointer-events:none}
-  .shut svg{width:100%;height:100%;display:block}
-  .shut .lbl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;text-align:center;font-size:12px;letter-spacing:.42em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+  .shut{perspective:1000px}
+  .shut svg{width:100%;height:100%;display:block;will-change:transform;transform-origin:50% 50%;overflow:visible}
+  .shut .lbl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;z-index:2;text-shadow:0 2px 12px rgba(0,0,0,.6);text-align:center;font-size:12px;letter-spacing:.42em;text-transform:uppercase;font-weight:600;white-space:nowrap}
   .shut .lbl b{display:block;margin-top:14px;font-family:"Playfair Display",serif;font-weight:900;letter-spacing:.02em;text-transform:none;font-size:clamp(40px,5vw,78px);line-height:1}
   .paper{position:absolute;left:50%;top:calc(50% + 30px);width:min(1040px,90vw);height:min(78vh,720px);transform:translate(-50%,-50%);background:#FBF8F2;box-shadow:0 30px 80px rgba(40,30,20,.22);padding:26px 34px;z-index:3;overflow:hidden;opacity:0;color:var(--ink)}
   .paper .top{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:8px}
@@ -2461,7 +2462,25 @@
       </div>
     </div>
     <div class="paper" id="paper"></div>
-    <div class="shut" id="shut"><svg viewBox="-100 -100 200 200" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="bl" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="scale(160)"><stop offset="0" stop-color="#2b2b2b"/><stop offset="1" stop-color="#0a0a0a"/></radialGradient></defs><g id="blades"></g><circle r="150" fill="none" stroke="#0a0a0a" stroke-width="40"/></svg><div class="lbl" id="shutLbl">✦ Step into my world<b>The Journal</b></div></div>
+    <div class="shut" id="shut"><svg id="lensSvg" viewBox="-100 -100 200 200" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <clipPath id="hole"><circle r="47"/></clipPath>
+        <radialGradient id="body" r="1" cx="0" cy="0" gradientUnits="userSpaceOnUse" gradientTransform="scale(140)"><stop offset=".3" stop-color="#1c1c1c"/><stop offset="1" stop-color="#050505"/></radialGradient>
+        <linearGradient id="metal" x1="-60" y1="-60" x2="60" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d9d6d0"/><stop offset=".35" stop-color="#6d6a66"/><stop offset=".55" stop-color="#f4f1ec"/><stop offset=".8" stop-color="#4a4845"/><stop offset="1" stop-color="#9a9792"/></linearGradient>
+        <radialGradient id="glass" cx="-14" cy="-18" r="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#9fb4d8" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+        <path id="ringPath" d="M -55.5 0 A 55.5 55.5 0 1 1 55.5 0 A 55.5 55.5 0 1 1 -55.5 0"/>
+      </defs>
+      <path d="M-900-900H900V900H-900Z M0-62A62 62 0 1 0 0 62A62 62 0 1 0 0-62Z" fill="url(#body)" fill-rule="evenodd"/>
+      <circle r="58.5" fill="none" stroke="#111" stroke-width="7"/>
+      <circle r="58.5" fill="none" stroke="#3a3a3a" stroke-width="6" stroke-dasharray=".7 .7"/>
+      <text font-size="2.6" letter-spacing="1.2" fill="#d8d3cc" font-family="Inter,sans-serif" font-weight="600"><textPath href="#ringPath">LISA HAVEN ✦ 50mm f/1.4 ✦ SOFT LUXURY ✦ QUIET POWER ✦ HIGH STANDARDS ✦ BOCA RATON ✦</textPath></text>
+      <circle r="52" fill="none" stroke="url(#metal)" stroke-width="3.2"/>
+      <circle r="49" fill="none" stroke="#0a0a0a" stroke-width="3"/>
+      <g clip-path="url(#hole)"><g id="blades"></g></g>
+      <circle r="47" fill="url(#glass)" pointer-events="none"/>
+      <path d="M -30 -30 A 42 42 0 0 1 10 -42" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M 26 30 A 40 40 0 0 1 4 41" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width=".8" stroke-linecap="round"/>
+    </svg><div class="lbl" id="shutLbl">✦ Step into my world</div></div>
     <div id="pile" class="pile-m"></div>
   </div>
 </section>
@@ -3265,7 +3284,7 @@ size();addEventListener('resize',size);
 /* field: many tiny dots, some small diamonds */
 const field=[];
 for(let i=0;i<160;i++)field.push({k:'dot',x:Math.random(),y:Math.random(),r:rand(.4,1.3),sp:rand(.004,.014),ph:rand(0,6.3),tw:rand(.6,2.2),dk:Math.random()<.5,pk:Math.random()<.22});
-for(let i=0;i<26;i++)field.push({k:'dia',pk:Math.random()<.35,x:Math.random(),y:Math.random(),r:rand(1.8,4),sp:rand(.003,.009),ph:rand(0,6.3),tw:rand(.4,1.1)});
+for(let i=0;i<26;i++)field.push({k:'dia',pk:Math.random()<.35,x:Math.random(),y:Math.random(),r:rand(1,2.2),sp:0,ph:rand(0,6.3),tw:rand(.4,1.1)});
 /* burst from the name as it appears */
 setTimeout(()=>{const r=name.getBoundingClientRect(),st=heroStage.getBoundingClientRect();
   for(let i=0;i<90;i++){const a=rand(0,6.3),v=rand(.6,4.2);
@@ -3285,8 +3304,8 @@ function diamond(x,y,r,glow,a,pink){
 function drawSky(t,hp){
   cx.clearRect(0,0,W,H);
   field.forEach(p=>{
-    const y=((p.y+t*p.sp*.02+hp*p.sp*18)%1+1)%1*H,x=(p.x+Math.sin(t*.0003+p.ph)*.006)*W;
-    const tw=.5+.5*Math.sin(t*.001*p.tw*3+p.ph);
+    const y=((p.y+t*p.sp*.006+hp*p.sp*6)%1+1)%1*H,x=(p.x+Math.sin(t*.0003+p.ph)*.006)*W;
+    const tw=p.k==='dia'?Math.pow(.5+.5*Math.sin(t*.0012*p.tw*3+p.ph),3):.5+.5*Math.sin(t*.001*p.tw*3+p.ph);
     if(p.k==='dot'){cx.globalAlpha=.25+.75*tw;cx.fillStyle=p.pk?'#C47E8A':p.dk?'#0a0a0a':'#8d877f';cx.beginPath();cx.arc(x,y,p.r*(.7+.5*tw),0,7);cx.fill();
       if(tw>.93){cx.globalAlpha=(tw-.93)*10;cx.fillStyle='#fff';cx.beginPath();cx.arc(x,y,p.r*2.6,0,7);cx.fill()}}
     else diamond(x,y,p.r*(.8+.3*tw),Math.pow(tw,3),.55+.45*tw,p.pk);
@@ -3311,10 +3330,14 @@ const pileSpotM=[[44,78,-5],[56,76,4],[46,80,2],[57,79,-4],[50,75,5],[43,77,-3],
 let pileSpot=pileSpotD;
 const pile=document.getElementById('pile');let pols=[];
 const paper=document.getElementById('paper'),blades=document.getElementById('blades'),shutLbl=document.getElementById('shutLbl');
-const BL=[...Array(8)].map(()=>{const p=document.createElementNS('http://www.w3.org/2000/svg','polygon');p.setAttribute('fill','url(#bl)');p.setAttribute('stroke','#3a3a3a');p.setAttribute('stroke-width','.5');blades.appendChild(p);return p});
-function iris(rad,spin){BL.forEach((pg,k)=>{const f=k*Math.PI/4+spin,nx=Math.cos(f),ny=Math.sin(f),dx=-ny,dy=nx,tx=nx*rad,ty=ny*rad,L=420;
-  const pts=[[tx-dx*L*0.15,ty-dy*L*0.15],[tx+dx*L,ty+dy*L],[tx+dx*L+nx*L,ty+dy*L+ny*L],[tx-dx*L*0.15+nx*L,ty-dy*L*0.15+ny*L]];
-  pg.setAttribute('points',pts.map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join(' '))})}
+const NS='http://www.w3.org/2000/svg',dfs=document.querySelector('#lensSvg defs');
+const BL=[...Array(9)].map((_,k)=>{const g=document.createElementNS(NS,'linearGradient');g.id='bg'+k;g.setAttribute('gradientUnits','userSpaceOnUse');
+  [['0','#3c3c3c'],['.08','#1a1a1a'],['1','#070707']].forEach(([o,c])=>{const st=document.createElementNS(NS,'stop');st.setAttribute('offset',o);st.setAttribute('stop-color',c);g.appendChild(st)});dfs.appendChild(g);
+  const p=document.createElementNS(NS,'polygon');p.setAttribute('fill','url(#bg'+k+')');p.setAttribute('stroke','#5a5a5a');p.setAttribute('stroke-width','.35');p._g=g;blades.appendChild(p);return p});
+function iris(rad,spin){BL.forEach((pg,k)=>{const f=k*Math.PI*2/9+spin,nx=Math.cos(f),ny=Math.sin(f),dx=-ny,dy=nx,tx=nx*rad,ty=ny*rad,L=420;
+  const pts=[[tx-dx*L*0.06,ty-dy*L*0.06],[tx+dx*L,ty+dy*L],[tx+dx*L+nx*L,ty+dy*L+ny*L],[tx-dx*L*0.06+nx*L,ty-dy*L*0.06+ny*L]];
+  pg.setAttribute('points',pts.map(q=>q[0].toFixed(1)+','+q[1].toFixed(1)).join(' '));
+  pg._g.setAttribute('x1',tx.toFixed(1));pg._g.setAttribute('y1',ty.toFixed(1));pg._g.setAttribute('x2',(tx+nx*60).toFixed(1));pg._g.setAttribute('y2',(ty+ny*60).toFixed(1))})}
 iris(0,0);
 function buildPaper(list,med){const L=list[0];if(!L)return;const side=list.slice(1,4);
   const d=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
@@ -3366,7 +3389,7 @@ function frame(){
       const gray=1-clamp((loc-0.3)/0.35);/* black and white, blooming into color once centered */
       el.style.filter=(inn<1?`blur(${(1-inn)*10}px)`:'')+(nxt>0?` brightness(${1-nxt*0.3})`:'')||'none';
       el.style.zIndex=i;el.firstElementChild.style.transform=`scale(${1.15-0.15*clamp(loc)})`;
-      const w=LN[i];if(w){const a=clamp((loc-0.35)/0.2),o=last?0:clamp((loc-0.82)/0.16);
+      const w=LN[i];if(w){const a=clamp((loc-0.12)/0.14),o=last?0:clamp((loc-0.93)/0.07);
         w.style.opacity=a*(1-o);w.style.filter=a<1?`blur(${(1-a)*10}px)`:(o>0?`blur(${o*8}px)`:'');w.style.transform=`translateY(${(1-a)*30-o*30+Math.sin(performance.now()*.0015+i)*4}px)`;}
     });
     const ni=Math.min(N,Math.max(1,Math.floor((hp-s0)/slot)+1)),nm=document.getElementById('num');if(nm){nm.textContent=String(ni).padStart(2,'0')+' / '+String(N).padStart(2,'0');nm.style.opacity=clamp((hp-s0)/0.05);}
@@ -3376,25 +3399,25 @@ function frame(){
   if(true){
     pileSpot=wide?pileSpotD:pileSpotM;
     const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight;
-    const P0=clamp(-r.top/total),tp=clamp(P0/0.5),p=clamp((P0-0.45)/0.55),e=ease(clamp(p/0.5)),v=clamp((p-0.8)/0.2);
-    { /* camera shutter: the iris opens onto her newspaper front page */
-      const op=outE(clamp((tp-0.08)/0.42)),rad=op*170,spin=op*1.1;iris(rad,spin);
-      const sh=document.getElementById('shut');sh.style.opacity=rad>=165?0:1;
-      shutLbl.style.opacity=1-clamp(op*3);shutLbl.style.transform=`translate(-50%,-50%) scale(${1+op*0.4})`;
-      const zin=clamp((tp-0.15)/0.7),gone=clamp((P0-0.47)/0.08);
-      paper.style.opacity=(tp>0.05?1:0)*(1-gone);
-      paper.style.transform=`translate(-50%,-50%) scale(${(1.25-0.25*outE(zin))*(1-gone*0.5)})`;
-      paper.style.filter=gone>0?`blur(${gone*6}px)`:'';
+    const P0=clamp(-r.top/total),tp=clamp(P0/0.34),p=clamp((P0-0.25)/0.75),e=ease(clamp(p/0.4)),v=clamp((p-0.8)/0.2);
+    { /* a 3D camera lens: it tilts toward you, the iris opens, and you fly through it */
+      const op=outE(clamp((tp-0.1)/0.5)),rad=op*50,spin=op*1.25;iris(rad,spin);
+      const fly=clamp((tp-0.55)/0.45),S=1+fly*fly*9,now=performance.now();
+      const sv=document.getElementById('lensSvg'),sh=document.getElementById('shut');
+      sv.style.transform=`rotateX(${(1-op)*18+Math.sin(now*.0007)*2*(1-fly)}deg) rotateY(${(1-op)*-14+Math.cos(now*.0006)*2*(1-fly)}deg) scale(${(1.15+0.1*op)*S})`;
+      sh.style.opacity=fly>=0.98?0:1;sh.style.visibility=fly>=0.98?'hidden':'visible';
+      shutLbl.style.opacity=1-clamp(op*2.5);shutLbl.style.transform=`translate(-50%,-50%) scale(${1+op*0.3})`;
+      paper.style.display='none';
     }
     const W=stage.clientWidth,H=stage.clientHeight;
     pols.forEach((el,i)=>{
       const s=scatter[i],k=pileSpot[i],w=el.offsetWidth,h=el.offsetHeight;
-      const sx=50,sy=52,x=(sx+(k[0]-sx)*e)/100*W-w/2,y=(sy+(k[1]-sy)*e)/100*H-h/2,rot=(i%2?-10:10)*(1-e)+k[2]*e;
+      const x=k[0]/100*W-w/2,y=k[1]/100*H-h/2,rot=k[2];
       const vi=outE(clamp(v*1.3-i*0.025)),now=performance.now(),hold=clamp((p-0.45)/0.08)*(1-v),
         fl=Math.sin(now*.0011+i*.9)*7*hold,fr=Math.sin(now*.0009+i*1.3)*1.6*hold,fan=(i-4)*hold*6*(0.5+0.5*Math.sin(now*.0006));/* posts vanish one by one */
-      const so=i*2.39996+1.1,dx=Math.cos(so)*vi*W*0.75,dy=Math.sin(so)*vi*H*0.8;/* then they scatter out in every direction */
-      el.style.transform=`translate(${x+fan+dx}px,${y+fl+dy}px) rotate(${rot+fr+fan*.25+vi*(i%2?40:-40)}deg) scale(${(0.35+0.73*e)+vi*0.25})`;
-      el.style.opacity=(P0<0.45?0:clamp(e*2.5))*(1-clamp(vi*1.3));
+      const so=i*2.39996+1.1,ein=1-outE(clamp(e*1.15-i*0.015)),sc=vi+ein,dx=Math.cos(so)*sc*W*0.75,dy=Math.sin(so)*sc*H*0.8;/* they fly in from every direction and scatter back out the same way */
+      el.style.transform=`translate(${x+fan+dx}px,${y+fl+dy}px) rotate(${rot+fr+fan*.25+sc*(i%2?40:-40)}deg) scale(${1.08+sc*0.25})`;
+      el.style.opacity=(P0<0.25?0:1-clamp(ein*1.6-0.6))*(1-clamp(vi*1.3));
     });
     intro.style.transform=`translateY(calc(-50% - ${v*H*0.35}px))`;intro.style.opacity=Math.min(clamp((p-0.14)/0.08),1-clamp(v*1.1));
     bar.style.transform=`scaleX(${outE(clamp((p-0.24)/0.12))})`;
