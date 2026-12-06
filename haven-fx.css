@@ -77,3 +77,7 @@ nav#navbar.scrolled, .navbar.fx-scrolled { background: rgba(242,237,230,0.94) !i
   .fx-type .fx-ch { opacity: 1; }
   .fx-glow { display: none; }
 }
+
+/* logo: Haven in rose italic, like the footer */
+.logo em,.nav-logo em{font-style:italic;font-weight:400;background:linear-gradient(90deg,#C47E8A 0%,#dbb0b8 25%,#a35f6d 50%,#dbb0b8 75%,#C47E8A 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:logoShim 6s ease-in-out infinite;padding-right:.04em}
+@keyframes logoShim{0%,100%{background-position:0% center}50%{background-position:100% center}}
