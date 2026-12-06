@@ -81,3 +81,12 @@ nav#navbar.scrolled, .navbar.fx-scrolled { background: rgba(242,237,230,0.94) !i
 /* logo: Haven in rose italic, like the footer */
 .logo em,.nav-logo em{font-style:italic;font-weight:400;background:linear-gradient(90deg,#C47E8A 0%,#dbb0b8 25%,#a35f6d 50%,#dbb0b8 75%,#C47E8A 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:logoShim 6s ease-in-out infinite;padding-right:.04em}
 @keyframes logoShim{0%,100%{background-position:0% center}50%{background-position:100% center}}
+
+/* official name style: Haven always in rose italic */
+.lhv{font-style:italic;font-weight:400;background:linear-gradient(90deg,#C47E8A 0%,#dbb0b8 25%,#a35f6d 50%,#dbb0b8 75%,#C47E8A 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:logoShim 6s ease-in-out infinite;padding-right:.05em}
+.hb-author .lhv{background-image:linear-gradient(90deg,#e8c4cb,#f6e6ea,#dbb0b8,#f6e6ea,#e8c4cb)}
+/* signature flash: a white glint sweeps across "Haven" every few seconds, like a little trademark */
+.logo em,.nav-logo em,.lhv{background-image:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.95) 50%,transparent 60%),linear-gradient(90deg,#C47E8A 0%,#dbb0b8 25%,#a35f6d 50%,#dbb0b8 75%,#C47E8A 100%)!important;background-size:250% 100%,200% auto!important;background-repeat:no-repeat,repeat!important;animation:havenFlash 5.5s cubic-bezier(.45,0,.2,1) infinite!important}
+.hb-author .lhv{background-image:linear-gradient(105deg,transparent 40%,rgba(255,255,255,1) 50%,transparent 60%),linear-gradient(90deg,#e8c4cb,#f6e6ea,#dbb0b8,#f6e6ea,#e8c4cb)!important}
+@keyframes havenFlash{0%{background-position:150% 0,0% center}35%{background-position:-50% 0,50% center}100%{background-position:-50% 0,100% center}}
+@media(prefers-reduced-motion:reduce){.logo em,.nav-logo em,.lhv{animation:none!important}}
