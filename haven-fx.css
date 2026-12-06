@@ -90,3 +90,13 @@ nav#navbar.scrolled, .navbar.fx-scrolled { background: rgba(242,237,230,0.94) !i
 @keyframes havenFlash{0%{background-position:150% 0,0% center}35%{background-position:-50% 0,50% center}100%{background-position:-50% 0,100% center}}
 @media(prefers-reduced-motion:reduce){.logo em,.nav-logo em,.lhv{animation:none!important}}
 /* the flash lives only on the Start Here intro; everywhere else Haven is italic rose without the glint */
+
+/* Footer bottom (site map + copyright): calm beige, Dec 6 2026 */
+footer .footer-cols, footer .footer-essentials, footer .footer-bottom { background: #F2EDE6 !important; animation: none !important; border-color: rgba(10,10,10,0.08) !important; }
+footer .footer-cols { border-bottom: 1px solid rgba(10,10,10,0.08) !important; }
+footer .footer-col-title { color: #A85F6C !important; }
+footer .footer-col a, footer .footer-essentials a { color: #2a2a2a !important; text-shadow: none !important; }
+footer .footer-col a:hover, footer .footer-essentials a:hover { color: #C47E8A !important; text-shadow: none !important; }
+footer .footer-essentials a + a::before { color: #C47E8A !important; }
+footer .footer-copy { color: rgba(10,10,10,0.55) !important; }
+html body footer .footer-bottom .footer-tagline, html body footer .footer-tagline { color: #0A0A0A !important; -webkit-text-fill-color: #0A0A0A !important; background: none !important; text-shadow: none !important; }
