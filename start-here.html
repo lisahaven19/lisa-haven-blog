@@ -449,6 +449,18 @@
     .b-vx .s2-tag{color:#6B1E2E!important}
     .s2-cta h2 em{background:linear-gradient(90deg,#a35f6d,#C47E8A,#8e4b59,#C47E8A,#a35f6d)!important;background-size:200% auto!important;-webkit-background-clip:text!important;background-clip:text!important}
     @media(max-width:900px){#s2-read+.s2-wrap{padding-top:96px}.s2-work{margin-top:70px!important}.s2-cta{margin:90px auto 80px!important}}
+
+    /* Mindset Sundays */
+    .s2-ms{text-align:center;margin:0 auto 56px;max-width:560px}
+    .ms-week{display:flex;justify-content:center;gap:10px;margin-bottom:26px}
+    .ms-week span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:600 11px/1 var(--sans);letter-spacing:.05em;color:#b7aea4;border:1px solid rgba(10,10,10,.08)}
+    .ms-week .sun{position:relative;width:44px;height:44px;margin-top:-5px;color:#fff;border:0;background:linear-gradient(135deg,#e8c4cb,#C47E8A 55%,#a35f6d);box-shadow:0 8px 22px rgba(196,126,138,.45);animation:msGlow 3.2s ease-in-out infinite}
+    .ms-week .sun::before{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px dashed rgba(196,126,138,.55);animation:spin 14s linear infinite}
+    @keyframes msGlow{0%,100%{transform:scale(1)}50%{transform:scale(1.08);box-shadow:0 10px 30px rgba(196,126,138,.6)}}
+    .s2-ms h3{font-size:clamp(30px,3.6vw,42px);margin:0 0 12px;line-height:1.1}
+    .s2-ms h3 em{font-style:italic;font-weight:400;color:#a35f6d}
+    .s2-ms p{font-size:15px;color:#555;margin:0}
+    @media(max-width:600px){.ms-week{gap:6px}.ms-week span{width:30px;height:30px}.ms-week .sun{width:40px;height:40px}}
     @media(prefers-reduced-motion:reduce){.s2-pol,.s2-pols .s2-pol,.s2-hero h1 em{animation:none}}
   </style>
   <script>
@@ -569,6 +581,12 @@
 
     <section class="s2-wrap">
       <div class="s2-head sh-reveal"><span class="s2-eyb">✦ What you'll find</span><h2>On the <em>blog.</em></h2></div>
+      <div class="s2-ms sh-reveal">
+        <div class="ms-week" aria-hidden="true"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span class="sun">S</span></div>
+        <span class="s2-eyb">✦ Every Sunday</span>
+        <h3>Mindset <em>Sundays.</em></h3>
+        <p>Every Sunday I share 1 mindset post: a real lesson from my week, to help you start yours with a clear head and a full heart.</p>
+      </div>
       <div class="s2-pills sh-reveal"><span>🤖 AI</span><span>✍️ Prompts</span><span>🚀 Entrepreneurship</span><span>💡 AI In Real Life</span><span>💗 Mom Life</span><span>🧠 Mindset &amp; Growth</span><span>✈️ Travel</span></div>
       <div class="s2-work sh-reveal">
         <div><span class="s2-eyb">✦ Work together</span><h3>Press, partnerships <em>and podcasts.</em></h3><p>I'm open to conversations that open new doors.</p></div>
