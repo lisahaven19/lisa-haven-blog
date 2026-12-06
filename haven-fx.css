@@ -112,3 +112,6 @@ footer .fs-name em { font-style: italic; background: linear-gradient(90deg, #C47
   footer .footer-copy { font-size: 10px !important; white-space: nowrap; }
   html body footer .footer-tagline { font-size: 14px !important; text-align: left !important; margin: 0 !important; }
 }
+
+/* card videos: always show the top of the frame so heads are never cut */
+a video, .card video, .ph video, .ph2 video, .t5-big video, .t5-row video, .bcard video, .post-card-thumb{object-position:center top!important;transform-origin:center top!important}
