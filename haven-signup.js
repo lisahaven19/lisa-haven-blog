@@ -54,7 +54,7 @@
     + '.hs-card p{font-size:15px;line-height:1.65;color:rgba(255,255,255,0.74);margin:0 auto 22px;max-width:380px;}'
     + '.hs-perks{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none;}'
     + '.hs-perks li{font:600 10px/1 "Inter",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f4d3d6;padding:9px 12px;border:1px solid rgba(232,180,184,0.35);border-radius:100px;background:rgba(255,255,255,0.04);}'
-    + '.hs-form{min-height:56px;width:100%;box-sizing:border-box;border-radius:4px;box-shadow:0 14px 34px rgba(0,0,0,0.35),0 0 0 1px rgba(232,180,184,0.35);}'
+    + '.hs-form{min-height:56px;width:100%;box-sizing:border-box;}'
     + '.hs-form iframe{max-width:100% !important;}'
     + '.hs-note{font-size:10.5px !important;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,0.5) !important;margin:16px 0 0 !important;}'
     + '.hs-thanks{font:600 14px/1.5 "Inter",sans-serif !important;color:#a35f6d !important;margin:10px 0 0 !important;}'
