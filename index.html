@@ -3765,7 +3765,7 @@ function drawSky(t,hp){
   cx.globalAlpha=1;
 }
 /* ---- 2. Headline words rise one by one as you scroll ---- */
-const lines=['How I run 3','businesses with AI,','without a team.'];
+const lines=['How I run 3','businesses with\u00a0AI,','without a team.'];
 const h2=document.getElementById('headline');
 const mkLines=()=>lines.map((t,li)=>`<span class="ln${li===lines.length-1?' it':''}">${t.split(' ').map(w=>`<span class="hw">${w}</span>`).join(' ')}</span>`).join('');
 h2.innerHTML=mkLines();const hshine=document.getElementById('hshine');hshine.innerHTML=mkLines();
