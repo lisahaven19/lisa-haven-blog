@@ -2118,6 +2118,15 @@
   .card h3{margin-top:14px!important}
   .card .ex{margin-top:14px!important}
   .card .ftl{margin-top:26px!important;padding-top:18px!important}
+  /* phones: Hi, I'm Lisa first, then photos, then the girls */
+  @media (max-width:900px){
+    .nx-about .cols{display:flex!important;flex-direction:column!important}
+    .nx-about .duo,.nx-about .txt{display:contents!important}
+    .nx-about .txt>*{order:6}
+    .nx-about .txt>h2{order:1}.nx-about .txt>.kicker{order:2}.nx-about .txt>.lead{order:3}
+    .nx-about .photos{order:4;position:relative!important;width:100%;margin:26px 0 0}
+    .nx-about .why{order:5;margin-top:28px!important;margin-bottom:28px!important}
+  }
   /* phones: 2 stories side by side */
   @media (max-width:640px){
     .grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;padding:0 2px}

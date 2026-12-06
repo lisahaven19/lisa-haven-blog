@@ -21,6 +21,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300&family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500&family=Instrument+Serif:ital@1&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
@@ -321,7 +322,7 @@
     .s2-ph{display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px 12px}
     .s2-ph span:first-child{font:700 14px/1 var(--serif);color:#0A0A0A}
     .s2-ph span:last-child{font:700 9px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#C47E8A}
-    .s2-card img{aspect-ratio:1/1;border-radius:0}
+    .s2-card img{aspect-ratio:4/5;border-radius:0}
     .s2-card>div{padding:24px 8px 26px}
     .s2-card h3{font-size:21px}
     .s2-pol figcaption{display:flex;flex-direction:column;gap:8px;font:italic 24px/1 var(--serif)}
@@ -343,6 +344,76 @@
       .s2-pols .s2-pol figcaption{padding:12px 2px 14px;font-size:16px;gap:6px}
       .s2-pols .s2-pt{font-size:10px}
     }
+
+    /* steps: letters only, no boxes, with motion */
+    .s2-steps{gap:0}
+    .s2-step{background:none!important;box-shadow:none!important;border-radius:0;padding:10px 40px 10px;position:relative;text-align:left}
+    .s2-step+.s2-step::before{content:"";position:absolute;left:0;top:12%;bottom:12%;width:1px;background:linear-gradient(180deg,transparent,#C47E8A,transparent)}
+    .s2-step:hover{transform:none!important}
+    .s2-step b{font-size:96px;line-height:.9;margin-bottom:14px;background:linear-gradient(90deg,#C47E8A,#e8c4cb,#a35f6d);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:s2shim 6s ease-in-out infinite;transition:transform .5s cubic-bezier(.22,1,.36,1);display:inline-block}
+    .s2-step:hover b{transform:translateY(-8px) scale(1.06)}
+    .s2-step h3{font-size:30px}
+    .s2-step span{position:relative;padding-bottom:6px}
+    .s2-step span::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:#a35f6d;transform:scaleX(.25);transform-origin:left;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+    .s2-step:hover span::after{transform:scaleX(1)}
+    .s2-step.sh-reveal{opacity:0;transform:translateY(40px)}
+    .s2-step.sh-reveal.visible{opacity:1;transform:none}
+    .s2-step.sh-reveal b{opacity:0;transform:translateY(30px) scale(.8);filter:blur(8px)}
+    .s2-step.sh-reveal.visible b{opacity:1;transform:none;filter:none;transition:opacity .9s .2s,transform .9s .2s cubic-bezier(.22,1,.36,1),filter .9s .2s}
+    .s2-step.sh-reveal.visible:nth-child(2) b{transition-delay:.35s}.s2-step.sh-reveal.visible:nth-child(3) b{transition-delay:.5s}
+    @media(max-width:900px){.s2-step{padding:26px 6px;text-align:center}.s2-step+.s2-step::before{left:15%;right:15%;top:0;bottom:auto;width:auto;height:1px;background:linear-gradient(90deg,transparent,#C47E8A,transparent)}.s2-step b{font-size:76px}}
+
+    /* brand cards in each brand's own look */
+    .s2-brands{perspective:1200px}
+    .s2-brand{position:relative;overflow:hidden;isolation:isolate;min-height:440px;transform-style:preserve-3d;will-change:transform}
+    .s2-brand>*{position:relative;z-index:2}
+    .s2-brand .b-glow{position:absolute;z-index:1;width:340px;height:340px;border-radius:50%;left:var(--mx,50%);top:var(--my,30%);transform:translate(-50%,-50%);filter:blur(40px);opacity:.0;transition:opacity .4s;pointer-events:none}
+    .s2-brand:hover .b-glow{opacity:.9}
+    .b-mark{display:block;margin:4px 0 10px;line-height:1}
+    .b-sub{display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:18px}
+    .b-sub svg{width:12px;height:12px;flex:none}
+    /* Havenly */
+    .b-hv{background:linear-gradient(135deg,#dff3f6 0%,#cfdcfb 30%,#ddd2f8 62%,#f6dbea 100%)!important;background-size:200% 200%!important;animation:hvShift 10s ease-in-out infinite}
+    @keyframes hvShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+    .b-hv .b-mark{font:200 64px/1 "Outfit",sans-serif;letter-spacing:-.01em;background:linear-gradient(90deg,#6aa9e9,#8f86e8,#c98bd6,#8f86e8,#6aa9e9);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:s2shim 5s linear infinite}
+    .b-hv .b-sub{color:#4b2c84;font-family:"Outfit",sans-serif;font-weight:300;letter-spacing:.04em}
+    .b-hv .b-sub svg{fill:#8f86e8}
+    .b-hv p{color:#4b3d6b!important}
+    .b-hv .s2-tag{background:rgba(255,255,255,.65)!important;color:#4b2c84!important}
+    .b-hv .s2-go{color:#4b2c84!important}
+    .b-hv .b-glow{background:#fff}
+    .b-cloud{position:absolute!important;z-index:1!important;background:rgba(255,255,255,.7);border-radius:50px;filter:blur(1px);animation:cloudDrift 14s ease-in-out infinite}
+    .b-cloud::before,.b-cloud::after{content:"";position:absolute;background:inherit;border-radius:50%}
+    .b-cloud.c1{width:120px;height:34px;right:-20px;top:46px}
+    .b-cloud.c1::before{width:50px;height:50px;left:18px;top:-24px}.b-cloud.c1::after{width:64px;height:64px;left:46px;top:-34px}
+    .b-cloud.c2{width:90px;height:26px;right:70px;bottom:40px;opacity:.6;animation-duration:18s}
+    .b-cloud.c2::before{width:38px;height:38px;left:12px;top:-18px}.b-cloud.c2::after{width:46px;height:46px;left:34px;top:-24px}
+    @keyframes cloudDrift{0%,100%{transform:translateX(0)}50%{transform:translateX(-26px)}}
+    /* VIXA */
+    .b-vx{background:#F6F1E8!important;color:#3D0A14!important}
+    .b-vx .b-ribbon{position:absolute!important;z-index:1!important;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,#C8B8E0,#F3E4E4,#C8B8E0);background-size:200% auto;animation:s2shim 6s linear infinite}
+    .b-vx .b-mark{font:600 60px/1 "Cormorant Garamond",serif;letter-spacing:.16em;color:#6B1E2E}
+    .b-vx .b-sub{color:#8B2035;font-family:"DM Sans",sans-serif}
+    .b-vx .b-sub svg{fill:#C8A96E;animation:spin 6s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .b-vx p{color:#5a3a40!important;font-family:"DM Sans",sans-serif}
+    .b-vx .s2-tag{background:#6B1E2E!important;color:#EDD8A8!important}
+    .b-vx .s2-go{color:#6B1E2E!important}
+    .b-vx .b-glow{background:#E4DEFA}
+    /* LumaPrompt (no pink) */
+    .b-lp{background:#fffefa!important;color:#141414!important}
+    .b-lp::before{content:"";position:absolute;z-index:0;inset:-30%;background:radial-gradient(closest-side at 30% 30%,rgba(155,162,223,.55),transparent 70%),radial-gradient(closest-side at 75% 70%,rgba(249,217,146,.55),transparent 70%);animation:lpGlow 12s ease-in-out infinite}
+    @keyframes lpGlow{0%,100%{transform:translate(0,0)}50%{transform:translate(6%,-5%)}}
+    .b-lp .b-dots{position:absolute!important;z-index:1!important;inset:0;background-image:radial-gradient(rgba(255,255,255,.9) 1.2px,transparent 1.3px);background-size:16px 16px}
+    .b-lp .b-mark{font:300 46px/1 "Inter",sans-serif;letter-spacing:-.02em;color:#141414}
+    .b-lp .b-mark i{font-style:normal;color:#a5abe2}
+    .b-lp .b-sub{font:400 14px/1.3 "Roboto",sans-serif;color:#57534d}
+    .b-lp .b-sub em{font:italic 19px/1 "Instrument Serif",serif;background:linear-gradient(90deg,#5130ec,#9ba2df,#5130ec);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:s2shim 5s linear infinite}
+    .b-lp p{color:#57534d!important;font-family:"Roboto",sans-serif}
+    .b-lp .s2-tag{background:#f3f5fe!important;color:#5130ec!important}
+    .b-lp .s2-go{color:#5130ec!important}
+    .b-lp .b-glow{background:#9ba2df}
+    @media(max-width:900px){.s2-brand{min-height:0}.b-hv .b-mark{font-size:54px}.b-vx .b-mark{font-size:50px}}
     @media(prefers-reduced-motion:reduce){.s2-pol,.s2-pols .s2-pol,.s2-hero h1 em{animation:none}}
   </style>
   <script>
@@ -424,18 +495,39 @@
     <section class="s2-wrap">
       <div class="s2-head sh-reveal"><span class="s2-eyb">✦ What I'm building</span><h2>The 3 <em>brands.</em></h2></div>
       <div class="s2-brands">
-        <a class="s2-brand sh-reveal" href="https://www.havenly.co" target="_blank" rel="noopener"><span class="s2-tag">Beauty</span><h3>HAVENLY</h3><p>A bigger, thicker, dermatologist-tested makeup remover wipe designed for the Gen Z market, headed for Sephora shelves and made in the United States of America.</p><span class="s2-go">Visit havenly.co ↗</span></a>
-        <a class="s2-brand dark sh-reveal" href="https://www.vixaapp.ai" target="_blank" rel="noopener"><span class="s2-tag">Dating app</span><h3>VIXA</h3><p>A next-generation dating clarity app for women. Its artificial intelligence companion, Vela, turns messy conversations into sharp, private, emotionally neutral insight in seconds.</p><span class="s2-go">Visit vixaapp.ai ↗</span></a>
-        <a class="s2-brand sh-reveal" href="https://www.lumaprompt.ai" target="_blank" rel="noopener"><span class="s2-tag">AI prompts</span><h3>LUMAPROMPT.AI</h3><p>A premium prompt library authored by human industry expert writers, built around how women think, decide, and communicate.</p><span class="s2-go">Visit lumaprompt.ai ↗</span></a>
+        <a class="s2-brand b-hv sh-reveal" href="https://www.havenly.co" target="_blank" rel="noopener">
+          <span class="b-glow"></span><span class="b-cloud c1"></span><span class="b-cloud c2"></span>
+          <span class="s2-tag">Beauty</span>
+          <span class="b-mark">havenly</span>
+          <span class="b-sub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg> After Hours makeup remover wipes</span>
+          <p>A bigger, thicker, dermatologist-tested makeup remover wipe designed for the Gen Z market, headed for Sephora shelves.</p>
+          <span class="s2-go">Visit havenly.co ↗</span>
+        </a>
+        <a class="s2-brand b-vx sh-reveal" href="https://www.vixaapp.ai" target="_blank" rel="noopener">
+          <span class="b-glow"></span><span class="b-ribbon"></span>
+          <span class="s2-tag">Dating app</span>
+          <span class="b-mark">VIXA</span>
+          <span class="b-sub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C13 8 16 11 24 12 16 13 13 16 12 24 11 16 8 13 0 12 8 11 11 8 12 0Z"/></svg> Meet Vela, your clarity companion</span>
+          <p>A next-generation dating clarity app for women. Its artificial intelligence companion, Vela, turns messy conversations into sharp, private, emotionally neutral insight in seconds.</p>
+          <span class="s2-go">Visit vixaapp.ai ↗</span>
+        </a>
+        <a class="s2-brand b-lp sh-reveal" href="https://www.lumaprompt.ai" target="_blank" rel="noopener">
+          <span class="b-glow"></span><span class="b-dots"></span>
+          <span class="s2-tag">AI prompts</span>
+          <span class="b-mark"><i>Luma</i>Prompt</span>
+          <span class="b-sub">The art of asking, <em>perfected for AI</em></span>
+          <p>A premium prompt library authored by human industry expert writers, built around how women think, decide, and communicate.</p>
+          <span class="s2-go">Visit lumaprompt.ai ↗</span>
+        </a>
       </div>
     </section>
 
     <section class="s2-wrap" id="s2-read">
       <div class="s2-head sh-reveal"><span class="s2-eyb">✦ Fresh eyes, start here</span><h2>The best posts <em>to read first.</em></h2></div>
       <div class="s2-cards">
-        <a class="s2-card sh-reveal" href="/blog/from-zero-to-three-companies/"><span class="s2-ph"><span>Lisa Haven ♥</span><span>The Journey</span></span><img src="/images/uploads/founder-director.jpg" alt="Lisa Haven"><div><span class="s2-cat">🚀 The Journey</span><h3>From 0 to 3 Businesses: <em>What Nobody Tells You</em></h3><p>The unfiltered truth about building 3 brands while raising 3 daughters.</p><span class="s2-rt">6 min read <i>→</i></span></div></a>
-        <a class="s2-card sh-reveal" href="/blog/claude-vs-chatgpt/"><span class="s2-ph"><span>Lisa Haven ♥</span><span>AI &amp; Tech</span></span><img src="/images/uploads/claude-vs-chatgpt-cover.png" alt="Claude vs ChatGPT"><div><span class="s2-cat">⚖️ AI &amp; Tech</span><h3>Claude vs ChatGPT: <em>Which AI Should You Use for Business?</em></h3><p>Which one writes better, builds better and costs less, plus the exact task split I use to run 3 businesses.</p><span class="s2-rt">12 min read <i>→</i></span></div></a>
-        <a class="s2-card sh-reveal" href="/blog/why-i-went-carnivore/"><span class="s2-ph"><span>Lisa Haven ♥</span><span>Mindset</span></span><img src="/images/uploads/gym-photo.jpg" alt="Lisa Haven at the gym"><div><span class="s2-cat">🥩 Mindset &amp; Growth</span><h3>Why I Went Carnivore and How It <em>Changed My Energy</em></h3><p>Real, sustained energy for 5 a.m. workouts, deep work, and bedtime stories.</p><span class="s2-rt">4 min read <i>→</i></span></div></a>
+        <a class="s2-card sh-reveal" href="/blog/from-zero-to-three-companies/"><span class="s2-ph"><span>Lisa Haven ♥</span><span>The Journey</span></span><img src="/images/uploads/founder-director.jpg" alt="Lisa Haven" style="object-position:50% 12%"><div><span class="s2-cat">🚀 The Journey</span><h3>From 0 to 3 Businesses: <em>What Nobody Tells You</em></h3><p>The unfiltered truth about building 3 brands while raising 3 daughters.</p><span class="s2-rt">6 min read <i>→</i></span></div></a>
+        <a class="s2-card sh-reveal" href="/blog/claude-vs-chatgpt/"><span class="s2-ph"><span>Lisa Haven ♥</span><span>AI &amp; Tech</span></span><img src="/images/uploads/claude-vs-chatgpt-cover.png" alt="Claude vs ChatGPT" style="object-position:50% 0%"><div><span class="s2-cat">⚖️ AI &amp; Tech</span><h3>Claude vs ChatGPT: <em>Which AI Should You Use for Business?</em></h3><p>Which one writes better, builds better and costs less, plus the exact task split I use to run 3 businesses.</p><span class="s2-rt">12 min read <i>→</i></span></div></a>
+        <a class="s2-card sh-reveal" href="/blog/why-i-went-carnivore/"><span class="s2-ph"><span>Lisa Haven ♥</span><span>Mindset</span></span><img src="/images/uploads/gym-photo.jpg" alt="Lisa Haven at the gym" style="object-position:50% 82%"><div><span class="s2-cat">🥩 Mindset &amp; Growth</span><h3>Why I Went Carnivore and How It <em>Changed My Energy</em></h3><p>Real, sustained energy for 5 a.m. workouts, deep work, and bedtime stories.</p><span class="s2-rt">4 min read <i>→</i></span></div></a>
       </div>
       <div class="s2-more sh-reveal"><a class="s2-btn dark" href="/blog">See all posts →</a></div>
     </section>
@@ -554,5 +646,18 @@
     })();
   </script>
   <script src="/haven-fx.js" defer></script>
+
+  <script>
+  /* brand cards: tilt and glow follow the pointer */
+  document.addEventListener('DOMContentLoaded',function(){
+    if(matchMedia('(hover:none)').matches)return;
+    document.querySelectorAll('.s2-brand').forEach(function(c){
+      c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+        c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');
+        c.style.transform='rotateY('+((x-.5)*10)+'deg) rotateX('+((.5-y)*10)+'deg) translateY(-6px)'});
+      c.addEventListener('pointerleave',function(){c.style.transform=''});
+    });
+  });
+  </script>
 </body>
 </html>
