@@ -2088,6 +2088,12 @@
   .nx-about .head::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,#a35f6d 0%,rgba(163,95,109,.35) 45%,rgba(163,95,109,0) 100%);transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.8,.2,1) .2s}
   .nx-about.in .head::after{transform:scaleX(1)}
   .nx-about .head span:last-child{font-family:"Playfair Display",serif;font-style:italic;font-weight:500;text-transform:none;letter-spacing:.01em;font-size:19px;color:var(--ink)}
+
+  .snd{width:40px;height:40px;min-height:0!important;padding:0!important;border-radius:50%!important;justify-content:center;gap:0!important}
+  .snd #sndLabel{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .snd .eq{height:14px;gap:2.5px}.snd .eq i{width:2.5px;height:4px;background:var(--ink)}
+  .snd.nx-on .eq i{background:var(--rose-text)}
+  .snd:not(.nx-on) .eq i:nth-child(2){height:7px}.snd:not(.nx-on) .eq i:nth-child(3){height:5px}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
@@ -3528,7 +3534,7 @@ ln.insertAdjacentHTML('beforeend',words.map(w=>`<div class="ln2">${w}</div>`).jo
 window.__bps=[...st.children];window.__lns=[...ln.querySelectorAll('.ln2')];
 }
 </script>
-<button class="snd" id="snd" aria-pressed="false"><span class="eq"><i></i><i></i><i></i><i></i></span><span id="sndLabel">Sound on</span></button>
+<button class="snd" id="snd" aria-pressed="false" aria-label="Music" title="Music"><span class="eq"><i></i><i></i><i></i><i></i></span><span id="sndLabel">Sound on</span></button>
 <script>
 {
 let ac=null,master=null,timer=null,step=0,nextT=0,on=false;
