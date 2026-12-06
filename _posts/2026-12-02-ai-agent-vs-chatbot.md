@@ -4,17 +4,17 @@ category: AI & Tech
 emoji: 🤖
 date: 2026-12-02T21:30:00.000-05:00
 readTime: 10 min read
-excerpt: "AI agent vs chatbot, explained like you are 12. The $5 bot and the AI agent that run my 3 companies, a live demo, and a quiz to pick yours."
+excerpt: "AI agent vs chatbot, explained like you are 12. The $5 bot and the AI agent that run my 3 businesses, a live demo, and a quiz to pick yours."
 image: /images/uploads/ai-agent-vs-chatbot-lisa.jpg
 cardPhoto: /images/uploads/ai-agent-vs-chatbot-lisa.jpg
 cover: /images/uploads/ai-agent-vs-chatbot-cover.png
 seoTitle: "AI Agent vs Chatbot: Which One Should You Use?"
-metaDescription: "AI agent vs chatbot: what each one does, what they cost and which to start with. Tap a live demo of the $5 bot and the AI agent that help me run 3 companies."
+metaDescription: "AI agent vs chatbot: what each one does, what they cost and which to start with. Tap a live demo of the $5 bot and the AI agent that help me run 3 businesses."
 draft: false
 ---
 The day my creator manager quit, I had about 20 creators waiting on answers and no one to give them. I could have panicked and started hiring again. Instead, I opened Claude and built a bot. It costs me $5 a month, and honestly? It does the job better.
 
-If you have ever wondered what the real difference is in **AI agent vs chatbot**, here is the short answer. **A chatbot follows your rules and answers the same kinds of questions over and over. An AI agent takes a goal, thinks through the steps, uses your tools and gets real work done for you.** I use both every single day to run my 3 companies.
+If you have ever wondered what the real difference is in **AI agent vs chatbot**, here is the short answer. **A chatbot follows your rules and answers the same kinds of questions over and over. An AI agent takes a goal, thinks through the steps, uses your tools and gets real work done for you.** I use both every single day to run my 3 businesses.
 
 Stay with me to the end. That is where I share my favorite tool, the exact prompt to build your first one, my biggest tip, and a 30 second quiz that tells you which one to start with.
 

@@ -44,7 +44,7 @@ In relationships, that same push can be too much. Sometimes it scares people awa
 
 The only thing I should ever force in my life is my business. Everything else needs room to breathe.
 
-So I am learning a new skill. It is not pushing. It is receiving. Sitting back and letting people show me who they are and what they want to give. For a woman who runs 3 companies, that is honestly harder than any launch.
+So I am learning a new skill. It is not pushing. It is receiving. Sitting back and letting people show me who they are and what they want to give. For a woman who runs 3 businesses, that is honestly harder than any launch.
 
 ### Where to push and where to let it flow
 
@@ -78,7 +78,7 @@ And still, VIXA got rejected by the App Store 4 times. Yes, 4. (I wrote about [w
 
 So I kept going. I kept fixing. That is business, and in business you push.
 
-But at the same time, something else was happening without any push at all. I am obsessed with AI. I use it every single day to run my companies, my blog and my home. And people started noticing. 3 people came to me, naturally, asking for help. I helped them as friends. Nobody was chasing anybody.
+But at the same time, something else was happening without any push at all. I am obsessed with AI. I use it every single day to run my businesses, my blog and my home. And people started noticing. 3 people came to me, naturally, asking for help. I helped them as friends. Nobody was chasing anybody.
 
 Now I am turning that into an AI consulting business, and it makes me so happy. It is genuinely something I love to do.
 
@@ -133,7 +133,7 @@ So my 3-second rule gives you room to catch it. Watch the first flash. Watch the
 
 ## Tools I Use to Stay Clear and Focused
 
-AI is how I keep my head clear while running 3 companies as a mom of 3. These are tools I truly use:
+AI is how I keep my head clear while running 3 businesses as a mom of 3. These are tools I truly use:
 
 - **[Claude](https://claude.ai)**: I talk things through with it by voice, like a business partner who never gets tired. I write my own posts and use it to edit and perfect them.
 - **[ChatGPT](https://chatgpt.com)**: my go-to for research and images.
@@ -145,7 +145,7 @@ AI is how I keep my head clear while running 3 companies as a mom of 3. These ar
 
 Tonight, ask yourself 1 question: **Where am I pushing when I should be receiving?**
 
-Write down 1 area where you need to keep fighting, and 1 area where you need to let it flow. Then [join The Haven](https://lisa-haven.beehiiv.com/subscribe), my free weekly letter, where I share how I build my companies with AI and the mindset that keeps me going.
+Write down 1 area where you need to keep fighting, and 1 area where you need to let it flow. Then [join The Haven](https://lisa-haven.beehiiv.com/subscribe), my free weekly letter, where I share how I build my businesses with AI and the mindset that keeps me going.
 
 And if you want more on this way of thinking, read [the part of the law of attraction nobody tells you](https://lisahaven.co/blog/i-manifested-three-companies-heres-the-part-the-law-of-attraction-crowd-wont-tell-you/).
 

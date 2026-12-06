@@ -4,14 +4,14 @@ category: Business Tips
 emoji: 🤖
 date: 2026-08-02T10:12:00.000-04:00
 readTime: 10 min read
-excerpt: The exact step by step system I use to run three companies with an AI
+excerpt: The exact step by step system I use to run three businesses with an AI
   agent that briefs me every morning before my daughters wake up. No code, no
   tech team, about 20 minutes to build.
 image: /images/uploads/ai-agent-claude-cover-v2.png
 seoTitle: "How to Create an AI Agent with Claude (Step by Step)"
-metaDescription: "The exact system I use to run 3 companies with a Claude AI agent that briefs me every morning. No code, no tech team, about 20 minutes to build."
+metaDescription: "The exact system I use to run 3 businesses with a Claude AI agent that briefs me every morning. No code, no tech team, about 20 minutes to build."
 ---
-Every morning, before my 3 daughters are awake, an AI agent I built inside Claude has already done my first hour of work. It reads what happened overnight across my 3 companies, checks my calendar, pulls out the emails that actually need me, and hands me a short brief I can get through in 5 minutes with my coffee. In this post I'm going to show you how to create an AI agent with Claude, the same way I built mine.
+Every morning, before my 3 daughters are awake, an AI agent I built inside Claude has already done my first hour of work. It reads what happened overnight across my 3 businesses, checks my calendar, pulls out the emails that actually need me, and hands me a short brief I can get through in 5 minutes with my coffee. In this post I'm going to show you how to create an AI agent with Claude, the same way I built mine.
 
 I didn't write a single line of code. I didn't hire a developer. I didn't sit through a 4 hour course. If you can write a clear text message, you can build this. (Still deciding which AI to build on? Here is my [Claude vs ChatGPT](https://lisahaven.co/blog/claude-vs-chatgpt/) breakdown from a founder who uses both.) I'll walk you through it step by step, using the exact morning brief agent I use to run [VIXA](https://www.vixaapp.ai), my dating clarity app for women, [Havenly](https://www.havenly.co), my Gen Z beauty brand built for global retail shelves, and [LUMAPROMPT.AI](https://www.lumaprompt.ai), my human authored prompt platform designed for women.
 
@@ -33,7 +33,7 @@ Every weekday at 6:00 in the morning Eastern time, while I'm at the gym, my agen
 
 1. My calendar for the day, with times, and anything that needs preparation flagged, so a manufacturer call for Havenly never catches me off guard
 2. Overnight emails that need a decision or a reply from me, with the noise filtered out, so newsletters and promotions never get my attention
-3. Anything urgent or stalled across my 3 companies, from supplier messages for Havenly, to user feedback and reviews for VIXA, to content and writer updates for LUMAPROMPT.AI
+3. Anything urgent or stalled across my 3 businesses, from supplier messages for Havenly, to user feedback and reviews for VIXA, to content and writer updates for LUMAPROMPT.AI
 4. One suggested top priority for the day and the reason for it, so my first decision of the morning is already made
 
 Now look at what it doesn't do. It doesn't answer my emails. It doesn't post for me. It doesn't make decisions for me. It does one job, gathering and prioritizing, and it does that job really well. I kept it that narrow on purpose, and that's the first lesson of this whole guide.
@@ -145,7 +145,7 @@ When you want an agent that runs 24/7 inside apps like Discord or Slack, it need
 
 ## What This Actually Changes for You
 
-I'm a mother of 3 building 3 companies at once, and I don't have a spare hour every morning to dig through 6 apps to figure out what matters. My agent hands me that hour back every day. It also gives me something worth more than time. I start each day with clarity instead of chaos, and clarity builds on itself.
+I'm a mother of 3 building 3 businesses at once, and I don't have a spare hour every morning to dig through 6 apps to figure out what matters. My agent hands me that hour back every day. It also gives me something worth more than time. I start each day with clarity instead of chaos, and clarity builds on itself.
 
 That's the same principle I built [VIXA](https://www.vixaapp.ai) on. Clarity is power. Whether it's your inbox or your dating life, the woman with organized information makes better decisions than the one who's guessing.
 

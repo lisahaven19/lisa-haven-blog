@@ -4,7 +4,7 @@ category: AI & Tech
 emoji: 💭
 date: 2026-11-06T15:00:00.000-05:00
 readTime: 8 min read
-excerpt: "ChatGPT memory lets the AI remember you from chat to chat. Here is how I use it to run 3 companies, how to check and delete what it knows, and the 4 things I never let it keep."
+excerpt: "ChatGPT memory lets the AI remember you from chat to chat. Here is how I use it to run 3 businesses, how to check and delete what it knows, and the 4 things I never let it keep."
 seoTitle: "ChatGPT Memory: How to Use It and Stay Private"
 metaDescription: "ChatGPT memory, explained simply: how it works, how to see and delete what it knows, the prompt that shows what it remembers, and what never to share."
 image: /images/uploads/chatgpt-memory-cover.png
@@ -14,7 +14,7 @@ A few weeks ago I tried a prompt I saw online. I asked ChatGPT to describe me, u
 
 It described me to a T. My drive, my habits, how I make decisions, even the places where I get in my own way. Honestly, it was a little alarming. Then it kept going. It gave me real steps to work on my weak spots, and I keep coming back to them.
 
-That is the power of **ChatGPT memory: the feature that lets ChatGPT remember details about you from 1 chat to the next**, so you do not have to start from zero every time. I leave mine on almost all the time. I run 3 companies, I am a mom of 3, and I forget things. I need it to remember for me.
+That is the power of **ChatGPT memory: the feature that lets ChatGPT remember details about you from 1 chat to the next**, so you do not have to start from zero every time. I leave mine on almost all the time. I run 3 businesses, I am a mom of 3, and I forget things. I need it to remember for me.
 
 But I am also very clear about what it does not get to keep. Here is exactly how ChatGPT memory works, how I use it, and the rules I follow to stay private.
 
@@ -76,7 +76,7 @@ Memory is only as smart as what you feed it. Here is my simple split.
 
 **What I let it remember:**
 
-- My role and my 3 companies, so every answer fits my world.
+- My role and my 3 businesses, so every answer fits my world.
 - How I like to write: short sentences, everyday words, no fluff.
 - The tools I use every day.
 - My big goals, so it can keep me on track.
@@ -115,7 +115,7 @@ I use both. Custom instructions tell ChatGPT how to treat me. Memory tells it wh
 
 You can also see where an answer came from. Tap the small book icon under a response, and ChatGPT shows the sources it used, like your custom instructions, past chats or memories.
 
-## 3 ways I use ChatGPT memory to run 3 companies
+## 3 ways I use ChatGPT memory to run 3 businesses
 
 **1. It keeps my brands straight.** VIXA, Havenly and LUMAPROMPT.AI each have their own voice and customer. Because ChatGPT remembers all 3, I can say "write this for VIXA" and it already knows who she is.
 

@@ -25,7 +25,7 @@ A quick note before we begin: this post is not sponsored by Dr. Vasfi, his clini
 
 ## Why I Chose to Do It
 
-I am 41. I am a mother of 3 daughters, I run [3 companies](https://lisahaven.co/blog/from-zero-to-three-companies/), and I am the face of my brands.
+I am 41. I am a mother of 3 daughters, I run [3 businesses](https://lisahaven.co/blog/from-zero-to-three-companies/), and I am the face of my brands.
 
 For a long time, I quietly avoided the camera. I had never made peace with my nose, and I could see my eyes beginning to soften and droop. I noticed it in every video I filmed and every photo I shared. When your face is part of your business, that kind of insecurity costs you more than confidence. It costs you content, connection and, eventually, growth.
 
@@ -265,7 +265,7 @@ There are no affiliate links in this post, only the tools I genuinely relied on.
 
 ## Follow My Healing Journey
 
-I will share new photos and honest updates at 6 months, 9 months and 1 year. [Join The Haven](https://lisa-haven.beehiiv.com/subscribe), my free weekly letter, to receive every update first, along with how I run 3 companies with AI.
+I will share new photos and honest updates at 6 months, 9 months and 1 year. [Join The Haven](https://lisa-haven.beehiiv.com/subscribe), my free weekly letter, to receive every update first, along with how I run 3 businesses with AI.
 
 ## FAQ
 

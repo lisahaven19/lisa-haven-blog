@@ -18,7 +18,7 @@ Every great business decision I have made started with someone telling me the tr
 
 I drive about an hour a day picking up my girls from school, and I talk to AI the whole way. Blog titles, next steps for my apps, how my bots are doing. Early on, I noticed something: if I did not tell it to be honest, it loved every single idea I had. That feels great in the car. It is terrible for a business.
 
-In this post I'll show you **how to stop ChatGPT from agreeing with you**. You get my exact honesty prompt, a 2 minute test to catch a yes-man AI, a brutal business review prompt, and the Claude version too. I write my own posts and use AI to edit and design them, so these are the same prompts I use to run my 3 companies.
+In this post I'll show you **how to stop ChatGPT from agreeing with you**. You get my exact honesty prompt, a 2 minute test to catch a yes-man AI, a brutal business review prompt, and the Claude version too. I write my own posts and use AI to edit and design them, so these are the same prompts I use to run my 3 businesses.
 
 ## Why ChatGPT Agrees With Everything You Say
 
@@ -123,7 +123,7 @@ Want to get better at asking? Read [How to Ask ChatGPT a Question and Get a Grea
 
 ## How to Make Claude Tell You the Truth Too
 
-I use Claude to write, plan and run my 3 companies, and ChatGPT mostly for research and images. Claude tends to push back more than people expect, but you still want it in writing.
+I use Claude to write, plan and run my 3 businesses, and ChatGPT mostly for research and images. Claude tends to push back more than people expect, but you still want it in writing.
 
 In Claude, open **Settings** and add this to your personal preferences:
 
@@ -140,7 +140,7 @@ That is how I set up my own AI. It is a big reason I trust it with my business. 
 *Some links may be affiliate links. If you buy, I may earn a small commission at no extra cost to you.*
 
 - **[ChatGPT](https://chatgpt.com)**: my pick for research and making images
-- **[Claude](https://claude.ai)**: what I use to write, plan and run my 3 companies
+- **[Claude](https://claude.ai)**: what I use to write, plan and run my 3 businesses
 - **[LUMAPROMPT.AI](https://www.lumaprompt.ai)**: ready to use prompts written by human experts, made for women
 
 ## Try It Today

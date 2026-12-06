@@ -1,12 +1,12 @@
 ---
-title: "What Is Railway App? How I Automate 3 Companies"
+title: "What Is Railway App? How I Automate 3 Businesses"
 category: AI & Tech
 emoji: 🚂
 date: 2026-11-09T21:30:00.000-05:00
 readTime: 14 min read
-excerpt: "What is Railway app? The $5 a month tool that runs my AI helpers 24/7, answers my creators in 1 second, and changed how I run 3 companies."
+excerpt: "What is Railway app? The $5 a month tool that runs my AI helpers 24/7, answers my creators in 1 second, and changed how I run 3 businesses."
 image: /images/uploads/what-is-railway-app-cover.png
-seoTitle: "What Is Railway App? How I Automate 3 Companies"
+seoTitle: "What Is Railway App? How I Automate 3 Businesses"
 metaDescription: "What is Railway app? A simple cloud home where your AI bots run 24/7. Here is how I use it for $5 a month to run my Discord, Slack and creator program."
 draft: false
 ---
@@ -14,7 +14,7 @@ Last week, a creator in my Discord asked a question at 9 PM. I was at home with 
 
 So, what is Railway app? **Railway is a cloud platform that keeps your apps and AI bots running online 24/7, so you do not need your own server or a tech team.** You give it your bot's code, add a few keys, and it stays on day and night. For me, it is the home where my AI helpers live and work.
 
-Besides Claude, it has been the most life-changing tool in my business. Here is exactly how I found it, what it runs for my 3 companies, and what it costs.
+Besides Claude, it has been the most life-changing tool in my business. Here is exactly how I found it, what it runs for my 3 businesses, and what it costs.
 
 **Key takeaways:**
 
@@ -29,7 +29,7 @@ I will be honest with you. Building a team is hard.
 
 I had a full-time creator manager for VIXA, my dating clarity app. It did not work out. Then I let the second one go too. It was not the right fit for either of us, and that is OK. People come and go. I wrote about the rule I use in [when to let an employee go](https://lisahaven.co/blog/when-to-let-an-employee-go/).
 
-But after that decision, I was stuck in the middle. VIXA's success is the core of everything I am building, and I had about 20 creators who needed answers every day. I am a mother of 3. I run 3 companies. I could not sit in Discord all day.
+But after that decision, I was stuck in the middle. VIXA's success is the core of everything I am building, and I had about 20 creators who needed answers every day. I am a mother of 3. I run 3 businesses. I could not sit in Discord all day.
 
 So I did what I always do. I asked AI: "Where can I find a system that answers for me, connects everything and automates this whole process, without me having to hire somebody?"
 
@@ -53,11 +53,11 @@ Without a place like Railway, your bot only works while your laptop is open. Wit
 
 Railway started in 2020 in San Francisco, and over 2 million people were using it by January 2026, [according to Sacra](https://sacra.com/c/railway). It was built for developers, but here is my secret: **you do not need to be a developer to use it.** I am not one.
 
-## What Railway runs for my 3 companies
+## What Railway runs for my 3 businesses
 
 Here is everything Railway does for me right now.
 
-![What Railway runs for my 3 companies: VIXA Assistant answers about 20 creators in Discord, SideShift messages and Slack, LUMAPROMPT.AI social posts run on their own, and Havenly customer service is next. Railway Hobby plan costs $5 a month.](/images/uploads/what-is-railway-app-chart.jpg)
+![What Railway runs for my 3 businesses: VIXA Assistant answers about 20 creators in Discord, SideShift messages and Slack, LUMAPROMPT.AI social posts run on their own, and Havenly customer service is next. Railway Hobby plan costs $5 a month.](/images/uploads/what-is-railway-app-chart.jpg)
 
 ### VIXA: my creator program runs itself
 
@@ -123,7 +123,7 @@ But answering the same questions every time a new creator joins? I do not need a
 
 Here is how I believe a company should run today: **you do not need 10 employees. You need 1 great employee, and AI doing the repetitive work, with that person overseeing what AI already does well.** That is my 2 cents.
 
-And it is working. Right now, I am the one overseeing what AI does, and my bot is doing the job of about 2 people, 24 hours a day, 7 days a week. It has been so helpful. I am truly happy. This is life-changing, and it is exactly how I plan to grow all 3 of my companies.
+And it is working. Right now, I am the one overseeing what AI does, and my bot is doing the job of about 2 people, 24 hours a day, 7 days a week. It has been so helpful. I am truly happy. This is life-changing, and it is exactly how I plan to grow all 3 of my businesses.
 
 And remember, a person makes mistakes too. So does AI. The difference is that my bot learns from a written playbook, I check its work every day with Claude, and it is never in a bad mood. There is no attitude, no disagreement and no drama. Sometimes an employee is just not for you. AI really is for you.
 

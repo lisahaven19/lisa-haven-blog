@@ -108,7 +108,7 @@ I applied for VIXA before launch. If your app has subscriptions or in-app purcha
 
 ## How I use AI to launch an app without a tech team
 
-I don't write code. I run 3 companies as a mother of 3. So I lean on AI to do the work a big team would normally do.
+I don't write code. I run 3 businesses as a mother of 3. So I lean on AI to do the work a big team would normally do.
 
 Here is how I use it during the VIXA launch:
 

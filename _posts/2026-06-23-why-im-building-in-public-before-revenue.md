@@ -10,7 +10,7 @@ image: /images/uploads/ambition.jpg.jpeg
 seoTitle: "Building in Public Before Revenue: Why I Started Early"
 metaDescription: "Most founders wait until they make money to talk about their business. I am building in public before revenue, on purpose. Here is why it works."
 ---
-I built 3 companies before a single one made me a dollar. And instead of hiding until the money shows up, I'm building in public before revenue, and I'm doing it on purpose.
+I built 3 businesses before a single one made me a dollar. And instead of hiding until the money shows up, I'm building in public before revenue, and I'm doing it on purpose.
 
 Most founders do the opposite. They stay quiet, work in private, and only start talking once the numbers look good and the story feels safe. By then the hard part is invisible. You get the highlight reel and never the build.
 
@@ -20,7 +20,7 @@ I want you to see the build.
 
 Because self belief is the one asset that never runs out. Money can run out. Momentum can stall. But my belief that I'll figure it out is something I control completely, and I'm not going to sit around waiting for revenue to give me permission to back myself.
 
-So I'm documenting all 3 companies in real time: [VIXA](https://www.vixaapp.ai), my dating clarity app for women, [HAVENLY](https://www.havenly.co), my Gen Z makeup remover wipe brand, and [LUMAPROMPT.AI](https://www.lumaprompt.ai), my human written prompt library for women. None of them has to be finished for the story to be worth sharing.
+So I'm documenting all 3 businesses in real time: [VIXA](https://www.vixaapp.ai), my dating clarity app for women, [HAVENLY](https://www.havenly.co), my Gen Z makeup remover wipe brand, and [LUMAPROMPT.AI](https://www.lumaprompt.ai), my human written prompt library for women. None of them has to be finished for the story to be worth sharing.
 
 ## Why document the failures and not just the wins?
 
@@ -106,7 +106,7 @@ Now tell me in the comments: **what are you building right now, and what are you
 
 - [How to Build a UGC Creator Program Before Launch](/blog/how-to-build-ugc-creator-program-before-launch/)
 - [How to Use AI to Write Blog Posts That Rank on Google](/blog/how-to-use-ai-to-write-blog-posts-that-rank/)
-- [From 0 to 3 Companies: Building While Raising Kids](/blog/from-zero-to-three-companies/)
+- [From 0 to 3 Businesses: Building While Raising Kids](/blog/from-zero-to-three-companies/)
 
 > "Embrace what you don't know, especially in the beginning, because what you don't know can become your greatest asset."
 >

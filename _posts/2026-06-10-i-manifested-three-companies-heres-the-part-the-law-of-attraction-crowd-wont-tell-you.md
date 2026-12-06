@@ -5,11 +5,11 @@ emoji: ✨
 date: 2026-06-10T00:01:00.000-04:00
 readTime: 6 min read
 excerpt: The law of attraction for entrepreneurs is real, but not the way they
-  sell it. Here is how I manifested three companies with vision plus the daily
+  sell it. Here is how I manifested three businesses with vision plus the daily
   discipline behind it.
 image: /images/uploads/lisa-photo-up.jpg
 seoTitle: "Law of Attraction for Entrepreneurs: What Nobody Says"
-metaDescription: "The law of attraction for entrepreneurs is real, but not the way it is sold. How I manifested 3 companies with a clear vision plus daily discipline."
+metaDescription: "The law of attraction for entrepreneurs is real, but not the way it is sold. How I manifested 3 businesses with a clear vision plus daily discipline."
 ---
 Everyone wants the vision board. Almost nobody wants the invoice that comes with it.
 
@@ -31,7 +31,7 @@ Clarity works like a filter. Once you decide exactly what you're building, the w
 
 **Action Is the Rent You Pay on the Vision**
 
-I didn't affirm 3 companies into existence. I built them.
+I didn't affirm 3 businesses into existence. I built them.
 
 **VIXA** ([www.vixaapp.ai](https://www.vixaapp.ai)) is the artificial intelligence dating clarity app, software that reads patterns and gives women real answers. It exists because I sat with developers and architected it screen by screen. **LUMAPROMPT.AI** ([www.lumaprompt.ai](https://www.lumaprompt.ai)) exists because I wrote, refined and shipped. Every "manifestation" in my life has a paper trail of 3am work behind it.
 
@@ -121,7 +121,7 @@ Now tell me in the comments: **what is the 1 goal on your vision board you are w
 ## Keep reading
 
 - [How to Lock In Mentally and Finish 2026 Strong](/blog/how-to-lock-in-mentally/)
-- [From 0 to 3 Companies: Building While Raising Kids](/blog/from-zero-to-three-companies/)
+- [From 0 to 3 Businesses: Building While Raising Kids](/blog/from-zero-to-three-companies/)
 - [Why I'm Building in Public Before Revenue](/blog/building-in-public-before-revenue/)
 
 > "Faith by itself, if it is not accompanied by action, is dead."

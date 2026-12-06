@@ -40,7 +40,7 @@ Getting approved felt like the finish line. It was not.
 
 **I had 0 reviews.** On launch week, VIXA had no App Store reviews. New apps with no reviews look risky, even when they are great.
 
-**I am 1 person.** I am a mom of 3, I run 3 companies, and my youngest is a toddler. I cannot sit at my desk for 12 hours watching dashboards.
+**I am 1 person.** I am a mom of 3, I run 3 businesses, and my youngest is a toddler. I cannot sit at my desk for 12 hours watching dashboards.
 
 ## My Real Numbers From Launch Week
 

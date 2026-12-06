@@ -4,7 +4,7 @@ category: AI & Tech
 emoji: 🖤
 date: 2026-10-16T12:00:00.000-04:00
 readTime: 14 min read
-excerpt: "How to use AI without sounding like AI: the 7 step system I use to run 3 companies with AI while every post, email and caption still sounds like me."
+excerpt: "How to use AI without sounding like AI: the 7 step system I use to run 3 businesses with AI while every post, email and caption still sounds like me."
 image: /images/uploads/how-to-use-ai-without-sounding-like-ai-cover.png
 seoTitle: "How to Use AI Without Sounding Like AI: 7 Steps"
 metaDescription: "How to use AI without sounding like AI: my 7 step system to keep your real voice in every post, email and caption, plus a robot word list and my prompts."
@@ -16,7 +16,7 @@ A few days before that, I gave my AI assistant another rule: no more hearts and 
 
 So here's the short answer on how to use AI without sounding like AI: give AI your real voice, your real stories and your real opinions, let it do the heavy lifting on structure and speed, then cut every robot word and edit the final 20% yourself. AI writes the draft. You write the truth.
 
-I run 3 companies with AI as a mom of 3. AI is in almost everything I do. And I still want every word you read from me to sound like me. This is exactly how I do it.
+I run 3 businesses with AI as a mom of 3. AI is in almost everything I do. And I still want every word you read from me to sound like me. This is exactly how I do it.
 
 **Key takeaways**
 
@@ -166,7 +166,7 @@ My blog rulebook says it plainly: every post must read out loud like me talking.
 
 Some things should never be fully automated.
 
-In my companies, AI drafts a lot: creator briefs, answers to repeat questions, summaries, outlines. But a welcome to a new team member, feedback on someone's work, a hard conversation or a thank you? Those get my personal touch.
+In my businesses, AI drafts a lot: creator briefs, answers to repeat questions, summaries, outlines. But a welcome to a new team member, feedback on someone's work, a hard conversation or a thank you? Those get my personal touch.
 
 I wrote about this balance in [how to manage UGC creators with AI](https://lisahaven.co/blog/how-to-manage-ugc-creators-with-ai/): AI brings the speed, people bring the warmth.
 
@@ -285,7 +285,7 @@ Read this draft like a picky editor. Point to every line that still sounds like 
 
 ## How I use AI every day without losing my voice
 
-How do I run 3 companies as a mother of 3? The honest answer: AI handles the busywork, and I protect the parts that need me.
+How do I run 3 businesses as a mother of 3? The honest answer: AI handles the busywork, and I protect the parts that need me.
 
 Here's what that looks like in my real workflow.
 

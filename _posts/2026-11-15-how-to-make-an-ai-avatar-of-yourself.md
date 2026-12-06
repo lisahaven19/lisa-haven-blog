@@ -14,7 +14,7 @@ draft: false
 ---
 I did not want to keep filming myself.
 
-Hair, makeup, lighting, 12 takes, and then I still hate how I said the second sentence. I run 3 companies and I am a mom of 3. I do not have time to be on camera every day. So I made an AI version of me instead.
+Hair, makeup, lighting, 12 takes, and then I still hate how I said the second sentence. I run 3 businesses and I am a mom of 3. I do not have time to be on camera every day. So I made an AI version of me instead.
 
 The first time I saw it, I could not believe it. It looked exactly like me.
 
@@ -161,7 +161,7 @@ Protect your voice, too. Keep your voice clone private and only use it for your 
 - **[ElevenLabs](https://elevenlabs.io):** my voice clone. The most accurate voice I have tried.
 - **[Claude](https://claude.ai):** where I write my scripts and plan my content. Here is how I choose between [Claude vs ChatGPT](https://lisahaven.co/blog/claude-vs-chatgpt/).
 
-Want the full list? Here are the [AI tools for entrepreneurs](https://lisahaven.co/blog/ai-tools-for-entrepreneurs/) I use to run all 3 of my companies.
+Want the full list? Here are the [AI tools for entrepreneurs](https://lisahaven.co/blog/ai-tools-for-entrepreneurs/) I use to run all 3 of my businesses.
 
 ## Your next step
 

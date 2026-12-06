@@ -154,7 +154,7 @@ I could have kept this quiet, fixed it and posted only the win. But that's not w
 
 The same week VIXA got rejected, I read an interview with Christina Qi, the CEO and co-founder of Databento, in [Entrepreneur](https://www.entrepreneur.com/building-a-business/she-grew-up-on-food-stamps-how-she-built-a-million-dollar-company). She grew up on food stamps, started a hedge fund as a student at the Massachusetts Institute of Technology (MIT), and now runs a company that counts Nvidia and OpenAI as clients. Her point hit me hard: getting rejected is part of the founder job description. If you're getting told no, you're doing the job.
 
-As a mother of 3 running 3 companies, I also know my daughters are watching how I handle hard days. I want them to see what a founder does after a no: she fixes it and moves forward.
+As a mother of 3 running 3 businesses, I also know my daughters are watching how I handle hard days. I want them to see what a founder does after a no: she fixes it and moves forward.
 
 That's why I believe in [building in public before revenue](https://lisahaven.co/blog/building-in-public-before-revenue/). The wins, the mess and everything in between. If you only ever see the highlight reel, you start to think your own setbacks mean something is wrong with you. They don't.
 

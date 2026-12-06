@@ -10,7 +10,7 @@ metaDescription: "10 ChatGPT prompts for busy moms, ready to copy: brain dump, w
 image: /images/uploads/chatgpt-prompts-for-busy-moms-cover.png
 draft: false
 ---
-Most days, I work in pieces. 10 minutes on an email, then my toddler needs me. 15 minutes on a deck, then a pickup. Back to work, then back to mom mode. Running 3 companies as a mother of 3 means my head is always holding 40 open tabs.
+Most days, I work in pieces. 10 minutes on an email, then my toddler needs me. 15 minutes on a deck, then a pickup. Back to work, then back to mom mode. Running 3 businesses as a mother of 3 means my head is always holding 40 open tabs.
 
 That is exactly why I lean on ChatGPT prompts for busy moms. Here is the short answer: **the best ChatGPT prompts for busy moms give the AI 3 things: a clear job, your real details, and the exact format you want back.** Do that, and ChatGPT stops giving you generic advice and starts taking real work off your plate.
 

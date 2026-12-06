@@ -8,7 +8,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Lisa Haven">
   <meta property="og:title" content="Lisa Haven | The Real Journey">
-  <meta property="og:description" content="The real journey of building three companies as a mother of 3. The wins, the mess, and everything in between.">
+  <meta property="og:description" content="The real journey of building three businesses as a mother of 3. The wins, the mess, and everything in between.">
   <meta property="og:image" content="https://lisahaven.co/images/uploads/og-card.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -478,6 +478,7 @@
       transition:transform 0.5s cubic-bezier(0.22,1,0.36,1);
     }
     .related-card:hover .related-thumb { transform:scale(1.06); }
+    .rel-vid { object-position:50% 18%; pointer-events:none; }
     .related-thumb-placeholder {
       width:100%; height:300px; display:block;
       background:linear-gradient(135deg,#e8c4cb 0%,#C47E8A 50%,#3D1E25 100%);
@@ -584,7 +585,8 @@
       .share-btn { font-size:10px; padding:6px 10px; }
       .back-top { bottom:18px; right:18px; }
     }
-  </style>
+      h1 em{font-style:italic;font-weight:500}
+</style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
   <script>
     window.dataLayer=window.dataLayer||[];
@@ -929,7 +931,7 @@
       while (pool.length < 8) pool = [...pool, ...others];
       const makeCard = p => `
         <a class="related-card" href="/blog/${esc(p.slug)}/">
-          ${p.image ? `<img class="related-thumb" src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">` : `<span class="related-thumb-placeholder"></span>`}
+          ${p.video ? `<video class="related-thumb rel-vid" src="${esc(p.video)}"${p.image ? ` poster="${esc(p.image)}"` : ''} muted autoplay loop playsinline preload="metadata" aria-label="${esc(p.title)}"></video>` : p.image ? `<img class="related-thumb" src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">` : `<span class="related-thumb-placeholder"></span>`}
           <div class="related-body">
             <span class="related-emoji">${esc(p.emoji||'✨')}</span>
             <div class="related-cat">${esc(p.category)}</div>
@@ -1113,7 +1115,7 @@
         main.innerHTML = `
           ${post.video ? photo : ''}
           <p class="post-meta">${esc(post.emoji||'✨')} ${esc(post.category)} <span>&nbsp;·&nbsp; ${dateStr} &nbsp;·&nbsp; ⏱ ${esc(post.readTime)}</span></p>
-          <h1>${esc(post.title)}</h1>
+          <h1>${(()=>{const t=String(post.title||''),i=t.indexOf(': ');return i>0?esc(t.slice(0,i+1))+' <em>'+esc(t.slice(i+2))+'</em>':esc(t)})()}</h1>
           <div class="post-stats">
             <button class="like-btn" id="likeBtn">♡ <span id="likeCount">–</span></button>
             <span>👁 <span id="viewCount">–</span> reads</span>
@@ -1152,7 +1154,7 @@
           <div class="post-signup sr sr-up" id="post-signup">
             <span class="nl-cta-mid-eyebrow">Join The Haven</span>
             <h3>Liked this? Get the next one in your inbox.</h3>
-            <p>My free weekly letter: how I run 3 companies with AI, what's working, and what I'd do differently. Real talk. No fluff.</p>
+            <p>My free weekly letter: how I run 3 businesses with AI, what's working, and what I'd do differently. Real talk. No fluff.</p>
             <div class="post-signup-form" id="postSignupForm" data-haven-signup></div>
             <p class="post-signup-note">Free · No spam · Unsubscribe anytime</p>
           </div>
@@ -1177,7 +1179,7 @@
           <div class="lh-consult sr sr-up">
             <div class="lh-consult-eye">✦ Coming soon</div>
             <h3 class="lh-consult-title">AI consulting, <em>done for you.</em></h3>
-            <p class="lh-consult-text">I run 3 companies with Claude, from my morning briefing to the bot that answers my creators 24/7. Soon, I'm opening my calendar to help solo founders set up the same kind of system for their own business.</p>
+            <p class="lh-consult-text">I run 3 businesses with Claude, from my morning briefing to the bot that answers my creators 24/7. Soon, I'm opening my calendar to help solo founders set up the same kind of system for their own business.</p>
             <ul class="lh-consult-list">
               <li><b>Claude setup:</b> your projects, skills and connected apps, built around how you work</li>
               <li><b>Your AI agents:</b> morning briefings, email drafts, trackers and research on autopilot</li>
