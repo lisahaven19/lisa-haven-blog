@@ -585,7 +585,8 @@
       .share-btn { font-size:10px; padding:6px 10px; }
       .back-top { bottom:18px; right:18px; }
     }
-  </style>
+      h1 em{font-style:italic;font-weight:500}
+</style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
   <script>
     window.dataLayer=window.dataLayer||[];
@@ -1114,7 +1115,7 @@
         main.innerHTML = `
           ${post.video ? photo : ''}
           <p class="post-meta">${esc(post.emoji||'✨')} ${esc(post.category)} <span>&nbsp;·&nbsp; ${dateStr} &nbsp;·&nbsp; ⏱ ${esc(post.readTime)}</span></p>
-          <h1>${esc(post.title)}</h1>
+          <h1>${(()=>{const t=String(post.title||''),i=t.indexOf(': ');return i>0?esc(t.slice(0,i+1))+' <em>'+esc(t.slice(i+2))+'</em>':esc(t)})()}</h1>
           <div class="post-stats">
             <button class="like-btn" id="likeBtn">♡ <span id="likeCount">–</span></button>
             <span>👁 <span id="viewCount">–</span> reads</span>
