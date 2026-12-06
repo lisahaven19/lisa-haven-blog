@@ -148,3 +148,20 @@
     }
   });
 })();
+
+/* phones: ebook covers slide sideways as you scroll down */
+(function(){
+  var wraps=[].slice.call(document.querySelectorAll('.hb-shelf-wrap'));if(!wraps.length)return;
+  var mq=matchMedia('(max-width:700px)');
+  function tick(){
+    wraps.forEach(function(w){var sh=w.querySelector('.hb-shelf');if(!sh)return;
+      if(!mq.matches){w.classList.remove('hb-scrolly');sh.style.transform='';return}
+      w.classList.add('hb-scrolly');
+      var r=w.getBoundingClientRect(),vh=innerHeight,max=Math.max(0,sh.scrollWidth-w.clientWidth);
+      var p=(vh*0.62-r.top)/(vh*0.55);p=Math.max(0,Math.min(1,p));
+      sh.style.transform='translateX('+(-p*max)+'px)';
+    });
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
