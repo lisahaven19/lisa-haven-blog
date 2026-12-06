@@ -2354,7 +2354,7 @@
         <div class="shine" id="shine" aria-hidden="true"></div>
       </div>
     </div>
-    <div class="tag"><div class="t1">Running 3 companies with AI</div><div class="t2">Faith first. Mom of 3. Founder, CEO and AI blogger.</div><div class="t3">Sunshine, palm trees and big dreams in Boca Raton ☀</div></div>
+    <div class="tag"><div class="t1">Running 3 businesses with AI, and showing you how</div><div class="t2">Faith first. Mom of 3. Founder, CEO and AI blogger.</div><div class="t3">☀ Boca Raton ☀</div></div>
     <div class="meet" id="meetWrap">
       <div class="lines" id="lines"><div class="ey">✦ Meet Lisa</div></div>
       <div class="stack" id="stack"></div>
@@ -3319,7 +3319,7 @@ function drawSky(t,hp){
   cx.globalAlpha=1;
 }
 /* ---- 2. Headline words rise one by one as you scroll ---- */
-const lines=['How I run 3','companies with AI,','one post at a time.'];
+const lines=['How I run 3','businesses with AI,','and how you can too.'];
 const h2=document.getElementById('headline');
 const mkLines=()=>lines.map(t=>`<span class="ln">${t.split(' ').map(w=>`<span class="hw">${w}</span>`).join(' ')}</span>`).join('');
 h2.innerHTML=mkLines();const hshine=document.getElementById('hshine');hshine.innerHTML=mkLines();
@@ -3401,7 +3401,7 @@ function frame(){
   if(true){
     pileSpot=wide?pileSpotD:pileSpotM;
     const r=sec.getBoundingClientRect(),total=sec.offsetHeight-innerHeight;
-    const P0=clamp(-r.top/total),p=P0,e=ease(clamp(p/0.36)),v=clamp((p-0.5)/0.48);
+    const P0=clamp((innerHeight-r.top)/(total+innerHeight)),p=P0,e=ease(clamp(p/0.36)),v=clamp((p-0.5)/0.48);
     paper.style.display='none';
     const W=stage.clientWidth,H=stage.clientHeight;
     pols.forEach((el,i)=>{
@@ -3449,7 +3449,7 @@ fetch('/blog-posts.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(d=>{
 {
 /* get to know me: big photos, one by one, each with a line of her story */
 const ph=[['lisa-rose-dress.jpg', '50% 25%'], ['lisa-black-jumpsuit.jpg', '50% 32%'], ['lisa-blue-set.jpg', '50% 20%'], ['lisa-white-blazer.jpg', '50% 22%'], ['lisa-photo.jpg', '50% 30%'],['lisa-black-studio.jpg','50% 18%']];
-const words=['Beyond the 3 companies, <em>I\'m a blogger at heart.</em>','This is my journal to the universe, <em>for everyone who asks how I do it.</em>','Design is my love language, <em>and AI is my paintbrush.</em>','I build every brand myself, <em>with AI by my side.</em>','I see life through a photographer\'s lens, <em>where every detail matters.</em>','Soft luxury. Quiet power. <em>High standards.</em>'];
+const words=['Beyond the 3 businesses, <em>I\'m a blogger at heart.</em>','This is my journal to the universe, <em>for everyone who asks how I do it.</em>','Design is my love language, <em>and AI is my paintbrush.</em>','I build every brand myself, <em>with AI by my side.</em>','I see life through a photographer\'s lens, <em>where every detail matters.</em>','Soft luxury. Quiet power. <em>High standards.</em>'];
 const st=document.getElementById('stack'),ln=document.getElementById('lines');
 st.innerHTML=ph.map(p=>`<div class="bp"><img src="/images/uploads/${p[0]}" alt="Lisa Haven" style="object-position:${p[1]}" loading="lazy"></div>`).join('');
 ln.insertAdjacentHTML('beforeend',words.map(w=>`<div class="ln2">${w}</div>`).join('')+'');
