@@ -208,3 +208,9 @@ a.hb-book, .hb-book a { text-decoration: none; color: inherit; }
   .hb-shelf-wrap.hb-scrolly .hb-shelf { overflow: visible; scroll-snap-type: none; width: max-content; will-change: transform; }
   .hb-shelf-wrap.hb-scrolly + .hb-swipe, .hb-scrolly .hb-swipe { display: none !important; }
 }
+
+/* Real cover artwork (The Haven AI Series) */
+.hb-book.hb-photo .hb-cover { padding: 0; background: #0A0A0A; }
+.hb-book.hb-photo .hb-cover::after { display: none; }
+.hb-book.hb-photo .hb-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; display: block; }
+.hb-book.hb-photo .hb-cover::before { z-index: 4; }
