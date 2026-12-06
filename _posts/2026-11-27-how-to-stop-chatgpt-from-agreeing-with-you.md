@@ -7,7 +7,7 @@ readTime: 8 min read
 excerpt: "ChatGPT will call almost every idea brilliant. Here is the honesty prompt I use to make ChatGPT and Claude tell me the truth before I spend a single dollar."
 image: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-lisa-centered.jpg
 video: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-centered.mp4
-cardVideo: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-centered-card.mp4
+cardVideo: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-centered-card-hd.mp4
 cardPhoto: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-lisa-centered.jpg
 cover: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-cover.png
 seoTitle: "How to Stop ChatGPT From Agreeing With You (Free Prompt)"

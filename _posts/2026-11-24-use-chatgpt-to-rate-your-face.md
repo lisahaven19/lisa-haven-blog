@@ -8,7 +8,7 @@ excerpt: "I uploaded 1 selfie and asked ChatGPT to rate my face. I got a score, 
 image: /images/uploads/use-chatgpt-to-rate-your-face-lisa.jpg
 cardVideoPosition: 30%
 video: /images/uploads/use-chatgpt-to-rate-your-face.mp4
-cardVideo: /images/uploads/use-chatgpt-to-rate-your-face-card.mp4
+cardVideo: /images/uploads/use-chatgpt-to-rate-your-face-card-hd.mp4
 cardPhoto: /images/uploads/use-chatgpt-to-rate-your-face-lisa.jpg
 cover: /images/uploads/use-chatgpt-to-rate-your-face-cover.png
 seoTitle: "How to Use ChatGPT to Rate Your Face (Free Prompt)"

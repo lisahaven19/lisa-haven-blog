@@ -7,7 +7,7 @@ readTime: 9 min read
 excerpt: "I run my businesses with everything I have. Then I noticed I run everything else that way too. Here is what that taught me about effort, flow and the things meant for me."
 image: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-lisa-centered.jpg
 video: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-centered.mp4
-cardVideo: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-centered-card.mp4
+cardVideo: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-centered-card-hd.mp4
 cardPhoto: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-lisa-centered.jpg
 cover: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-cover.png
 seoTitle: "How You Do One Thing Is How You Do Everything | Lisa Haven"
