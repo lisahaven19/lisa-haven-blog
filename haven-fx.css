@@ -91,21 +91,20 @@ nav#navbar.scrolled, .navbar.fx-scrolled { background: rgba(242,237,230,0.94) !i
 @media(prefers-reduced-motion:reduce){.logo em,.nav-logo em,.lhv{animation:none!important}}
 /* the flash lives only on the Start Here intro; everywhere else Haven is italic rose without the glint */
 
-/* Footer bottom (site map + copyright): black flowing down into dark pink, Dec 6 2026 */
-html body footer { background: linear-gradient(180deg, #080808 0%, #080808 30%, #2a1218 55%, #5a2433 80%, #8a3f52 100%) !important; }
-footer .footer-cols, footer .footer-essentials, footer .footer-bottom { background: transparent !important; animation: none !important; border-color: rgba(255,255,255,0.10) !important; }
-footer .footer-cols { border-bottom: 1px solid rgba(255,255,255,0.10) !important; }
-footer .footer-col-title { color: #e8c4cb !important; }
-footer .footer-col a, footer .footer-essentials a { color: rgba(255,255,255,0.88) !important; text-shadow: none !important; }
-footer .footer-col a:hover, footer .footer-essentials a:hover { color: #ffffff !important; }
-footer .footer-essentials a + a::before { color: #e8c4cb !important; }
-footer .footer-copy { color: rgba(255,255,255,0.6) !important; }
-html body footer .footer-bottom .footer-tagline, html body footer .footer-tagline { color: #ffffff !important; -webkit-text-fill-color: #ffffff !important; background: none !important; text-shadow: none !important; }
+/* Footer bottom (site map + copyright): calm beige, Dec 6 2026 */
+footer .footer-cols, footer .footer-essentials, footer .footer-bottom { background: #F2EDE6 !important; animation: none !important; border-color: rgba(10,10,10,0.08) !important; }
+footer .footer-cols { border-bottom: 1px solid rgba(10,10,10,0.08) !important; }
+footer .footer-col-title { color: #A85F6C !important; }
+footer .footer-col a, footer .footer-essentials a { color: #2a2a2a !important; text-shadow: none !important; }
+footer .footer-col a:hover, footer .footer-essentials a:hover { color: #C47E8A !important; text-shadow: none !important; }
+footer .footer-essentials a + a::before { color: #C47E8A !important; }
+footer .footer-copy { color: rgba(10,10,10,0.55) !important; }
+html body footer .footer-bottom .footer-tagline, html body footer .footer-tagline { color: #0A0A0A !important; -webkit-text-fill-color: #0A0A0A !important; background: none !important; text-shadow: none !important; }
 
 /* Signature name at the bottom left of the footer */
 html body footer .footer-bottom { display: flex !important; flex-direction: row !important; align-items: flex-end !important; justify-content: space-between !important; text-align: left !important; gap: 16px !important; }
 footer .footer-sign { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
-footer .fs-name { font-family: "Playfair Display", Georgia, serif; font-size: 30px; line-height: 1; color: #ffffff; font-weight: 400; letter-spacing: -0.01em; }
+footer .fs-name { font-family: "Playfair Display", Georgia, serif; font-size: 30px; line-height: 1; color: #0A0A0A; font-weight: 400; letter-spacing: -0.01em; }
 footer .fs-name em { font-style: italic; background: linear-gradient(90deg, #C47E8A, #e8c4cb 50%, #C47E8A); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
 @media (max-width: 760px) {
   html body footer .footer-bottom { flex-direction: column !important; align-items: flex-start !important; padding: 22px 22px 28px !important; gap: 10px !important; }
