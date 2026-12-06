@@ -180,7 +180,7 @@ Tell me in the comments: what is the hardest thing for you to say no to?
 - A glass of wine
 - Hitting snooze
 
-Read next: [what nobody tells you about going from 0 to 3 companies](https://lisahaven.co/blog/from-zero-to-three-companies/).
+Read next: [what nobody tells you about going from 0 to 3 businesses](https://lisahaven.co/blog/from-zero-to-three-companies/).
 
 I tell my daughters this all the time, and now I'm telling you:
 
