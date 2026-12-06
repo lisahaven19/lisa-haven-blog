@@ -47,8 +47,8 @@ footer .footer-statement > *:not(.fx-sparkle) { position: relative; z-index: 1; 
 .fx-quote.fx-in { opacity: 1; transform: none; }
 .post-body blockquote.fx-quote::after { content: ''; display: block; height: 2px; width: 0; margin-top: 12px; background: linear-gradient(90deg, #C47E8A, #e8c4cb); transition: width 1.1s cubic-bezier(0.22,1,0.36,1) 0.35s; }
 .post-body blockquote.fx-quote.fx-in::after { width: 100%; }
-.qb-hl.fx-line { background-image: linear-gradient(90deg, #C47E8A 0%, #dbb0b8 50%, #C47E8A 100%), linear-gradient(90deg, #C47E8A, #e8c4cb); background-repeat: no-repeat, no-repeat; background-size: 100% 100%, 0% 2px; background-position: 0 0, 0 100%; -webkit-background-clip: text, border-box; background-clip: text, border-box; padding-bottom: 3px; transition: background-size 1.1s cubic-bezier(0.22,1,0.36,1) 0.4s; }
-.qb-hl.fx-line.fx-in { background-size: 100% 100%, 100% 2px; }
+.qb-hl.fx-line { background-image: linear-gradient(90deg, #C47E8A 0%, #dbb0b8 50%, #C47E8A 100%); background-repeat: no-repeat; background-size: 100% 100%; -webkit-background-clip: text; background-clip: text; text-decoration: none; }
+.qb-hl.fx-line.fx-in { background-size: 100% 100%; }
 
 /* ── 11. Heart burst ── */
 .fx-heart { position: fixed; pointer-events: none; z-index: 10000; color: #C47E8A; font-size: 18px; line-height: 1; animation: fxHeart 1.1s cubic-bezier(0.22,1,0.36,1) forwards; }
