@@ -2118,32 +2118,145 @@
     .blog-page .blog-page-sub{max-width:580px;color:#555;font-size:16.5px;line-height:1.65;margin:16px 0 0;}
     @media (max-width:900px){.blog-page{padding-top:116px !important;}}
   </style>
-  <section class="blog-section blog-page" id="all-posts">
-    <div class="blog-header reveal">
-      <div>
-        <span class="section-label">Every post</span>
-        <h1 class="section-title">The real <em>playbook.</em></h1>
-        <p class="blog-page-sub">Everything I have written about building three businesses, using artificial intelligence, and the life around it. Search it, or filter by topic.</p>
+  <style id="bp-top5-grid">
+  .bp-wrap{background:#F2EDE6;padding:150px 6vw 130px}
+  .bp-head{text-align:center;max-width:820px;margin:0 auto 60px}
+  .bp-eye{font:600 11px Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#a35f6d}
+  .bp-head h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(40px,5.4vw,72px);line-height:1.04;color:#0A0A0A;margin:14px 0 0}
+  .bp-head h1 em{font-weight:600;color:#a35f6d}
+  .bp-head p{color:#555;font-size:16.5px;line-height:1.65;margin:18px auto 0;max-width:600px}
+  .t5{max-width:1200px;margin:0 auto 120px}
+  .t5-title{display:flex;align-items:baseline;justify-content:space-between;gap:20px;border-top:1px solid #0A0A0A;border-bottom:1px solid #0A0A0A;padding:16px 0 12px;margin-bottom:34px}
+  .t5-title h2{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(28px,3vw,40px);line-height:1;color:#0A0A0A}
+  .t5-title h2 em{font-weight:600;color:#a35f6d}
+  .t5-title span{font:600 11px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6b655f}
+  .t5-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:34px}
+  .t5-big{position:relative;display:block;overflow:hidden;background:#111;color:#fff;text-decoration:none;min-height:640px}
+  .t5-big img,.t5-big video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+  .t5-big::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.35) 45%,rgba(10,10,10,0) 70%)}
+  .t5-big .in{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:34px 34px 30px}
+  .t5-n{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;color:#C47E8A}
+  .t5-big .t5-n{font-size:64px;line-height:1;display:block}
+  .t5-big .cat{font:600 11px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#EDD5DA;margin-top:12px;display:block}
+  .t5-big h3{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(26px,2.6vw,38px);line-height:1.12;margin-top:10px;color:#fff}
+  .t5-big h3 em{color:#F0C9D1;font-weight:600}
+  .t5-big .rd{display:inline-flex;gap:10px;align-items:center;margin-top:18px;font:600 11px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#fff;border-bottom:1px solid #C47E8A;padding-bottom:4px}
+  .t5-list{display:flex;flex-direction:column;gap:0}
+  .t5-row{display:grid;grid-template-columns:54px 128px minmax(0,1fr);gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(10,10,10,.14);text-decoration:none;color:#111;transition:background .35s,padding .35s}
+  .t5-row:first-child{padding-top:0}
+  .t5-row .t5-n{font-size:40px;line-height:1}
+  .t5-row .th{width:128px;aspect-ratio:4/5;overflow:hidden;background:#e7e0d7}
+  .t5-row .th img,.t5-row .th video{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+  .t5-row .cat{font:600 10.5px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6b655f}
+  .t5-row h3{font-family:"Playfair Display",serif;font-weight:800;font-size:21px;line-height:1.22;margin-top:8px;color:#111}
+  .t5-row h3 em{color:#a35f6d;font-weight:600}
+  .t5-row .rt{font-size:13px;color:#888;margin-top:8px;display:block}
+  @media (hover:hover){.t5-big:hover img,.t5-big:hover video,.t5-row:hover .th img,.t5-row:hover .th video{transform:scale(1.06)}.t5-row:hover h3{color:#a35f6d}}
+  .t5 .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+  .t5 .rv.in{opacity:1;transform:none}
+  @media (max-width:900px){.bp-wrap{padding:118px 22px 90px}.t5-grid{grid-template-columns:1fr}.t5-big{min-height:520px}.t5-row{grid-template-columns:40px 96px minmax(0,1fr);gap:14px}.t5-row .th{width:96px}.t5-row .t5-n{font-size:30px}.t5-row h3{font-size:18px}}
+  .bp-all-head{text-align:center;max-width:1200px;margin:0 auto 56px}
+  .bp-all-head h2{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(34px,4.2vw,60px);line-height:1.05;color:#0A0A0A}
+  .bp-all-head h2 em{font-weight:600;color:#a35f6d}
+  .gf-bar{display:flex;flex-direction:column;align-items:center;gap:22px;margin-top:30px}
+  .gf-search{position:relative;width:min(520px,100%);display:block}
+  .gf-search svg{position:absolute;left:20px;top:50%;width:18px;height:18px;transform:translateY(-50%);fill:none;stroke:#a35f6d;stroke-width:2;stroke-linecap:round}
+  .gf-search input{width:100%;box-sizing:border-box;padding:16px 22px 16px 52px;border:1px solid rgba(196,126,138,.45);border-radius:100px;background:rgba(255,255,255,.75);font:400 15px Inter,sans-serif;color:#0a0a0a;outline:none;transition:border-color .3s,box-shadow .3s,background .3s;-webkit-appearance:none;appearance:none}
+  .gf-search input:focus{border-color:#a35f6d;background:#fff;box-shadow:0 0 0 5px rgba(196,126,138,.14)}
+  .gf-cats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+  .gf-chip{padding:11px 18px;border-radius:100px;border:1px solid rgba(196,126,138,.4);background:transparent;font:600 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#4c4540;cursor:pointer;transition:all .3s}
+  .gf-chip:hover{border-color:#0a0a0a;color:#0a0a0a;transform:translateY(-1px)}
+  .gf-chip.on{background:#0a0a0a;border-color:#0a0a0a;color:#fff}
+  @media (max-width:640px){.gf-cats{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;width:100%;padding-bottom:6px}.gf-chip{flex:0 0 auto}}
+  .gf-empty{grid-column:1/-1;text-align:center;color:#666;font-size:15px;padding:40px 0}
+  .bgrid{display:grid;counter-reset:story;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;max-width:1200px;margin:0 auto}
+  @media (max-width:980px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){.bgrid{grid-template-columns:1fr;gap:28px}}
+  .bcard{position:relative;display:flex;flex-direction:column;background:#fff;text-decoration:none;color:#111;counter-increment:story;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,opacity .4s}
+  .bcard:not(.in){opacity:0;transform:translateY(40px)}
+  .bcard.in{animation:bcardIn .9s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:var(--d,0ms)}
+  @keyframes bcardIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+  .bcard .ph{aspect-ratio:4/5;overflow:hidden;background:#e7e0d7}
+  .bcard .ph img,.bcard .ph video{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+  .bcard .body{display:flex;flex-direction:column;flex:1;padding:22px 24px 20px}
+  .bcard .body::before{content:"No. " counter(story,decimal-leading-zero);display:block;font-family:"Playfair Display",serif;font-style:italic;font-size:14px;color:#a35f6d;margin-bottom:6px}
+  .bcard .nx-cat{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#666}
+  .bcard .dt{color:#888;letter-spacing:.12em}
+  .bcard h3{font-family:"Playfair Display",serif;font-weight:800;font-size:24px;line-height:1.2;margin-top:10px;color:#111}
+  .bcard h3 em{font-weight:600}
+  .bcard .ex{font-size:14.5px;line-height:1.6;color:#555;margin-top:10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .bcard .ftl{border-top:1px solid #e9e3db;margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#888}
+  .bcard .body .ftl{margin-top:auto}
+  .bcard .ex+.ftl,.bcard h3+.ftl{margin-top:18px}
+  .bcard .arr{font-size:18px;color:#111;transition:transform .35s}
+  @media (hover:hover){.bgrid .bcard.in:hover{opacity:1;transform:translateY(-10px) scale(1.04);box-shadow:0 26px 60px rgba(40,30,20,.2);z-index:3}.bcard:hover .ph img,.bcard:hover .ph video{transform:scale(1.07)}.bcard:hover .arr{transform:translateX(5px)}}
+  </style>
+  <section class="bp-wrap" id="all-posts">
+    <div class="bp-head">
+      <div class="bp-eye">✦ The blog</div>
+      <h1>The real <em>playbook.</em></h1>
+      <p>Everything I share about building 3 businesses with AI, and the life around it. Start with my top 5, then search or filter every story.</p>
+    </div>
+
+    <div class="t5" id="top5">
+      <div class="t5-title rv"><h2>My top <em>5.</em></h2><span>Start here</span></div>
+      <div class="t5-grid" id="t5Grid"></div>
+    </div>
+
+    <div class="bp-all-head">
+      <div class="bp-eye">✦ Fresh from the journal</div>
+      <h2>All <em>Stories.</em></h2>
+      <div class="gf-bar">
+        <label class="gf-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg><input type="search" id="gfSearch" placeholder="Search all stories" aria-label="Search the blog" autocomplete="off"></label>
+        <div class="gf-cats" id="gfCats"></div>
       </div>
-      <div class="lh-search" id="lhSearch" role="search">
-        <svg class="lh-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
-        <input type="search" id="lhSearchInput" placeholder="Search the blog" aria-label="Search the blog" autocomplete="off">
-        <div class="lh-search-results" id="lhSearchResults" role="listbox" hidden></div>
-      </div>
     </div>
-
-    <div class="blog-cats reveal" id="blogCats">
-      <button class="cat-btn active">All Posts</button>
-    </div>
-
-    <!-- Filterable posts grid -->
-    <div id="allPostsGrid" class="all-posts-grid reveal">
-
-      <!-- posts load from blog-posts.json -->
-      <div class="carousel-track" id="carouselTrack" style="display:none"></div>
-    </div>
-
+    <div class="bgrid" id="bGrid"></div>
   </section>
+  <script id="bp-top5-grid-js">
+  (function(){
+    /* Lisa's top 5: change these slugs to change the list */
+    var TOP5=['grok-bot-vs-my-own-ai-bot','ai-agent-vs-chatbot','is-openclaw-safe','how-to-stop-chatgpt-from-agreeing-with-you','how-to-make-an-ai-avatar-of-yourself'];
+    function esc(s){var x=document.createElement('div');x.textContent=s==null?'':s;return x.innerHTML}
+    function link(s){return '/blog/'+encodeURIComponent(s)+'/'}
+    function media(p,big){var src=big?(p.cardPhoto||p.cover||p.image):(p.cardPhoto||p.cover||p.image);
+      if(p.video)return '<video src="'+esc(p.cardVideo||p.video)+'"'+(src?' poster="'+esc(src)+'"':'')+' autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>';
+      return '<img src="'+esc(src||'')+'" alt="'+esc(p.title)+'" loading="lazy">'}
+    function tSplit(t){t=String(t||'');var i=t.indexOf(': ');if(i>0)return esc(t.slice(0,i+1))+' <em>'+esc(t.slice(i+2))+'</em>';var k=t.lastIndexOf(' ');return k>0?esc(t.slice(0,k))+' <em>'+esc(t.slice(k+1))+'</em>':esc(t)}
+    function longDate(d){var x=new Date(String(d).slice(0,10)+'T12:00:00');return isNaN(x)?String(d):x.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}
+    function cat(p){return esc(((p.emoji||'✦')+' '+(p.category||'')).trim())}
+    var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+    function top5(list){
+      var by={};list.forEach(function(p){by[p.slug]=p});
+      var t=TOP5.map(function(s){return by[s]}).filter(Boolean);
+      for(var i=0;t.length<5&&i<list.length;i++){if(t.indexOf(list[i])<0)t.push(list[i])}
+      if(!t.length)return;
+      var f=t[0],rest=t.slice(1,5);
+      var html='<a class="t5-big rv" href="'+link(f.slug)+'">'+media(f,1)+'<div class="in"><span class="t5-n">01</span><span class="cat">'+cat(f)+'</span><h3>'+tSplit(f.title)+'</h3><span class="rd">Read the story →</span></div></a>';
+      html+='<div class="t5-list">'+rest.map(function(p,i){return '<a class="t5-row rv" style="transition-delay:'+(i*110)+'ms" href="'+link(p.slug)+'"><span class="t5-n">0'+(i+2)+'</span><div class="th">'+media(p)+'</div><div><span class="cat">'+cat(p)+'</span><h3>'+tSplit(p.title)+'</h3><span class="rt">'+esc(p.readTime||'')+'</span></div></a>'}).join('')+'</div>';
+      document.getElementById('t5Grid').innerHTML=html;
+      document.querySelectorAll('.t5 .rv').forEach(function(e){io.observe(e)});
+    }
+    var grid=document.getElementById('bGrid'),ALL=[],CAT='All',Q='';
+    function render(list){
+      if(!list.length){grid.innerHTML='<p class="gf-empty">No stories match yet. Try another word or category.</p>';return}
+      grid.innerHTML=list.map(function(p,i){return '<a class="bcard" href="'+link(p.slug)+'" style="--d:'+((i%3)*110)+'ms"><div class="ph">'+media(p)+'</div><div class="body"><div class="nx-cat"><span>'+cat(p)+'</span><span class="dt">'+esc(longDate(p.date))+'</span></div><h3>'+tSplit(p.title)+'</h3>'+(p.excerpt?'<p class="ex">'+esc(p.excerpt)+'</p>':'')+'<div class="ftl"><span>'+esc(p.readTime||'')+'</span><span class="arr">→</span></div></div></a>'}).join('');
+      grid.querySelectorAll('.bcard').forEach(function(c){io.observe(c)});
+      grid.querySelectorAll('video').forEach(function(v){v.muted=true;var pl=v.play();if(pl&&pl.catch)pl.catch(function(){})});
+    }
+    function apply(){var q=Q.toLowerCase();render(ALL.filter(function(p){return (CAT==='All'||p.category===CAT)&&(!q||(p.title+' '+(p.excerpt||'')+' '+(p.category||'')).toLowerCase().indexOf(q)>-1)}))}
+    fetch('/blog-posts.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():[]}).then(function(d){
+      ALL=(d||[]).filter(function(p){return !p.draft}).sort(function(a,b){return new Date(b.date)-new Date(a.date)});
+      top5(ALL);
+      var cats=['All'];ALL.forEach(function(p){if(p.category&&cats.indexOf(p.category)<0)cats.push(p.category)});
+      var box=document.getElementById('gfCats');
+      box.innerHTML=cats.map(function(c){return '<button class="gf-chip'+(c===CAT?' on':'')+'" data-c="'+esc(c)+'">'+(c==='All'?'All stories':esc(c))+'</button>'}).join('');
+      box.querySelectorAll('.gf-chip').forEach(function(b){b.onclick=function(){CAT=b.dataset.c;box.querySelectorAll('.gf-chip').forEach(function(x){x.classList.toggle('on',x===b)});apply()}});
+      var inp=document.getElementById('gfSearch');inp.placeholder='Search all '+ALL.length+' stories';inp.oninput=function(){Q=inp.value.trim();apply()};
+      render(ALL);
+    }).catch(function(){});
+  })();
+  </script>
 
   <!-- ── QUOTE 2 ─────────────────────────────────── -->
   <section class="quote-band">
