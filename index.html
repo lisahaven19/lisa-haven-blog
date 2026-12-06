@@ -3394,7 +3394,7 @@ function frame(){
       const gray=1-clamp((loc-0.3)/0.35);/* black and white, blooming into color once centered */
       el.style.filter=(inn<1?`blur(${(1-inn)*10}px)`:'')+(nxt>0?` brightness(${1-nxt*0.3})`:'')||'none';
       el.style.zIndex=i;el.firstElementChild.style.transform=`scale(${1.15-0.15*clamp(loc)})`;
-      const w=LN[i];if(w){const a=clamp((loc-0.12)/0.14),o=last?0:clamp((loc-0.93)/0.07);
+      const w=LN[i];if(w){const a=clamp((loc-0.03)/0.09),o=last?0:clamp((loc-0.97)/0.03);
         w.style.opacity=a*(1-o);w.style.filter=a<1?`blur(${(1-a)*10}px)`:(o>0?`blur(${o*8}px)`:'');w.style.transform=`translateY(${(1-a)*30-o*30+Math.sin(performance.now()*.0015+i)*4}px)`;}
     });
     const ni=Math.min(N,Math.max(1,Math.floor((hp-s0)/slot)+1)),nm=document.getElementById('num');if(nm){nm.textContent=String(ni).padStart(2,'0')+' / '+String(N).padStart(2,'0');nm.style.opacity=clamp((hp-s0)/0.05);}
@@ -3459,8 +3459,8 @@ fetch('/blog-posts.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(d=>{
 <script>
 {
 /* get to know me: big photos, one by one, each with a line of her story */
-const ph=[['lisa-rose-dress.jpg', '50% 25%'], ['lisa-black-jumpsuit.jpg', '50% 32%'], ['lisa-blue-set.jpg', '50% 20%'], ['about-white.jpg', '50% 20%'], ['lisa-photo.jpg', '50% 30%'],['lisa-black-studio.jpg','50% 18%']];
-const words=['Beyond the 3 companies,','I\'m a blogger, because I love sharing <em>what actually helps.</em>','I\'m in love with <em>design,</em>','and I create it all with <em>AI tools.</em>','with a photographer\'s eye for <em>every detail.</em>','Soft luxury. Quiet power. <em>High standards.</em>'];
+const ph=[['lisa-rose-dress.jpg', '50% 25%'], ['lisa-black-jumpsuit.jpg', '50% 32%'], ['lisa-blue-set.jpg', '50% 20%'], ['lisa-white-blazer.jpg', '50% 22%'], ['lisa-photo.jpg', '50% 30%'],['lisa-black-studio.jpg','50% 18%']];
+const words=['Beyond the 3 companies, <em>I\'m a writer at heart.</em>','I share what I\'ve learned <em>so your path is a little easier.</em>','Design is my love language, <em>and AI is my paintbrush.</em>','I build every brand myself, <em>with AI by my side.</em>','I see life through a photographer\'s lens, <em>where every detail matters.</em>','Soft luxury. Quiet power. <em>High standards.</em>'];
 const st=document.getElementById('stack'),ln=document.getElementById('lines');
 st.innerHTML=ph.map(p=>`<div class="bp"><img src="/images/uploads/${p[0]}" alt="Lisa Haven" style="object-position:${p[1]}" loading="lazy"></div>`).join('');
 ln.insertAdjacentHTML('beforeend',words.map(w=>`<div class="ln2">${w}</div>`).join('')+'');
