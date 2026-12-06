@@ -2094,6 +2094,11 @@
   .snd .eq{height:14px;gap:2.5px}.snd .eq i{width:2.5px;height:4px;background:var(--ink)}
   .snd.nx-on .eq i{background:var(--rose-text)}
   .snd:not(.nx-on) .eq i:nth-child(2){height:7px}.snd:not(.nx-on) .eq i:nth-child(3){height:5px}
+
+  .intro .bar{display:none!important}
+  .intro p{border-top:0!important;position:relative;padding-top:22px!important}
+  .intro p::before{content:"";position:absolute;left:0;top:0;width:min(320px,70%);height:1px;background:linear-gradient(90deg,#a35f6d,rgba(163,95,109,0))}
+  .hshine .hw{will-change:auto!important;transform:none!important;filter:none!important}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
@@ -2132,7 +2137,8 @@
       footer .footer-cols, footer .footer-essentials, footer .footer-bottom { animation: none; }
       footer .footer-cols.ft-anim .footer-col { opacity: 1; transform: none; transition: none; }
     }
-  </style>
+    .hshine .hw{will-change:auto!important;transform:none!important;filter:none!important}
+</style>
   <link rel="alternate" type="application/rss+xml" title="Lisa Haven" href="/feed.xml">
 
 <!-- New homepage intro and Latest Stories (Dec 2026) -->
@@ -2198,7 +2204,7 @@
   .shine{position:absolute;inset:0;color:transparent;pointer-events:none;
     background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.95) 49%,rgba(255,255,255,.4) 52%,transparent 58%) no-repeat;
     background-size:260% 100%;background-position:130% 0;-webkit-background-clip:text;background-clip:text;animation:sweep 5.5s ease-in-out 2.2s infinite}
-  @keyframes sweep{0%{background-position:130% 0}45%,100%{background-position:-30% 0}}
+  @keyframes sweep{0%{background-position:130% 0}60%,100%{background-position:-30% 0}}
   .tag{position:relative;z-index:2;margin-top:3vh;text-align:center;opacity:0;animation:tagin 1.6s cubic-bezier(.2,.8,.2,1) 1.9s forwards}
   .tag .t1{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.9em}
   .tag .t2{margin-top:12px;font-family:"Playfair Display",serif;font-style:italic;font-size:19px;color:var(--rose-text)}
@@ -2288,7 +2294,7 @@
   .ln{display:block}
   .hw{display:inline-block;will-change:transform,filter,opacity}
   .hshine{position:absolute;inset:0;color:transparent;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.55) 45%,rgba(255,255,255,1) 50%,rgba(255,255,255,.55) 55%,transparent 62%) no-repeat;background-size:240% 100%;background-position:135% 0;-webkit-background-clip:text;background-clip:text;opacity:0}
-  .hshine.go{opacity:1;animation:sweep 5.5s ease-in-out .2s infinite}
+  .hshine.go{animation:sweep 3.6s ease-in-out infinite}
   .hshine{margin:0!important;right:auto!important;bottom:auto!important}
   .intro .rest{opacity:0;transform:translateY(24px)}
   .intro p{margin-top:22px;font-size:18px;line-height:1.7;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px;max-width:560px}
@@ -2373,6 +2379,7 @@
   .snd.nx-on .eq i{animation:eq .9s ease-in-out infinite}
   .snd.nx-on .eq i:nth-child(2){animation-delay:.2s}.snd.nx-on .eq i:nth-child(3){animation-delay:.45s}.snd.nx-on .eq i:nth-child(4){animation-delay:.1s}
   @keyframes eq{0%,100%{height:2px}50%{height:10px}}
+  .hshine .hw{will-change:auto!important;transform:none!important;filter:none!important}
 </style>
 </head>
 <body>
@@ -2538,7 +2545,7 @@
   <div class="stage" id="stage">
     <div class="intro" id="intro">
       <div class="bar" id="bar"></div>
-      <div class="nx-eyebrow rest">✦ Front Page</div>
+      <div class="nx-eyebrow rest">✦ From My Journal</div>
       <div class="hl-wrap"><h2 id="headline"></h2><h2 class="hshine" id="hshine" aria-hidden="true"></h2></div>
       <div class="rest">
         <p>My honest stories from business and personal life, with AI helping me through all of it as a founder mom of 3.</p>
@@ -3190,6 +3197,7 @@
   .lh-swipe-hint{display:block;text-align:center;font:600 11px/1.4 "Inter",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a847d;margin:2px 0 0;}
 }
 @media (prefers-reduced-motion: reduce){.lh-marquee-track{animation:none !important;}.lh-marquee-outer{overflow-x:auto;}}
+  .hshine .hw{will-change:auto!important;transform:none!important;filter:none!important}
 </style>
 <script>
 (function(){
@@ -3233,6 +3241,7 @@
 .lh-sr-title{display:block;font:600 15px/1.35 "Playfair Display",Georgia,serif;}
 .lh-sr-empty{padding:16px 12px;font:400 14px/1.5 "Inter",sans-serif;color:#8a847d;text-align:center;}
 @media (max-width:900px){.blog-header{flex-direction:column;align-items:stretch;}.lh-search{max-width:none;flex:none;}}
+  .hshine .hw{will-change:auto!important;transform:none!important;filter:none!important}
 </style>
 <script id="lh-search-js">
 (function(){
@@ -3480,11 +3489,11 @@ function frame(){
     intro.style.transform=`translateY(calc(-50% - ${clamp((p-0.9)/0.1)*H*0.2}px))`;intro.style.opacity=Math.min(clamp((p-0.08)/0.08),1-clamp((p-0.9)/0.1));
     bar.style.transform=`scaleX(${outE(clamp((p-0.18)/0.12))})`;
     hwEls.forEach((w,i)=>{ /* each word appears out of a soft blur, like the name */
-      const t=outE(clamp((p-0.12-i*0.02)/0.07));
+      const t=outE(clamp((p-0.08-i*0.015)/0.06));
       w.style.opacity=t;w.style.filter=t<1?`blur(${(1-t)*16}px)`:'';w.style.transform=`translateY(${(1-t)*22}px) scale(${1+(1-t)*.1})`;
     });
     {const H2=document.getElementById('headline'),op=hshine.offsetParent;if(op){const a=H2.getBoundingClientRect(),o=op.getBoundingClientRect(),sc=a.width/H2.offsetWidth||1;hshine.style.top=(a.top-o.top)/sc+'px';hshine.style.left=(a.left-o.left)/sc+'px';hshine.style.width=H2.offsetWidth+'px';}}
-    {const on=p>0.46&&p<0.9,f=((p-0.46)/0.16)%1;hshine.style.opacity=on?1:0;hshine.style.backgroundPosition=`${135-170*f}% 0`;}    const rt=outE(clamp((p-0.3)/0.1));
+    {const on=p>0.3&&p<0.9;hshine.style.opacity=on?1:0;hshine.classList.toggle('go',on);}    const rt=outE(clamp((p-0.3)/0.1));
     rests.forEach(el=>{el.style.opacity=rt;el.style.transform=`translateY(${(1-rt)*24}px)`});
   }else{
     intro.style.transform='none';intro.style.opacity=1;hwEls.forEach(w=>{w.style.opacity=1;w.style.filter='';w.style.transform='none'});hshine.classList.add('go');hshine.style.opacity=1;rests.forEach(el=>{el.style.opacity=1;el.style.transform='none'});bar.style.transform='scaleX(1)';
