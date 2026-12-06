@@ -2485,6 +2485,16 @@
 </style>
 </head>
 <body>
+<script id="speed-shim">
+/* speed: load the posts list once and share it with every section */
+(function(){var f=window.fetch,cache=null;window.fetch=function(u,o){if(typeof u==='string'&&u.split('?')[0]==='/blog-posts.json'){if(!cache)cache=f.call(window,'/blog-posts.json');return cache.then(function(r){return r.clone()})}return f.apply(window,arguments)};})();
+/* speed: videos only download and play when they are on screen */
+(function(){if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.preload==='none')v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{rootMargin:'300px 0px'});
+function prep(v){if(v.__lz)return;v.__lz=1;if(v.hasAttribute('autoplay')){v.removeAttribute('autoplay');v.preload='none';v.muted=true}io.observe(v)}
+new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==='VIDEO')prep(n);n.querySelectorAll&&n.querySelectorAll('video').forEach(prep)})})}).observe(document.documentElement,{childList:true,subtree:true});
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('video').forEach(prep)});})();
+</script>
+
 
   <!-- ── NAVIGATION ──────────────────────────────── -->
   <nav id="navbar">
@@ -2646,8 +2656,8 @@
   <div class="cols">
     <div class="duo">
       <div class="photos">
-        <div class="pol2 p-me"><div class="dl"><span>Lisa <span class="lhv">Haven</span> ♥</span><span>The Founder</span></div><div class="ph tall"><img src="/images/uploads/lisa-photo.jpg" alt="Lisa Haven"></div><div class="cap">Lisa <span class="lhv">Haven</span></div></div>
-        <div class="pol2 p-kids"><div class="dl"><span>Lisa <span class="lhv">Haven</span> ♥</span><span>My Why</span></div><div class="ph tall"><img src="/images/uploads/family-photo.jpg" alt="Valentina, Mili, Scarlett, and Lucky"></div><div class="cap">Valentina, Mili, Scarlett &amp; Lucky</div></div>
+        <div class="pol2 p-me"><div class="dl"><span>Lisa <span class="lhv">Haven</span> ♥</span><span>The Founder</span></div><div class="ph tall"><img loading="lazy" decoding="async" src="/images/uploads/lisa-photo.jpg" alt="Lisa Haven"></div><div class="cap">Lisa <span class="lhv">Haven</span></div></div>
+        <div class="pol2 p-kids"><div class="dl"><span>Lisa <span class="lhv">Haven</span> ♥</span><span>My Why</span></div><div class="ph tall"><img loading="lazy" decoding="async" src="/images/uploads/family-photo.jpg" alt="Valentina, Mili, Scarlett, and Lucky"></div><div class="cap">Valentina, Mili, Scarlett &amp; Lucky</div></div>
       </div>
       <p class="why">Every decision I make starts with 3 names: <b>Valentina, Mili, and Scarlett.</b> My daughters are my biggest purpose, the reason behind every business, every early morning, every leap of faith. I think of them before anything else. My oldest is 15 and about to get her driving permit. Time flies, and it reminds me every single day why I'm building this now, not someday.</p>
     </div>
@@ -2971,7 +2981,7 @@
       </div>
     </div>
     <div class="about-right">
-      <img src="images/uploads/about-white.jpg" alt="Lisa Haven in a white cape dress" onerror="this.style.display='none'">
+      <img loading="lazy" decoding="async" src="images/uploads/about-white.jpg" alt="Lisa Haven in a white cape dress" onerror="this.style.display='none'">
     </div>
   </section>
 
@@ -3306,7 +3316,7 @@
          <span>·</span><span>⏱ ${post.readTime}</span>`;
 
       // Render markdown body (or show coming-soon message)
-      const modalPhoto = post.image ? `<img class="post-modal-photo" src="${post.image}" alt="${post.title}">` : '';
+      const modalPhoto = post.image ? `<img loading="lazy" decoding="async" class="post-modal-photo" src="${post.image}" alt="${post.title}">` : '';
       if (post.body && post.body.trim().length > 0) {
         const rawHtml = marked.parse(post.body);
         postModalContent.innerHTML = `<h1>${post.title}</h1>` + modalPhoto + rawHtml;
