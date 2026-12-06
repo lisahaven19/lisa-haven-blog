@@ -2268,25 +2268,35 @@
   .grid-head h2{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(36px,4.4vw,64px);line-height:1.05}
   .grid-head h2 em{font-weight:600;color:var(--rose-text)}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:56px 44px;max-width:1240px;margin:0 auto}
-  /* magazine cards: edge-to-edge photo, issue number, big serif title */
-  .grid{counter-reset:story;gap:70px 40px}
-  .card{position:relative;display:block;text-decoration:none;color:var(--ink);counter-increment:story;opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
-  .card.in{opacity:1;transform:none}
+  /* white cards on cream, hover to grow */
+  .grid{counter-reset:story;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;max-width:1200px}
+  @media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:640px){.grid{grid-template-columns:1fr;gap:28px}}
+  .card{position:relative;display:flex;flex-direction:column;background:#fff;text-decoration:none;color:#111;counter-increment:story;
+        transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,opacity .4s}
+  .card:not(.in){opacity:0;transform:translateY(40px)}
+  .card.in{animation:cardIn .9s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:var(--d,0ms)}
+  @keyframes cardIn{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
   .card .tape,.card .dl{display:none}
-  .card .ph{aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:#e7e0d7}
-  .card .ph img,.card .ph video{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .6s}
-  .card:hover{transform:translateY(-6px)}
-  .card:hover .ph img,.card:hover .ph video{transform:scale(1.06)}
-  .card .body{border-top:1px solid var(--rule)!important;margin-top:16px!important;padding:14px 0 0}
-  .card .body::before{content:"No. " counter(story,decimal-leading-zero);display:block;font-family:"Playfair Display",serif;font-style:italic;font-size:15px;color:var(--rose-text);margin-bottom:8px}
-  .card .nx-cat,.card .cat{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--muted);border:0;padding:0}
-  .card .dt{color:var(--muted);letter-spacing:.12em}
-  .card h3{font-family:"Playfair Display",serif;font-weight:800;font-size:26px;line-height:1.15;margin-top:10px;transition:color .3s}
-  .card:hover h3{color:var(--rose-text)}
-  .card .more{display:inline-block;margin-top:14px;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;border:0;padding:0;transition:letter-spacing .3s}
-  .card .more::after{content:"  →"}
-  .card:hover .more{letter-spacing:.3em}
-  @media (max-width:760px){.grid{gap:48px}}
+  .card .ph{aspect-ratio:4/5;overflow:hidden;background:#e7e0d7}
+  .card .ph img,.card .ph video{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+  .card .body{display:flex;flex-direction:column;flex:1;padding:22px 24px 20px}
+  .card .body::before{content:"No. " counter(story,decimal-leading-zero);display:block;font-family:"Playfair Display",serif;font-style:italic;font-size:14px;color:var(--rose-text);margin-bottom:6px}
+  .card .nx-cat,.card .cat{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#666;border:0;padding:0}
+  .card .dt{color:#888;letter-spacing:.12em}
+  .card h3{font-family:"Playfair Display",serif;font-weight:800;font-size:24px;line-height:1.2;margin-top:10px;color:#111}
+  .card .ex{font-size:14.5px;line-height:1.6;color:#555;margin-top:10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .card .ft{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:18px}
+  .card .ft::before{content:"";position:absolute}
+  .card .ftl{border-top:1px solid #e9e3db;margin-top:18px;padding-top:14px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#888}
+  .card .arr{font-size:18px;color:#111;transition:transform .35s}
+  .card .more{display:none}
+  @media (hover:hover){
+    .grid:hover .card.in{opacity:.55}
+    .grid .card.in:hover{opacity:1;transform:translateY(-10px) scale(1.04);box-shadow:0 26px 60px rgba(40,30,20,.2);z-index:3}
+    .card:hover .ph img,.card:hover .ph video{transform:scale(1.07)}
+    .card:hover .arr{transform:translateX(5px)}
+  }
   .snd{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.8);backdrop-filter:blur(6px);border:1px solid rgba(10,10,10,.5);border-radius:999px;padding:6px 11px 6px 9px;font:600 9px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);cursor:pointer;min-height:32px}
   .snd:hover{border-color:var(--rose-text)}
   .eq{display:flex;align-items:flex-end;gap:2px;height:10px}
@@ -3445,8 +3455,8 @@ const grid=document.getElementById('grid');
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
 io.observe(document.getElementById('nx-about'));
 function buildGrid(list){
-  grid.innerHTML=list.slice(0,8).map((p,i)=>`<a class="card" href="${link(p.slug)}" style="--r:${tilts[i%tilts.length]}deg;transition-delay:${(i%4)*90}ms"><span class="tape"></span><div class="dl"><span>Lisa Haven ♥</span><span>The Journal</span></div><div class="ph">${media(p)}</div>
-   <div class="body"><div class="nx-cat"><span>${esc(((p.emoji||'✦')+' '+(p.category||'')).trim())}</span><span class="dt">${esc(fmt(p.date))}</span></div><h3>${esc(p.title)}</h3><span class="more">Read the story</span></div></a>`).join('');
+  grid.innerHTML=list.slice(0,6).map((p,i)=>`<a class="card" href="${link(p.slug)}" style="--d:${(i%3)*110}ms"><div class="ph">${media(p)}</div>
+   <div class="body"><div class="nx-cat"><span>${esc(((p.emoji||'✦')+' '+(p.category||'')).trim())}</span><span class="dt">${esc(fmt(p.date))}</span></div><h3>${esc(p.title)}</h3>${p.excerpt?`<p class="ex">${esc(p.excerpt)}</p>`:''}<div class="ftl" style="margin-top:auto"><span>${esc(p.readTime||'')}</span><span class="arr">→</span></div></div></a>`).join('');
   grid.querySelectorAll('.card').forEach(c=>io.observe(c));
   grid.querySelectorAll('video').forEach(v=>{v.muted=true;const pl=v.play();if(pl&&pl.catch)pl.catch(()=>{})});
 }
