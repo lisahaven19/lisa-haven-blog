@@ -136,6 +136,7 @@ if (fs.existsSync(POSTS_DIR)) {
       image: meta.image || '',
       cardPhoto: meta.cardPhoto || '',
       video: meta.video || '',
+      cardVideo: meta.cardVideo || '',
       videoTease: meta.videoTease || '',
       cardVideoPosition: meta.cardVideoPosition || '',
       cover: meta.cover || '',
