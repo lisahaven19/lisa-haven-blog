@@ -2106,6 +2106,7 @@
   .nx-hero .shine{background-image:linear-gradient(105deg,transparent 42%,rgba(240,196,204,.95) 49%,rgba(240,196,204,.4) 52%,transparent 58%)!important}
   .nx-hero .tag .t1{color:#f6f1ea} .nx-hero .tag .t2{color:#e0aab5} .nx-hero .tag .t3{color:rgba(255,255,255,.62)}
   .nx-hero .scroll-cue{color:rgba(255,255,255,.6)} .nx-hero .lines .ey{color:#fff}
+  .intro h2 .ln.it{font-style:italic;font-weight:500}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
@@ -3401,7 +3402,7 @@ function drawSky(t,hp){
 /* ---- 2. Headline words rise one by one as you scroll ---- */
 const lines=['How I run 3','businesses with AI,','and how you can too.'];
 const h2=document.getElementById('headline');
-const mkLines=()=>lines.map(t=>`<span class="ln">${t.split(' ').map(w=>`<span class="hw">${w}</span>`).join(' ')}</span>`).join('');
+const mkLines=()=>lines.map((t,li)=>`<span class="ln${li===lines.length-1?' it':''}">${t.split(' ').map(w=>`<span class="hw">${w}</span>`).join(' ')}</span>`).join('');
 h2.innerHTML=mkLines();const hshine=document.getElementById('hshine');hshine.innerHTML=mkLines();
 const hwEls=[...h2.querySelectorAll('.hw')],rests=[...document.querySelectorAll('.intro .rest')],bar=document.getElementById('bar');
 
