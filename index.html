@@ -3927,7 +3927,7 @@ function buildPaper(list,med){const L=list[0];if(!L)return;const side=list.slice
   paper.querySelectorAll('video').forEach(v=>{v.muted=true;const pl=v.play();if(pl&&pl.catch)pl.catch(()=>{})});}
 let tcs=[];
 function buildPile(list){
-  const nine=list.slice(0,9),order=nine.map((p,i)=>[p.video?1:0,i]).sort((x,y)=>x[0]-y[0]||x[1]-y[1]);
+  const nine=list.slice(0,9),order=nine.map((p,i)=>[p.video?1:0,i]).sort((x,y)=>x[0]-y[0]||y[1]-x[1]);/* newest post on top of the pile */
   pols=nine.map((p,i)=>{const a=document.createElement('a');a.className='pol';a.href=link(p.slug);
     a.style.setProperty('--r',scatter[i][2]+'deg');a.style.zIndex=order.findIndex(o=>o[1]===i);
     a.innerHTML=`<div class="dl"><span>Lisa <span class="lhv">Haven</span> ♥</span><span>${esc(fmt(p.date))}</span></div><div class="ph">${media(p)}</div><div class="cap">${esc(p.title)}${p.readTime?`<span class="rt">${esc(p.readTime)}</span>`:''}</div>`;
