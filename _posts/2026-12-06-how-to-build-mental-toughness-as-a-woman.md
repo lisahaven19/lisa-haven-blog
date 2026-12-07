@@ -6,7 +6,7 @@ date: 2026-12-06T18:15:00.000-05:00
 readTime: 9 min read
 excerpt: "I moved here at 13 with no English and no friends. These are the 9 lessons that made me mentally tough, and how you can build yours 1 hard thing at a time."
 image: /images/uploads/how-to-build-mental-toughness-as-a-woman-lisa.jpg
-video: /images/uploads/how-to-build-mental-toughness-as-a-woman.mp4
+video: /images/uploads/how-to-build-mental-toughness-as-a-woman-v2.mp4
 cardVideo: /images/uploads/how-to-build-mental-toughness-as-a-woman-card-top.mp4
 cardPhoto: /images/uploads/how-to-build-mental-toughness-as-a-woman-lisa.jpg
 cover: /images/uploads/how-to-build-mental-toughness-as-a-woman-cover.png
