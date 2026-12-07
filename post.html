@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/marked@9.1.6/marked.min.js"></script>
+  <script src="/marked.min.js" defer></script>
   <style>
     :root {
       --cream: #F2EDE6; --black: #0A0A0A; --mid: #555; --light: #888; --white: #FFFFFF;
@@ -922,6 +922,19 @@
         </div>`;
     }
 
+    // Card videos at the bottom load only when they scroll into view,
+    // so the post itself loads fast. They pause again when out of view.
+    function initLazyCardVideos() {
+      const vids = document.querySelectorAll('video.rel-vid[data-src]');
+      if (!vids.length) return;
+      const start = v => { if (!v.src) { v.src = v.dataset.src; } const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+      if (!('IntersectionObserver' in window)) { vids.forEach(start); return; }
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) start(e.target); else if (e.target.src) e.target.pause(); });
+      }, { rootMargin: '200px 0px' });
+      vids.forEach(v => io.observe(v));
+    }
+
     // ── Build related posts — marquee ──
     function buildRelated(allPosts, currentSlug) {
       const others = allPosts.filter(p => p.slug !== currentSlug);
@@ -931,7 +944,7 @@
       while (pool.length < 8) pool = [...pool, ...others];
       const makeCard = p => `
         <a class="related-card" href="/blog/${esc(p.slug)}/">
-          ${p.video ? `<video class="related-thumb rel-vid" src="${esc(p.video)}"${p.image ? ` poster="${esc(p.image)}"` : ''} muted autoplay loop playsinline preload="metadata" aria-label="${esc(p.title)}"></video>` : p.image ? `<img class="related-thumb" src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">` : `<span class="related-thumb-placeholder"></span>`}
+          ${p.video ? `<video class="related-thumb rel-vid" data-src="${esc(p.cardVideo || p.video)}"${(p.cardPhoto || p.image) ? ` poster="${esc(p.cardPhoto || p.image)}"` : ''} muted loop playsinline preload="none" aria-label="${esc(p.title)}"></video>` : p.image ? `<img class="related-thumb" src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">` : `<span class="related-thumb-placeholder"></span>`}
           <div class="related-body">
             <span class="related-emoji">${esc(p.emoji||'✨')}</span>
             <div class="related-cat">${esc(p.category)}</div>
@@ -1051,8 +1064,11 @@
     // Phone versions of charts: list of chart files that have a bigger-text "-m.jpg" twin.
     const mobileChartsP = fetch('/images/uploads/charts-mobile.json').then(r => r.ok ? r.json() : []).catch(() => []);
     let mobileCharts = new Set();
+    // marked loads with defer (it no longer blocks the page); wait for it before using it.
+    const markedReady = window.marked ? Promise.resolve() : new Promise(r => { if (document.readyState !== 'loading') r(); else document.addEventListener('DOMContentLoaded', r); });
     fetch('/blog-posts.json')
       .then(r => r.ok ? r.json() : [])
+      .then(posts => markedReady.then(() => posts))
       .then(posts => mobileChartsP.then(mc => { mobileCharts = new Set(Array.isArray(mc) ? mc : []); return posts; }))
       .then(posts => {
         const post = (posts || []).find(p => p.slug === slug);
@@ -1210,6 +1226,7 @@
 
         // Init scroll reveal after DOM inserted
         setTimeout(initScrollReveal, 50);
+        setTimeout(initLazyCardVideos, 60);
 
         // ── Comments (no sign up, filtered for kindness) ──
         initComments(slug);
