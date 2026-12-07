@@ -19,6 +19,14 @@ The writing rules live in Lisa's "Blog Post Rulebook" artifact (claude.ai). Foll
 7. **Pinterest.** Upload each pin in Pinterest (Claude in Chrome) linking to `https://lisahaven.co/blog/<slug>/`, with title, description, board, alt text and tagged topics, scheduled 1 a day.
 8. **Google (required, every post).** Last step: in Search Console (sc-domain:lisahaven.co), URL Inspection on `https://lisahaven.co/blog/<slug>/`, then Request Indexing. No need to ask Lisa.
 
+## Card videos (Lisa's rule, Dec 6, 2026)
+
+Every post card video (`cardVideo`) must start right at the very top of Lisa's hair: no empty sky, wall or ceiling above her head, and never a cut-off head. Make it from the full clip, cropping the top so the highest point of her hair (across the whole clip, since she moves) sits at the top edge with a hair's width of room:
+
+`ffmpeg -i <slug>.mp4 -an -vf "crop=iw:trunc(ih*(1-C)/2)*2:0:trunc(ih*C/2)*2,scale='min(900,iw)':-2:flags=lanczos" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -movflags +faststart <slug>-card-top.mp4`
+
+C is the share of the frame to cut from the top (0.03 = 3%). Find it by looking at frames across the clip with a grid, then check the result before publishing. Up to 900px wide so it stays sharp. The site already shows the top of every card video (`haven-fx.css`), so the crop decides where her hair lands.
+
 ## Rules that matter in this repo
 
 - Only 1 post per calendar day: `build.js` skips a new post whose date matches a post already in `blog-posts.json`.
