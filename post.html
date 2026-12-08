@@ -1079,7 +1079,7 @@
         const d = new Date(post.date);
         const dateStr = d.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
         const photo = post.video
-          ? (post.videoTease ? `<p class="video-tease">&#10022; ${esc(post.videoTease)}</p>` : '') + `<div class="post-photo post-video"><video src="${esc(post.video)}"${post.image ? ` poster="${esc(post.image)}"` : ''} autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate noremoteplayback" aria-label="${esc(post.title)}"></video><button type="button" class="sound-btn" aria-label="Turn sound on">&#128263;</button></div>`
+          ? (post.videoTease ? `<p class="video-tease">&#10022; ${esc(post.videoTease)}</p>` : '') + `<div class="post-photo post-video"><video data-lsrc="${esc(post.video)}"${post.image ? ` poster="${esc(post.image)}"` : ''} autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate noremoteplayback" aria-label="${esc(post.title)}"></video><button type="button" class="sound-btn" aria-label="Turn sound on">&#128263;</button></div>`
           : (post.image ? `<div class="post-photo"><img src="${esc(post.image)}" alt="${esc(post.title)}"></div>` : '');
 
         let bodyHtml = post.body && post.body.trim() ? marked.parse(post.body) : '<p><em>Full story coming soon. Stay tuned! ✨</em></p>';
@@ -1347,7 +1347,7 @@
     })();
   </script>
   <script src="/haven-fx.js?v=1206d" defer></script>
-  <script src="/haven-lazy.js?v=1" defer></script>
+  <script src="/haven-lazy.js?v=2" defer></script>
   <script src="/haven-music.js?v=2" defer></script>
 <style id="lh-search-css">
 .blog-header{gap:32px;}
