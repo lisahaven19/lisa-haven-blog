@@ -34,3 +34,9 @@ C is the share of the frame to cut from the top (0.03 = 3%). Find it by looking 
 - No em dashes anywhere. Never the words "single mom". Numbers as numerals.
 - Old `/post?slug=` links redirect to `/blog/<slug>/` (see `netlify.toml`). Link to the `/blog/` form.
 - Generated files (`blog/`, `posts-index.json`, `sitemap.xml` updates) are built on Netlify; do not commit `blog/`.
+
+## Videos on Bunny Stream (Dec 8, 2026)
+
+Blog videos play from Lisa's Bunny Stream library "Lisa Haven Blog" (library 835427, CDN host `vz-53ab6b5d-ca8.b-cdn.net`, account hello@lisahaven.co). Settings: Keep original files, Serve original files, MP4 fallback all on. The site plays each video's original file at `https://vz-53ab6b5d-ca8.b-cdn.net/<video id>/original` so quality never drops.
+
+For a new video: keep writing `video:` / `cardVideo:` as `/images/uploads/<name>.mp4` like always. After it is live, import it in the Bunny dashboard (Add Media > Import Video from URL, title = the file name without .mp4), then add `'<name>': '<video id>'` to the `MAP` in `haven-lazy.js` and bump `haven-lazy.js?v=` on every page. Videos not in the map simply play from lisahaven.co, and any Bunny error falls back to lisahaven.co automatically.
