@@ -2135,8 +2135,8 @@
   .jr-rule{height:1px;background:var(--line);margin-top:44px;position:relative}
   .jr-rule::after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--cream);padding:0 16px;color:var(--rose2);font-size:13px}
   /* featured */
-  .jr-feat{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;padding:56px 0 70px}
-  .jr-feat .ph{aspect-ratio:4/5;max-height:640px;overflow:hidden;border-radius:4px;background:#e7e0d7;box-shadow:0 30px 60px rgba(40,30,20,.14)}
+  .jr-feat{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center;padding:56px 0 70px}
+  .jr-feat .ph{aspect-ratio:4/5;max-height:820px;overflow:hidden;border-radius:4px;background:#e7e0d7;box-shadow:0 30px 60px rgba(40,30,20,.14)}
   .jr-feat .ph img,.jr-feat .ph video,.jr-row .ph img,.jr-row .ph video,.jr-li .ph img,.jr-li .ph video{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
   .jr-feat:hover .ph img,.jr-feat:hover .ph video{transform:scale(1.04)}
   .jr-tag{display:inline-flex;gap:10px;align-items:center;font:600 10.5px Inter;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
@@ -2151,9 +2151,9 @@
   /* row of 3 */
   .jr-sec{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink);padding-top:16px;margin-bottom:30px}
   .jr-sec h2{font:800 26px "Playfair Display",serif}.jr-sec h2 em{font-style:italic;font-weight:500;color:var(--rose)}
-  .jr-row{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;padding-bottom:80px}
-  .jr-row a{display:block}
-  .jr-row .ph{aspect-ratio:4/3;overflow:hidden;border-radius:4px;background:#e7e0d7}
+  .jr-row{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding-bottom:80px}
+  .jr-row a{display:block;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 14px 40px rgba(40,30,20,.08);transition:transform .5s cubic-bezier(.2,1.2,.3,1),box-shadow .5s}.jr-row a:hover{transform:translateY(-6px);box-shadow:0 24px 56px rgba(40,30,20,.14)}.jr-row a>div:last-child{padding:4px 24px 26px}
+  .jr-row .ph{aspect-ratio:3/4;overflow:hidden;background:#e7e0d7}
   .jr-row a:hover .ph img,.jr-row a:hover .ph video{transform:scale(1.05)}
   .jr-row h3{font:700 22px/1.22 "Playfair Display",serif;margin-top:16px;transition:color .3s}
   .jr-row a:hover h3{color:var(--rose)}
@@ -2175,12 +2175,12 @@
   .jr-search input:focus{border-color:var(--rose);box-shadow:0 0 0 4px rgba(196,126,138,.14)}
   .jr-search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:15px;height:15px;fill:none;stroke:var(--rose);stroke-width:2}
   .jr-count{font:500 12px Inter;color:#8a8079;margin:26px 0 6px}
-  .jr-li{display:grid;grid-template-columns:110px 1fr 200px;gap:34px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line);transition:background .4s,padding .4s}
+  .jr-li{display:grid;grid-template-columns:90px 1fr 300px;gap:34px;align-items:center;padding:22px 22px 22px 30px;margin-top:22px;background:#fff;border-radius:6px;box-shadow:0 12px 36px rgba(40,30,20,.07);transition:transform .5s cubic-bezier(.2,1.2,.3,1),box-shadow .5s}
   .jr-li .n{font:italic 500 40px "Playfair Display",serif;color:rgba(163,95,109,.45);transition:color .3s}
-  .jr-li h3{font:700 clamp(20px,2vw,26px)/1.25 "Playfair Display",serif;margin-top:8px;transition:color .3s}
-  .jr-li p{font-size:14.5px;line-height:1.6;color:#5b544e;margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-  .jr-li .ph{aspect-ratio:4/3;overflow:hidden;border-radius:4px;background:#e7e0d7}
-  .jr-li:hover{background:var(--paper);padding-left:18px;padding-right:18px}
+  .jr-li h3{font:700 clamp(22px,2.6vw,34px)/1.18 "Playfair Display",serif;margin-top:8px;transition:color .3s}
+  .jr-li p{font-size:16px;line-height:1.65;color:#5b544e;margin-top:12px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .jr-li .ph{aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:#e7e0d7}
+  .jr-li:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(40,30,20,.13)}
   .jr-li:hover h3{color:var(--rose)}.jr-li:hover .n{color:var(--rose)}
   .jr-li:hover .ph img,.jr-li:hover .ph video{transform:scale(1.06)}
   .jr-more{display:block;margin:40px auto 0;border:1px solid var(--ink);background:none;padding:16px 30px;font:600 11.5px Inter;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;transition:all .3s}
@@ -2191,13 +2191,12 @@
     .jr-feat{grid-template-columns:1fr;gap:28px;padding:40px 0 56px}
     .jr-feat .ph{aspect-ratio:4/5}
     .jr-row{grid-template-columns:1fr;gap:34px}
-    .jr-row a{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:start}
-    .jr-row .ph{aspect-ratio:1/1}.jr-row h3{font-size:18px;margin-top:4px}
+    .jr-row .ph{aspect-ratio:4/5}.jr-row h3{font-size:21px}
     .jr-bar{top:56px}.jr-cats{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}.jr-cats::-webkit-scrollbar{display:none}.jr-cats button{flex:0 0 auto}
     .jr-bar{flex-direction:column;align-items:stretch;gap:10px}.jr-search{width:100%}
-    .jr-li{grid-template-columns:1fr 104px;gap:16px;padding:22px 0}
+    .jr-li{grid-template-columns:1fr;gap:0;padding:0;overflow:hidden}.jr-li .ph{order:-1;aspect-ratio:4/5;border-radius:0}.jr-li>div:nth-child(2){padding:18px 20px 22px}
     .jr-li .n{display:none}.jr-li p{display:none}
-    .jr-li:hover{padding-left:0;padding-right:0}.jr-meta{font-size:10px;letter-spacing:.08em;gap:8px;white-space:nowrap;margin-top:12px}
+    .jr-li:hover{transform:none}.jr-meta{font-size:10px;letter-spacing:.08em;gap:8px;white-space:nowrap;margin-top:12px}
   }
   </style>
   <div class="jr" id="journal">
@@ -2212,7 +2211,7 @@
       <div class="jr-sec jr-fade"><h2>Fresh <em>this week</em></h2><span class="jr-eye">Latest</span></div>
       <div class="jr-row" id="jrRow"></div>
     </section>
-    <section class="jr-q jr-fade"><p>"How you do <em>1 thing</em> is how you do <em>everything.</em>"</p><span>Lisa</span></section>
+    <section class="jr-q jr-fade"><p>"How you do <em>1 thing</em> is how you do <em>everything.</em>"</p><span>Lisa Haven</span></section>
     <section class="jr-arch jr-in" id="blog">
       <div class="jr-sec jr-fade" style="margin-bottom:0;border-top:0;padding-top:0"><h2>Every <em>story</em></h2><span class="jr-eye">The archive</span></div>
       <div class="jr-bar">
@@ -2245,7 +2244,8 @@
     const box=document.getElementById('jrList'),more=document.getElementById('jrMore');
     document.getElementById('jrShown').textContent=list.length+(list.length===1?' story':' stories');
     if(!list.length){box.innerHTML='<p class="jr-empty">No stories match yet. Try another word or topic.</p>';more.style.display='none';return}
-    box.innerHTML=list.slice(0,SHOW).map((p,i)=>`<a class="jr-li jr-fade" href="${link(p.slug)}"><span class="n">${String(i+1).padStart(2,'0')}</span><div><span class="jr-tag">${esc(p.category||'')}</span><h3>${tSplit(p.title)}</h3>${p.excerpt?`<p>${esc(p.excerpt)}</p>`:''}${meta(p)}</div><div class="ph">${media(p,false)}</div></a>`).join('');
+    box.innerHTML=list.slice(0,SHOW).map((p,i)=>`<a class="jr-li jr-fade" href="${link(p.slug)}"><span class="n">${String(i+1).padStart(2,'0')}</span><div><span class="jr-tag">${esc(p.category||'')}</span><h3>${tSplit(p.title)}</h3>${p.excerpt?`<p>${esc(p.excerpt)}</p>`:''}${meta(p)}</div><div class="ph">${media(p,true)}</div></a>`).join('');
+    box.querySelectorAll('video').forEach(v=>{v.muted=true;const pl=v.play&&v.play();if(pl&&pl.catch)pl.catch(()=>{})});
     more.style.display=list.length>SHOW?'block':'none';
     watch(box);
   }
