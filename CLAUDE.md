@@ -40,3 +40,8 @@ C is the share of the frame to cut from the top (0.03 = 3%). Find it by looking 
 Blog videos play from Lisa's Bunny Stream library "Lisa Haven Blog" (library 835427, CDN host `vz-53ab6b5d-ca8.b-cdn.net`, account hello@lisahaven.co). Settings: Keep original files, Serve original files, MP4 fallback all on. The site plays each video's original file at `https://vz-53ab6b5d-ca8.b-cdn.net/<video id>/original` so quality never drops.
 
 For a new video: keep writing `video:` / `cardVideo:` as `/images/uploads/<name>.mp4` like always. After it is live, import it in the Bunny dashboard (Add Media > Import Video from URL, title = the file name without .mp4), then add `'<name>': '<video id>'` to the `MAP` in `haven-lazy.js` and bump `haven-lazy.js?v=` on every page. Videos not in the map simply play from lisahaven.co, and any Bunny error falls back to lisahaven.co automatically.
+
+## Lisa's standing rule (Dec 8, 2026)
+- Every new video goes on Bunny Stream and plays from Bunny (add it to MAP in haven-lazy.js, bump ?v=).
+- Never shrink her photos or videos too much. Make videos from her originals at 1080 wide (full HD), not 720.
+- The blog design is final. Leave it alone unless she asks.
