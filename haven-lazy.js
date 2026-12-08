@@ -9,6 +9,10 @@
      the video falls back to the copy on lisahaven.co automatically. */
   var BUNNY = 'https://vz-53ab6b5d-ca8.b-cdn.net/';
   var MAP = {
+  'how-to-build-mental-toughness-as-a-woman-hq': 'bf8f4bf8-e930-4b16-bd02-f0f135a025c8',
+  'how-to-build-mental-toughness-as-a-woman-card-hq': '88bf2ee9-ccf8-48c8-b30f-fd25b595ff31',
+  'grok-bot-vs-my-own-ai-bot-hq': '4c855993-8009-4b1e-a5ef-82fbaff779c8',
+  'grok-bot-vs-my-own-ai-bot-card-hq': '72ab4061-58e8-432d-afc5-e0d91f9d947c',
     'how-to-build-mental-toughness-as-a-woman-v2': '1f047386-371a-4553-ba9d-59005489c987',
     'grok-bot-vs-my-own-ai-bot': '4b435294-5c7c-4752-abf8-a9430d7600bf',
     'how-to-stop-chatgpt-from-agreeing-with-you-centered': '6e68e910-9079-40de-8da2-bc894d4a27a2',
