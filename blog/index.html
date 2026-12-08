@@ -2229,9 +2229,9 @@
   const link=s=>'/blog/'+encodeURIComponent(s)+'/';
   const dt=d=>{const x=new Date(String(d).slice(0,10)+'T12:00:00');return isNaN(x)?'':x.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})};
   const tSplit=t=>{t=String(t||'');const i=t.indexOf(': ');if(i>0)return esc(t.slice(0,i+1))+' <em>'+esc(t.slice(i+2))+'</em>';return esc(t)};
-  const media=(p,big)=>p.video&&big?`<video src="${esc(p.cardVideo||p.video)}"${(p.cardPhoto||p.cover)?` poster="${esc(p.cardPhoto||p.cover)}"`:''} autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>`
+  const media=(p,big)=>p.video&&big?`<video data-lsrc="${esc(p.cardVideo||p.video)}"${(p.cardPhoto||p.cover)?` poster="${esc(p.cardPhoto||p.cover)}"`:''} autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>`
     :(p.cardPhoto||p.cover||p.image)?`<img src="${esc(p.cardPhoto||p.cover||p.image)}" alt="${esc(p.title)}" loading="lazy">`
-    :p.video?`<video src="${esc(p.cardVideo||p.video)}#t=0.5" muted playsinline preload="metadata" aria-hidden="true"></video>`:'';
+    :p.video?`<video data-lsrc="${esc(p.cardVideo||p.video)}#t=0.5" muted playsinline preload="metadata" aria-hidden="true"></video>`:'';
   const meta=p=>`<div class="jr-meta"><span>${esc(dt(p.date))}</span><b></b><span>${esc(p.readTime||'')}</span></div>`;
   document.getElementById('jrToday').textContent=new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'});
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
@@ -2894,6 +2894,7 @@
     })();
   </script>
   <script src="/haven-fx.js?v=1206d" defer></script>
-  <script src="/haven-music.js?v=1" defer></script>
+  <script src="/haven-lazy.js?v=1" defer></script>
+  <script src="/haven-music.js?v=2" defer></script>
 </body>
 </html>

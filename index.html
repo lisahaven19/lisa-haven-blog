@@ -3514,7 +3514,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
       a.dataset.slug = post.slug;
       const sliderImg = post.cover || post.image;
       const photoHtml = post.video
-        ? `<div class="c-photo c-photo-video"><video src="${post.video}"${post.image ? ` poster="${post.image}"` : ''} autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>`
+        ? `<div class="c-photo c-photo-video"><video data-lsrc="${post.video}"${post.image ? ` poster="${post.image}"` : ''} autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video></div>`
         : (sliderImg ? `<div class="c-photo" style="background-image:url('${sliderImg}')"></div>` : '');
       a.innerHTML = `
         ${photoHtml}
@@ -3795,7 +3795,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
     if(!grid) return;
     posts.sort(function(a,b){ return new Date(b.date)-new Date(a.date); });
     grid.innerHTML=posts.slice(0,5).map(function(p,i){
-      return '<a href="/blog/'+encodeURIComponent(p.slug)+'/" class="post-card'+(i===0?' featured':'')+'">'+(p.video?'<video class="post-card-thumb" src="'+esc(p.cardVideo||p.video)+'"'+((p.cardPhoto||p.image)?' poster="'+esc(p.cardPhoto||p.image)+'"':'')+' autoplay muted loop playsinline preload="metadata" aria-hidden="true" style="object-position:center '+esc(p.cardVideoPosition||'10%')+'"></video>':(p.cardPhoto?'<img class="post-card-thumb" src="'+esc(p.cardPhoto)+'" alt="'+esc(p.title)+'" loading="lazy" style="object-position:center 20%">':''))+'<div class="post-card-body"><div class="post-meta"><span class="post-cat">'+esc(((p.emoji||'')+' '+(p.category||'')).trim())+'</span><span class="post-date">'+esc(fmtDate(p.date))+'</span></div><h3 class="post-title">'+esc(p.title)+'</h3><p class="post-excerpt">'+esc(p.excerpt)+'</p><div class="post-footer"><span class="post-read">⏱ '+esc(p.readTime||'')+'</span><span class="post-arrow">→</span></div></div></a>';
+      return '<a href="/blog/'+encodeURIComponent(p.slug)+'/" class="post-card'+(i===0?' featured':'')+'">'+(p.video?'<video class="post-card-thumb" data-lsrc="'+esc(p.cardVideo||p.video)+'"'+((p.cardPhoto||p.image)?' poster="'+esc(p.cardPhoto||p.image)+'"':'')+' autoplay muted loop playsinline preload="metadata" aria-hidden="true" style="object-position:center '+esc(p.cardVideoPosition||'10%')+'"></video>':(p.cardPhoto?'<img class="post-card-thumb" src="'+esc(p.cardPhoto)+'" alt="'+esc(p.title)+'" loading="lazy" style="object-position:center 20%">':''))+'<div class="post-card-body"><div class="post-meta"><span class="post-cat">'+esc(((p.emoji||'')+' '+(p.category||'')).trim())+'</span><span class="post-date">'+esc(fmtDate(p.date))+'</span></div><h3 class="post-title">'+esc(p.title)+'</h3><p class="post-excerpt">'+esc(p.excerpt)+'</p><div class="post-footer"><span class="post-read">⏱ '+esc(p.readTime||'')+'</span><span class="post-arrow">→</span></div></div></a>';
     }).join('');
     grid.querySelectorAll('video').forEach(function(v){ v.muted=true; var pl=v.play(); if(pl&&pl.catch) pl.catch(function(){}); });
   }).catch(function(){});
@@ -3816,7 +3816,8 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
     })();
   </script>
   <script src="/haven-fx.js?v=1206d" defer></script>
-  <script src="/haven-music.js?v=1" defer></script>
+  <script src="/haven-lazy.js?v=1" defer></script>
+  <script src="/haven-music.js?v=2" defer></script>
 
 <!-- New intro, slideshow, Latest Stories and music -->
 <script>
@@ -3825,7 +3826,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=s=>{const x=document.createElement('div');x.textContent=s==null?'':s;return x.innerHTML};
 const fmt=d=>{try{return new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}catch(e){return ''}};
 const link=s=>'/blog/'+encodeURIComponent(s)+'/';
-const media=p=>p.video?`<video src="${esc(p.cardVideo||p.video)}"${(p.cardPhoto||p.cover)?` poster="${esc(p.cardPhoto||p.cover)}"`:''} autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>`
+const media=p=>p.video?`<video data-lsrc="${esc(p.cardVideo||p.video)}"${(p.cardPhoto||p.cover)?` poster="${esc(p.cardPhoto||p.cover)}"`:''} autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>`
   :`<img src="${esc(p.cardPhoto||p.cover||p.image||'')}" alt="${esc(p.title)}" loading="lazy">`;
 /* ---- 1. Lisa Haven appears, with shining dots and diamonds ---- */
 const name=document.getElementById('name'),shine=document.getElementById('shine'),nameWrap=document.getElementById('nameWrap'),heroStage=document.getElementById('heroStage'),hero=document.getElementById('nx-hero');
