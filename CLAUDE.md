@@ -45,3 +45,4 @@ For a new video: keep writing `video:` / `cardVideo:` as `/images/uploads/<name>
 - Every new video goes on Bunny Stream and plays from Bunny (add it to MAP in haven-lazy.js, bump ?v=).
 - Never shrink her photos or videos too much. Make videos from her originals at 1080 wide (full HD), not 720.
 - The blog design is final. Leave it alone unless she asks.
+- Every photo or video of Lisa: no big empty space above her head. Crop so the frame starts right at the top of her hair (never cut her head off). Check this on every upload without being asked.
