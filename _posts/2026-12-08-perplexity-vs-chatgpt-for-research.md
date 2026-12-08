@@ -5,7 +5,8 @@ emoji: 🔎
 date: 2026-12-08T10:00:00.000-05:00
 readTime: 8 min read
 excerpt: "Perplexity vs ChatGPT for research, from a mom who used both to hunt for a manufacturer. The real difference, Comet's browser assistant, a cheat sheet and a quiz."
-image: /images/uploads/perplexity-vs-chatgpt-for-research-cover.png
+image: /images/uploads/perplexity-vs-chatgpt-for-research-lisa.jpg
+cardPhoto: /images/uploads/perplexity-vs-chatgpt-for-research-lisa.jpg
 cover: /images/uploads/perplexity-vs-chatgpt-for-research-cover.png
 seoTitle: "Perplexity vs ChatGPT for Research: Which Is Better?"
 metaDescription: "Perplexity vs ChatGPT for research: which one finds better sources, which is faster and what each costs. My real test, my 4 step flow and a quick quiz."
