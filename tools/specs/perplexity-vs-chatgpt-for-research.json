@@ -1,0 +1,12 @@
+{
+ "slug": "perplexity-vs-chatgpt-for-research",
+ "category": "AI & Tech",
+ "cover": {"title": "Perplexity vs ChatGPT", "accent": "for Research", "subtitle": "How I used both to find a manufacturer for my brand", "tagline": "Cheat sheet and quiz inside.", "vs": "Perplexity|ChatGPT"},
+ "pins": [
+  {"title": "Perplexity vs ChatGPT:", "accent": "Which Is Better?", "subtitle": "The real difference, explained in plain words", "tagline": "I run 3 businesses with AI."},
+  {"title": "How I Research", "accent": "With 2 AI Tools", "subtitle": "Perplexity finds the facts, ChatGPT makes the plan", "tagline": "Mom. CEO. AI."},
+  {"title": "The AI Coworker", "accent": "In Your Browser", "subtitle": "What it is like to use Perplexity's Comet", "tagline": "I run 3 businesses with AI.", "photo": "../images/uploads/lisa-circle-photo.jpg"},
+  {"title": "Perplexity or ChatGPT?", "accent": "Take the 30 Second Quiz", "subtitle": "Find out which one to start with", "tagline": "Free quiz inside."},
+  {"title": "Research Anything", "accent": "With 1 Prompt", "subtitle": "Copy it into Perplexity, then ChatGPT", "tagline": "Prompt included."}
+ ]
+}
