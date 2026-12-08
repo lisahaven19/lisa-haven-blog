@@ -3816,6 +3816,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
     })();
   </script>
   <script src="/haven-fx.js?v=1206d" defer></script>
+  <script src="/haven-music.js?v=1" defer></script>
 
 <!-- New intro, slideshow, Latest Stories and music -->
 <script>
@@ -4060,85 +4061,8 @@ ln.insertAdjacentHTML('beforeend',words.map(w=>`<div class="ln2">${w}</div>`).jo
 window.__bps=[...st.children];window.__lns=[...ln.querySelectorAll('.ln2')];
 }
 </script>
-<button class="snd" id="snd" aria-pressed="false" aria-label="Music" title="Music"><span class="eq"><i></i><i></i><i></i><i></i></span><span id="sndLabel">Sound on</span></button>
-<script>
-{
-let ac=null,master=null,timer=null,step=0,nextT=0,on=false;
-const BPM=68,S16=60/BPM/4;
-const N=n=>440*Math.pow(2,(n-69)/12);
-/* Dm9, G13, Cmaj9, A7b9 */
-const CH=[[50,53,57,60,64],[43,53,59,64,69],[48,52,55,59,62],[45,49,55,58,61]];
-const BASS=[38,31,36,33];
-let noise,verb,crackleSrc;
-function setup(){
-  ac=new (window.AudioContext||window.webkitAudioContext)();
-  master=ac.createGain();master.gain.value=0;
-  const warm=ac.createBiquadFilter();warm.type='lowpass';warm.frequency.value=2600;
-  master.connect(warm);warm.connect(ac.destination);
-  /* soft room */
-  verb=ac.createConvolver();const len=ac.sampleRate*2.2,ir=ac.createBuffer(2,len,ac.sampleRate);
-  for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3)}
-  verb.buffer=ir;const vg=ac.createGain();vg.gain.value=.42;verb.connect(vg);vg.connect(master);
-  noise=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const nd=noise.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1;
-  /* vinyl crackle */
-  const cb=ac.createBuffer(1,ac.sampleRate*4,ac.sampleRate),cd=cb.getChannelData(0);
-  for(let i=0;i<cd.length;i++){cd[i]=(Math.random()*2-1)*.012;if(Math.random()<.0006)cd[i]+=(Math.random()*2-1)*.5}
-  crackleSrc=ac.createBufferSource();crackleSrc.buffer=cb;crackleSrc.loop=true;
-  const cf=ac.createBiquadFilter();cf.type='bandpass';cf.frequency.value=2500;cf.Q.value=.6;
-  const cg=ac.createGain();cg.gain.value=.16;crackleSrc.connect(cf);cf.connect(cg);cg.connect(master);crackleSrc.start();
-  /* tape wobble on the keys */
-  wob=ac.createOscillator();wob.frequency.value=.35;wobG=ac.createGain();wobG.gain.value=6;wob.connect(wobG);wob.start();
-}
-let wob,wobG;
-function out(node,wet){node.connect(master);if(wet){const g=ac.createGain();g.gain.value=wet;node.connect(g);g.connect(verb)}}
-function keys(t,notes){ /* mellow electric piano */
-  notes.forEach((n,i)=>{const g=ac.createGain(),f=ac.createBiquadFilter();f.type='lowpass';f.frequency.value=1200;
-    [0,7].forEach((det,k)=>{const o=ac.createOscillator();o.type=k?'triangle':'sine';o.frequency.value=N(n+12);o.detune.value=det-3;wobG.connect(o.detune);o.connect(f);o.start(t+i*.03);o.stop(t+4.4)});
-    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.06,t+.06+i*.03);g.gain.exponentialRampToValueAtTime(.001,t+4.2);
-    f.connect(g);out(g,.6)});
-}
-function bass(t,n,d){const o=ac.createOscillator(),g=ac.createGain(),f=ac.createBiquadFilter();o.type='triangle';o.frequency.value=N(n);f.type='lowpass';f.frequency.value=380;
-  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.32,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(f);f.connect(g);out(g,0);o.start(t);o.stop(t+d+.05)}
-function kick(t){const o=ac.createOscillator(),g=ac.createGain();o.frequency.setValueAtTime(110,t);o.frequency.exponentialRampToValueAtTime(42,t+.14);
-  g.gain.setValueAtTime(.2,t);g.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(g);out(g,0);o.start(t);o.stop(t+.35)}
-function hit(t,type){const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=noise;
-  if(type==='snare'){f.type='bandpass';f.frequency.value=1800;f.Q.value=.5;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.035,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+.28)}
-  else{f.type='highpass';f.frequency.value=6500;g.gain.setValueAtTime(type==='hatAcc'?.012:.006,t);g.gain.exponentialRampToValueAtTime(.001,t+.05)}
-  s.connect(f);f.connect(g);out(g,type==='snare'?.4:0);s.start(t);s.stop(t+.25)}
-/* soft jazzy melody, like a muted vibraphone */
-const MEL=[[[0,76],[3,74],[6,72],[10,69]],[[2,71],[6,74],[8,76],[12,74]],[[0,74],[4,71],[8,67],[14,71]],[[2,70],[6,69],[10,67],[12,64]]];
-function vibe(t,n,d){const g=ac.createGain(),o=ac.createOscillator(),o2=ac.createOscillator(),f=ac.createBiquadFilter();
-  o.type='sine';o2.type='sine';o.frequency.value=N(n);o2.frequency.value=N(n+12);const g2=ac.createGain();g2.gain.value=.18;
-  f.type='lowpass';f.frequency.value=1800;o.connect(f);o2.connect(g2);g2.connect(f);f.connect(g);
-  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+d);
-  out(g,.7);o.start(t);o2.start(t);o.stop(t+d+.05);o2.stop(t+d+.05)}
-function schedule(){
-  while(nextT<ac.currentTime+.15){
-    const s=step%64,bar=Math.floor(s/16),b=s%16,sw=(b%2)?S16*.22:0,t=nextT+sw;
-    if(b===0)keys(t,CH[bar]);
-    if(b===10)keys(t,CH[bar].slice(1));
-    if(b===0)bass(t,BASS[bar],1.1);
-    if(b===7)bass(t,BASS[bar]+7,.4);
-    if(b===10)bass(t,BASS[bar],.9);
-    if(step%128>=64)MEL[bar].forEach(([at,n])=>{if(at===b)vibe(t,n,1.6)});
-    if(b===0||b===10)kick(t);
-    if(b===4||b===12)hit(t,'snare');
-    if(b%2===0)hit(t,b%4===2?'hatAcc':'hat');
-    nextT+=S16;step++;
-  }
-}
-const btn=document.getElementById('snd'),lab=document.getElementById('sndLabel');
-btn.addEventListener('click',()=>{
-  try{
-    if(!ac)setup();
-    on=!on;
-    if(on){ac.resume();nextT=ac.currentTime+.1;master.gain.cancelScheduledValues(ac.currentTime);master.gain.linearRampToValueAtTime(.6,ac.currentTime+3);timer=setInterval(schedule,25)}
-    else{master.gain.cancelScheduledValues(ac.currentTime);master.gain.setValueAtTime(master.gain.value,ac.currentTime);master.gain.linearRampToValueAtTime(0,ac.currentTime+1.2);setTimeout(()=>{if(!on){clearInterval(timer)}},1300)}
-    btn.classList.toggle('nx-on',on);btn.setAttribute('aria-pressed',on);lab.textContent=on?'Sound off':'Sound on';
-  }catch(e){lab.textContent='Sound not available'}
-});
-}
-</script>
+<button class="snd nx-on" id="snd" aria-pressed="true" aria-label="Turn music off" title="Music"><span class="eq"><i></i><i></i><i></i><i></i></span><span id="sndLabel">Sound on</span></button>
+
 <style id="nx-motion">
   .mw{display:inline-block;opacity:0;filter:blur(10px);transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),filter .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
   .mw-on .mw{opacity:1;filter:none;transform:none}
