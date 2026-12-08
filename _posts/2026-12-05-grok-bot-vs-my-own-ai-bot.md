@@ -6,8 +6,8 @@ date: 2026-12-05T17:55:00.000-05:00
 readTime: 15 min read
 excerpt: "Everyone is talking about Grok Bot. I have had my own AI bot running my creator program for a month. Here is my honest Grok Bot vs my own bot breakdown."
 image: /images/uploads/grok-bot-vs-my-own-ai-bot-lisa.jpg
-video: /images/uploads/grok-bot-vs-my-own-ai-bot.mp4
-cardVideo: /images/uploads/grok-bot-vs-my-own-ai-bot-card-top.mp4
+video: /images/uploads/grok-bot-vs-my-own-ai-bot-hq.mp4
+cardVideo: /images/uploads/grok-bot-vs-my-own-ai-bot-card-hq.mp4
 cardVideoPosition: 30%
 cardPhoto: /images/uploads/grok-bot-vs-my-own-ai-bot-lisa.jpg
 cover: /images/uploads/grok-bot-vs-my-own-ai-bot-cover.png
