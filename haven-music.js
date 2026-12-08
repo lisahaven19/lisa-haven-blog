@@ -8,7 +8,9 @@
 (function(){
   if(window.__lhMusic) return; window.__lhMusic = true;
   var SRC = '/audio/lisahaven-site-music.mp3', VOL = 0.35;
-  var a = new Audio(SRC); a.loop = true; a.preload = 'auto'; a.volume = 0; window.__lhAudio = a;
+  var a = new Audio(); a.loop = true; a.preload = 'none'; a.volume = 0; window.__lhAudio = a;
+  /* the song only downloads when it is about to play, so pages open fast */
+  function load(){ if (!a.getAttribute('src')) { a.src = SRC; } }
   var off = false, fadeT = null, pausedForVideo = false;
   try { off = localStorage.getItem('lhMusicOff') === '1'; } catch(e){}
   try { var t = parseFloat(sessionStorage.getItem('lhMusicT') || '0'); if (t > 0) a.addEventListener('loadedmetadata', function(){ try{ a.currentTime = t % (a.duration || 1e9); }catch(e){} }, { once:true }); } catch(e){}
@@ -48,7 +50,7 @@
     fadeT = setInterval(function(){ var k = Math.min(1, (Date.now() - t0) / ms); a.volume = st + (v - st) * k; if (k >= 1) { clearInterval(fadeT); if (done) done(); } }, 40);
   }
   function play(){
-    var p = a.play();
+    load(); var p = a.play();
     if (p && p.then) return p.then(function(){ ui(true); fadeTo(VOL, 2500); });
     ui(true); fadeTo(VOL, 2500); return Promise.resolve();
   }
@@ -59,7 +61,10 @@
     play().then(function(){ evs.forEach(function(n){ document.removeEventListener(n, first, true); }); }).catch(function(){});
   }
   ui(!off);
-  if (!off) play().catch(function(){ evs.forEach(function(n){ document.addEventListener(n, first, true); }); });
+  /* wait until the page has finished loading before trying */
+  function start(){ if (!off) play().catch(function(){ evs.forEach(function(n){ document.addEventListener(n, first, true); }); }); }
+  if (document.readyState === 'complete') setTimeout(start, 800); else addEventListener('load', function(){ setTimeout(start, 800); });
+  if (!off) evs.forEach(function(n){ document.addEventListener(n, first, true); });
 
   btn.addEventListener('click', function(){
     if (off || a.paused) {
