@@ -12,7 +12,7 @@
   @font-face { font-family: 'PF'; src: url('fonts/PlayfairDisplay.ttf'); font-weight: 400 900; font-style: normal; }
   @font-face { font-family: 'PF'; src: url('fonts/PlayfairDisplay-Italic.ttf'); font-weight: 400 900; font-style: italic; }
   @font-face { font-family: 'IN'; src: url('fonts/Inter.ttf'); font-weight: 300 800; font-style: normal; }
-  :root { --cream:#F2EDE6; --ink:#0A0A0A; --rose:#C47E8A; --rose-dark:#A35F6D; --rose-light:#E8C4CB; --plum:#3D1E25; --mid:#555; --sub:#1A1A1A; }
+  :root { --cream:#F2EDE6; --ink:#0A0A0A; --rose:#C47E8A; --rose-dark:#8A4A57; --rose-light:#E8C4CB; --plum:#3D1E25; --mid:#555; --sub:#1A1A1A; }
   * { margin:0; padding:0; box-sizing:border-box; }
   html, body { background: var(--cream); }
   .card { position:relative; overflow:hidden; background:var(--cream); display:flex; flex-direction:column; }
@@ -58,7 +58,7 @@ function vsBadge(spec, big){
   const pill = (ic, txt, dark) => `<span style="display:inline-flex;align-items:center;gap:${big?12:9}px;padding:${big?'12px 22px':'9px 16px'};border-radius:999px;background:${dark?'#FFFFFF':'#FFFFFF'};border:2px solid ${dark?'#0A0A0A':'#C47E8A'};font:600 ${big?30:21}px 'IN';color:#0A0A0A">${ic}${txt}</span>`;
   const el = document.createElement('div'); el.id = 'vs';
   el.style.cssText = `display:flex;align-items:center;justify-content:${big?'center':'flex-start'};gap:${big?18:12}px;margin-top:${big?40:22}px;flex-wrap:nowrap`;
-  el.innerHTML = pill(shield, l, true) + `<span style="font:italic 700 ${big?34:24}px 'PF',serif;color:#A35F6D">vs</span>` + pill(warn, r, false);
+  el.innerHTML = pill(shield, l, true) + `<span style="font:italic 700 ${big?34:24}px 'PF',serif;color:#8A4A57">vs</span>` + pill(warn, r, false);
   return el;
 }
 

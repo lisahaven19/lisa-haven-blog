@@ -95,13 +95,13 @@ a.hb-book, .hb-book a { text-decoration: none; color: inherit; }
 /* ── Vol. 02: The Founder's Template Kit (cream) ── */
 .hb-cream .hb-cover { background: #F2EDE6; color: #0A0A0A; }
 .hb-cream .hb-glow { left: 0; right: 0; bottom: 0; height: 46%; background: linear-gradient(180deg, rgba(232,196,203,0) 0%, rgba(232,196,203,0.45) 100%); }
-.hb-cream .hb-series, .hb-cream .hb-kicker { color: #a35f6d; }
+.hb-cream .hb-series, .hb-cream .hb-kicker { color: #8A4A57; }
 .hb-cream .hb-cover .hb-title { color: #0A0A0A; }
-.hb-cream .hb-title em { color: #a35f6d; }
+.hb-cream .hb-title em { color: #8A4A57; }
 .hb-cream .hb-rule { background: #C47E8A; }
 .hb-cream .hb-cover .hb-sub { color: #5a5550; }
 .hb-cream .hb-author b { color: #0A0A0A; }
-.hb-cream .hb-author span { color: #a35f6d; }
+.hb-cream .hb-author span { color: #8A4A57; }
 .hb-cream .hb-seal { background: #0A0A0A; color: #F2EDE6; box-shadow: 0 0 0 0.25em rgba(10,10,10,0.08); }
 .hb-cream .hb-seal b { color: #e8c4cb; }
 
@@ -116,7 +116,7 @@ a.hb-book, .hb-book a { text-decoration: none; color: inherit; }
 .hb-plum .hb-author b { color: #fff; }
 .hb-plum .hb-author span { color: #e8c4cb; }
 .hb-plum .hb-seal { background: #F2EDE6; color: #0A0A0A; box-shadow: 0 0 0 0.25em rgba(242,237,230,0.18); }
-.hb-plum .hb-seal b { color: #a35f6d; }
+.hb-plum .hb-seal b { color: #8A4A57; }
 
 /* ── Homepage shelf ── */
 .hb-shelf-wrap { margin: 44px auto 46px; }
@@ -146,9 +146,9 @@ a.hb-book, .hb-book a { text-decoration: none; color: inherit; }
 .hb-grid { margin: 12px auto 90px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 34px; max-width: 1120px; padding: 0 28px; }
 .hb-item { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .hb-item .hb-book { --w: 290px; margin-bottom: 40px; }
-.hb-item-type { font: 700 10px/1.4 "Inter", sans-serif; letter-spacing: 0.26em; text-transform: uppercase; color: #a35f6d; margin-bottom: 10px; }
+.hb-item-type { font: 700 10px/1.4 "Inter", sans-serif; letter-spacing: 0.26em; text-transform: uppercase; color: #8A4A57; margin-bottom: 10px; }
 .hb-item-title { font-family: "Playfair Display", Georgia, serif; font-size: 24px; font-weight: 900; line-height: 1.2; color: #0A0A0A; margin: 0 0 8px; }
-.hb-item-title em { font-style: italic; color: #a35f6d; }
+.hb-item-title em { font-style: italic; color: #8A4A57; }
 .hb-item-tag { font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: 16px; line-height: 1.5; color: #5a5550; margin: 0 auto 18px; max-width: 300px; }
 .hb-item-row { display: flex; gap: 16px; align-items: center; justify-content: center; flex-wrap: wrap; }
 .hb-pill { display: inline-block; font: 700 10px/1 "Inter", sans-serif; letter-spacing: 0.16em; text-transform: uppercase; padding: 11px 16px; background: #0A0A0A; color: #F2EDE6; }

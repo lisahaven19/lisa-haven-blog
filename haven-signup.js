@@ -57,7 +57,7 @@
     + '.hs-form{min-height:56px;width:100%;box-sizing:border-box;}'
     + '.hs-form iframe{max-width:100% !important;}'
     + '.hs-note{font-size:10.5px !important;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,0.5) !important;margin:16px 0 0 !important;}'
-    + '.hs-thanks{font:600 14px/1.5 "Inter",sans-serif !important;color:#a35f6d !important;margin:10px 0 0 !important;}'
+    + '.hs-thanks{font:600 14px/1.5 "Inter",sans-serif !important;color:#8A4A57 !important;margin:10px 0 0 !important;}'
     + '.hs-card .hs-thanks{color:#f4d3d6 !important;}'
     + '.hs-band .hs-thanks,.hs-mini .hs-thanks,.post-signup .hs-thanks{color:#e8c4cb !important;}'
     + '.hs-later{margin-top:6px;min-height:44px;background:none;border:0;font:500 12.5px "Inter",sans-serif;letter-spacing:.04em;color:rgba(255,255,255,0.55);text-decoration:underline;text-underline-offset:4px;cursor:pointer;transition:color .3s;}'

@@ -27,7 +27,7 @@
     :root {
       --cream: #F2EDE6; --cream-dark: #E8E1D8; --black: #0A0A0A; --charcoal: #1A1A1A;
       --mid: #555; --light: #888; --white: #FFFFFF;
-      --rose: #C47E8A; --rose-dark: #a35f6d; --rose-light: #e8c4cb;
+      --rose: #C47E8A; --rose-dark: #8A4A57; --rose-light: #e8c4cb;
       --grad-h: linear-gradient(90deg, #0A0A0A 0%, #3d1e25 55%, #C47E8A 100%);
       --serif: 'Playfair Display', Georgia, serif; --sans: 'Inter', system-ui, sans-serif;
     }
@@ -227,7 +227,8 @@
     .s2-hero{position:relative;background:#0A0A0A;color:#fff;overflow:hidden;padding:110px 6vw 100px}
     #s2sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
     .s2-hero-in{position:relative;z-index:2;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
-    .s2-ey{display:block;font:700 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#C47E8A;margin-bottom:22px}
+    .s2-ey{display:block;font:700 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#8A4A57;margin-bottom:22px}
+    .s2-hero-text .s2-ey{color:#C47E8A}
     .s2-hero h1{font-size:clamp(40px,5.6vw,72px);font-weight:700;line-height:1.04;color:#fff;margin-bottom:28px}
     .s2-hero h1 em,.s2-cta h2 em{font-style:italic;font-weight:400;background:linear-gradient(90deg,#C47E8A 0%,#dbb0b8 25%,#f0dde1 50%,#dbb0b8 75%,#C47E8A 100%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:s2shim 6s ease-in-out infinite}
     @keyframes s2shim{0%,100%{background-position:0% center}50%{background-position:100% center}}
@@ -250,9 +251,9 @@
     @keyframes shFadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
     .s2-wrap{max-width:1120px;margin:0 auto;padding:96px 28px 0}
     .s2-head{text-align:center;margin-bottom:44px}
-    .s2-eyb{display:block;font:700 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#a35f6d;margin-bottom:16px}
+    .s2-eyb{display:block;font:700 11px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#8A4A57;margin-bottom:16px}
     .s2-head h2{font-size:clamp(32px,4vw,50px);font-weight:700;line-height:1.1;margin:0}
-    .s2-head h2 em,.s2-work h3 em{font-style:italic;font-weight:400;color:#a35f6d}
+    .s2-head h2 em,.s2-work h3 em{font-style:italic;font-weight:400;color:#8A4A57}
     .s2-head h2::after{content:"";display:block;width:120px;height:1px;margin:22px auto 0;background:linear-gradient(90deg,transparent,#C47E8A,transparent)}
     .s2-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
     .s2-step{display:block;background:#fff;border-radius:18px;padding:36px 32px;text-decoration:none;color:#0A0A0A;box-shadow:0 2px 0 rgba(10,10,10,.03);transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
@@ -260,14 +261,14 @@
     .s2-step b{display:block;font:400 italic 46px/1 var(--serif);color:#C47E8A;margin-bottom:18px}
     .s2-step h3{font-size:24px;margin-bottom:10px}
     .s2-step p{font-size:15px;color:#555;margin-bottom:22px}
-    .s2-step span,.s2-go{font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#a35f6d}
+    .s2-step span,.s2-go{font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#8A4A57}
     .s2-brands{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
     .s2-brand{display:flex;flex-direction:column;background:#fff;border-radius:18px;padding:40px 34px;text-decoration:none;color:#0A0A0A;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
     .s2-brand:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(10,10,10,.12)}
     .s2-brand.dark{background:#0A0A0A;color:#fff}
     .s2-brand.dark p{color:rgba(255,255,255,.72)}
     .s2-brand.dark .s2-go{color:#e8c4cb}
-    .s2-tag{align-self:flex-start;font:600 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:8px 14px;border-radius:100px;background:#F3E4E4;color:#a35f6d;margin-bottom:26px}
+    .s2-tag{align-self:flex-start;font:600 10px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;padding:8px 14px;border-radius:100px;background:#F3E4E4;color:#8A4A57;margin-bottom:26px}
     .s2-brand.dark .s2-tag{background:rgba(255,255,255,.1);color:#e8c4cb}
     .s2-brand h3{font-size:30px;letter-spacing:.02em;margin-bottom:14px}
     .s2-brand p{font-size:15px;color:#555;line-height:1.7;margin-bottom:26px;flex:1}
@@ -277,7 +278,7 @@
     .s2-card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;transition:transform .8s cubic-bezier(.22,1,.36,1)}
     .s2-card:hover img{transform:scale(1.05)}
     .s2-card>div{padding:28px 30px 30px;display:flex;flex-direction:column;flex:1}
-    .s2-cat{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#a35f6d;margin-bottom:14px}
+    .s2-cat{font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:#8A4A57;margin-bottom:14px}
     .s2-card h3{font-size:22px;line-height:1.25;margin-bottom:12px}
     .s2-card h3 em{font-style:italic;font-weight:500}
     .s2-card p{font-size:14.5px;color:#555;margin-bottom:20px;flex:1}
@@ -321,7 +322,7 @@
     .s2-card:hover,.s2-card:nth-child(2):hover{transform:rotate(0) translateY(-10px) scale(1.03);box-shadow:0 40px 80px rgba(40,30,20,.22)}
     .s2-ph{display:flex;justify-content:space-between;align-items:baseline;padding:2px 4px 12px}
     .s2-ph span:first-child{font:700 14px/1 var(--serif);color:#0A0A0A}
-    .s2-ph span:last-child{font:700 9px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#C47E8A}
+    .s2-ph span:last-child{font:700 9px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#8A4A57}
     .s2-card img{aspect-ratio:4/5;border-radius:0}
     .s2-card>div{padding:24px 8px 26px}
     .s2-card h3{font-size:21px}
@@ -458,7 +459,7 @@
     .ms-week .sun::before{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px dashed rgba(196,126,138,.55);animation:spin 14s linear infinite}
     @keyframes msGlow{0%,100%{transform:scale(1)}50%{transform:scale(1.08);box-shadow:0 10px 30px rgba(196,126,138,.6)}}
     .s2-ms h3{font-size:clamp(30px,3.6vw,42px);margin:0 0 12px;line-height:1.1}
-    .s2-ms h3 em{font-style:italic;font-weight:400;color:#a35f6d}
+    .s2-ms h3 em{font-style:italic;font-weight:400;color:#8A4A57}
     .s2-ms p{font-size:15px;color:#555;margin:0}
     @media(max-width:600px){.ms-week{gap:6px}.ms-week span{width:30px;height:30px}.ms-week .sun{width:40px;height:40px}}
     @media(prefers-reduced-motion:reduce){.s2-pol,.s2-pols .s2-pol,.s2-hero h1 em{animation:none}}

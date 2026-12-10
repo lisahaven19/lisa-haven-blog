@@ -17,7 +17,7 @@ He met my eyes, completely calm, and said, "Lisa, this is normal."
 This is my honest **midface lift in Turkey review**, written for the woman who is quietly researching at midnight, the way I once was. The short answer: I had 9 procedures in a single day, including a deep plane midface lift and neck lift rather than a full facelift, and at 3 months I would rate my results a 9 out of 10. But the recovery was longer, harder and far more emotional than any before and after photo prepared me for. In the pages below, I share every photo, the AI prompt I used to choose my surgeon, my real recovery timeline and the lessons I wish someone had shared with me first.
 
 <div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;">
-<div style="font-size:12px;letter-spacing:.2em;color:#A35F6D;font-weight:700;">✦ INSIDE THIS POST</div>
+<div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div>
 <div style="margin-top:8px;line-height:1.6;">My complete before and after photo timeline, from the operating table to 11 weeks later, a side by side video, my trip from Miami to Mersin and the AI prompt I used to choose my surgeon. Every photo is unfiltered, so keep scrolling to see it all.</div>
 </div>
 
@@ -237,7 +237,7 @@ You did more than change my face. You changed the way I feel when I look in the 
 To your entire team, and to Benfu, the nurse who stayed by my side that first night: thank you for treating me like family when I was so far from home. I will always remember your kindness.
 
 <div style="margin:32px auto;max-width:520px;background:#FDFBF7;border:1px solid #E8E1D8;border-radius:20px;padding:28px 24px;text-align:center;">
-<div style="font-size:12px;letter-spacing:.2em;color:#A35F6D;font-weight:700;">MY SURGEON</div>
+<div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">MY SURGEON</div>
 <div style="font-family:'Playfair Display',serif;font-size:28px;font-weight:800;margin-top:8px;color:#0A0A0A;">Dr. Vasfi Çelik</div>
 <div style="color:#555;margin-top:6px;font-size:15px;">Aesthetic, Plastic and Reconstructive Surgeon in Mersin, Turkey</div>
 <a href="https://www.instagram.com/drvasficelik/" target="_blank" rel="noopener" style="display:inline-block;margin-top:18px;background:#0A0A0A;color:#fff;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;">Follow @drvasficelik on Instagram</a>

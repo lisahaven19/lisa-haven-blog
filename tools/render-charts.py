@@ -30,7 +30,7 @@ CSS = f"""
 body{{margin:0}}
 #c{{width:1600px;background:#F2EDE6;position:relative;font-family:Inter;color:#0A0A0A;box-sizing:border-box;padding:0 90px 140px}}
 .bar{{position:absolute;top:0;left:0;right:0;height:12px;background:linear-gradient(90deg,#0A0A0A,#3D1E25 55%,#C47E8A)}}
-.eb{{padding-top:90px;font-size:30px;font-weight:700;letter-spacing:.22em;color:#A35F6D;text-transform:uppercase}}
+.eb{{padding-top:90px;font-size:30px;font-weight:700;letter-spacing:.22em;color:#8A4A57;text-transform:uppercase}}
 h1{{font-family:Playfair;font-weight:800;font-size:96px;margin:24px 0 0;line-height:1.08}}
 h1 i{{font-weight:400;color:#C47E8A}}
 .sub{{font-size:36px;color:#444;margin-top:22px;line-height:1.4}}
@@ -42,7 +42,7 @@ h1 i{{font-weight:400;color:#C47E8A}}
 .n{{flex:0 0 84px;height:84px;border-radius:50%;background:#0A0A0A;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:38px}}
 .hl .n{{background:#C47E8A}}
 .t{{font-weight:700;font-size:46px;margin:6px 0 14px;line-height:1.15}}
-.ts{{font-family:Playfair;font-style:italic;font-size:36px;color:#A35F6D;margin:-4px 0 14px}}
+.ts{{font-family:Playfair;font-style:italic;font-size:36px;color:#8A4A57;margin:-4px 0 14px}}
 .d{{font-size:34px;line-height:1.45;color:#2a2a2a}}
 .cmp{{display:grid;grid-template-columns:1fr 1fr;gap:32px}}
 .col{{border-radius:30px;padding:48px 48px 52px;border:3px solid #E8E1D8;background:#F9F6F1}}
@@ -60,12 +60,12 @@ h1 i{{font-weight:400;color:#C47E8A}}
 .ic.x{{background:#C47E8A;color:#fff}}
 .box{{background:#F9F6F1;border:3px solid #E8E1D8;border-radius:30px;padding:48px 52px 40px}}
 .box.pink{{background:#F3E3E5;border-color:#E8C4CB}}
-.bh{{font-size:28px;font-weight:700;letter-spacing:.18em;color:#A35F6D;margin-bottom:34px;text-transform:uppercase}}
+.bh{{font-size:28px;font-weight:700;letter-spacing:.18em;color:#8A4A57;margin-bottom:34px;text-transform:uppercase}}
 .l{{margin-bottom:38px}}
 .top{{display:flex;justify-content:space-between;align-items:baseline;gap:30px;margin-bottom:16px}}
 .lab{{font-weight:700;font-size:38px;line-height:1.3}}
 .v{{font-family:Playfair;font-weight:800;font-size:60px;white-space:nowrap}}
-.v small{{font-family:Inter;font-size:34px;color:#A35F6D;font-weight:700}}
+.v small{{font-family:Inter;font-size:34px;color:#8A4A57;font-weight:700}}
 .trk{{height:44px;background:#E8E1D8;border-radius:22px;overflow:hidden}}
 .box.pink .trk{{background:#fff}}
 .fill{{height:100%;border-radius:22px}}
