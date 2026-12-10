@@ -121,11 +121,6 @@
   to = "/post.html"
   status = 200
 
-[[redirects]]
-  from = "/blog"
-  to = "/#latest"
-  status = 302
-
 # Working files for publishing posts stay private (not part of the website)
 [[redirects]]
   from = "/CLAUDE.md"
