@@ -104,6 +104,17 @@ function asList(v) {
   return [];
 }
 
+// Last time a post file really changed (from git), so Google and Ahrefs see a correct "date modified".
+// Only used when it is at least 1 day after the publish date. No git history = no change.
+function gitUpdated(filePath, published) {
+  try {
+    const out = require('child_process').execFileSync('git', ['log', '-1', '--format=%cI', '--', filePath], { cwd: __dirname, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    if (!out) return '';
+    const pub = String(published || '').slice(0, 10);
+    return (!pub || out.slice(0, 10) > pub) ? out : '';
+  } catch (e) { return ''; }
+}
+
 // ── 1. Generate posts-index.json from _posts/ ──
 let posts = [];
 
@@ -132,7 +143,7 @@ if (fs.existsSync(POSTS_DIR)) {
       excerpt: meta.excerpt || '',
       seoTitle: meta.seoTitle || '',
       metaDescription: meta.metaDescription || '',
-      updated: meta.updated || '',
+      updated: meta.updated || gitUpdated(filePath, meta.date || date),
       image: meta.image || '',
       cardPhoto: meta.cardPhoto || '',
       video: meta.video || '',
@@ -303,7 +314,7 @@ try {
   const day = d => { const m = String(d || '').match(/^\d{4}-\d{2}-\d{2}/); return m ? m[0] : ''; };
   const urls = [
     { loc: SITE + '/', priority: '1.0' },
-    { loc: SITE + '/blog', priority: '0.9' },
+    { loc: SITE + '/blog/', priority: '0.9' },
     { loc: SITE + '/start-here', priority: '0.8' },
     { loc: SITE + '/shop', priority: '0.6' },
     { loc: SITE + '/press-kit', priority: '0.5' },
@@ -463,6 +474,7 @@ try {
         + '\n  <meta property="og:image" content="' + esc(img) + '">'
         + (fs.existsSync(ogFile) ? '\n  <meta property="og:image:width" content="1200">\n  <meta property="og:image:height" content="630">' : '')
         + (published ? '\n  <meta property="article:published_time" content="' + published + '">' : '')
+        + (iso(p.updated) ? '\n  <meta property="article:modified_time" content="' + iso(p.updated) + '">' : '')
         + '\n  <meta property="article:author" content="Lisa Haven">'
         + (p.category ? '\n  <meta property="article:section" content="' + esc(p.category) + '">' : '')
         + '\n  <meta name="author" content="Lisa Haven">'
