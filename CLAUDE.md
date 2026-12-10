@@ -46,3 +46,7 @@ For a new video: keep writing `video:` / `cardVideo:` as `/images/uploads/<name>
 - Never shrink her photos or videos too much. Make videos from her originals at 1080 wide (full HD), not 720.
 - The blog design is final. Leave it alone unless she asks.
 - Every photo or video of Lisa: no big empty space above her head. Crop so the frame starts right at the top of her hair (never cut her head off). Check this on every upload without being asked.
+
+## Deep Rose for small text (Lisa approved, Dec 10, 2026)
+- Small rose text on light backgrounds uses Deep Rose `#8A4A57` (passes the 4.5 to 1 readability standard). `--rose-dark` is now `#8A4A57`.
+- Keep Dusty Rose `#C47E8A` for big headlines, accents and text on black. Never change the "Haven" logo gradient or the black to pink gradients.
