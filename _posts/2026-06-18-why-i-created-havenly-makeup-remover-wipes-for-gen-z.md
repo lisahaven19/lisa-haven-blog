@@ -144,7 +144,7 @@ Dating clarity for women: [vixaapp.ai](https://www.vixaapp.ai)
 ## Keep reading
 
 - [How to Use AI to Answer Customer Emails](/blog/how-to-use-ai-to-answer-customer-emails/)
-- [AI Tools for Entrepreneurs: The 9 I Actually Use](/blog/ai-tools-for-entrepreneurs/)
+- [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)
 - [Why I'm Building in Public Before Revenue](/blog/building-in-public-before-revenue/)
 
 > "I got my start by giving myself a start."

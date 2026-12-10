@@ -202,7 +202,7 @@ If you are only paying for 1 tool right now, that is smart. Start with the one t
 - **[Monday.com](https://monday.com):** where I track my creator program and to-dos, so nothing AI helps me plan gets lost.
 - **[LUMAPROMPT.AI](https://www.lumaprompt.ai):** my human-written prompt library for women in business. The prompts work in both Claude and ChatGPT.
 
-Want the full list? Here are the [AI tools for entrepreneurs](https://lisahaven.co/blog/ai-tools-for-entrepreneurs/) I use every day to run 3 businesses, and what each one costs.
+Want the full list? Here are the [AI tools for entrepreneurs](https://lisahaven.co/blog/best-ai-tools-for-small-business/) I use every day to run 3 businesses, and what each one costs.
 
 ## Your 7 day Claude vs ChatGPT test
 

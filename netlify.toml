@@ -11,6 +11,18 @@
 
 # Send every www and http address straight to https://lisahaven.co in 1 single hop
 [[redirects]]
+  from = "/blog/ai-tools-for-entrepreneurs/*"
+  to = "/blog/best-ai-tools-for-small-business/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/ai-tools-for-entrepreneurs"
+  to = "/blog/best-ai-tools-for-small-business/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/facelift-in-turkey-review/*"
   to = "/blog/midface-lift-in-turkey-review/"
   status = 301

@@ -110,7 +110,7 @@ You do not need to be a tech person to do this. Here is the simple version:
 4. **Ask for the top 3** with prices and ratings, so you can compare.
 5. **Tell it to stop at checkout.** Always check the dates, names, room and total yourself before you pay.
 
-If you want to go further, I show how I set Claude up to run real parts of my business in [how to create an AI agent with Claude](https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/), and the full stack I use every day is in [AI tools for entrepreneurs](https://lisahaven.co/blog/ai-tools-for-entrepreneurs/).
+If you want to go further, I show how I set Claude up to run real parts of my business in [how to create an AI agent with Claude](https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/), and the full stack I use every day is in [AI tools for entrepreneurs](https://lisahaven.co/blog/best-ai-tools-for-small-business/).
 
 **Tools I used for this trip:** [Claude in Chrome](https://claude.com/chrome) and [Expedia](https://www.expedia.com/). No affiliate links here, just the tools I really used.
 

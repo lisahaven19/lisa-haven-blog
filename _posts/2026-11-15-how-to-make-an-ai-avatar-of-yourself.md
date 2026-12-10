@@ -161,7 +161,7 @@ Protect your voice, too. Keep your voice clone private and only use it for your 
 - **[ElevenLabs](https://elevenlabs.io):** my voice clone. The most accurate voice I have tried.
 - **[Claude](https://claude.ai):** where I write my scripts and plan my content. Here is how I choose between [Claude vs ChatGPT](https://lisahaven.co/blog/claude-vs-chatgpt/).
 
-Want the full list? Here are the [AI tools for entrepreneurs](https://lisahaven.co/blog/ai-tools-for-entrepreneurs/) I use to run all 3 of my businesses.
+Want the full list? Here are the [AI tools for entrepreneurs](https://lisahaven.co/blog/best-ai-tools-for-small-business/) I use to run all 3 of my businesses.
 
 ## Your next step
 

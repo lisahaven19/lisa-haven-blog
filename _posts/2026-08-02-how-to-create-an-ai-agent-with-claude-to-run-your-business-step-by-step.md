@@ -87,7 +87,7 @@ In your Claude settings, you can connect the tools your business already runs on
 
 I follow 2 rules on connections, and I want you to steal both. First, connect only what the agent's one job needs. My morning brief agent has no reason to see my financial documents, so it can't. Second, start with your less sensitive sources, live with the agent for a couple of weeks, and open up more access once you trust how it behaves. You control every permission, and you can disconnect anything whenever you want.
 
-Not sure which tools are worth connecting? I break down my full stack in [AI tools for entrepreneurs: the 9 I actually use](https://lisahaven.co/blog/ai-tools-for-entrepreneurs/).
+Not sure which tools are worth connecting? I break down my full stack in [AI tools for entrepreneurs: the 9 I actually use](https://lisahaven.co/blog/best-ai-tools-for-small-business/).
 
 ## Step 4: Write the Instructions Like You Are Training an Assistant
 
@@ -172,7 +172,7 @@ Now go build your first employee who never sleeps.
 ## Keep reading
 
 - [Claude vs ChatGPT: Which AI Should You Use for Business?](/blog/claude-vs-chatgpt/)
-- [AI Tools for Entrepreneurs: The 9 I Actually Use](/blog/ai-tools-for-entrepreneurs/)
+- [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)
 - [How to Manage UGC Creators with AI](/blog/how-to-manage-ugc-creators-with-ai/)
 
 > "Your time is limited, so don't waste it living someone else's life."

@@ -85,7 +85,7 @@ But the real secret is AI. Claude helps me with almost everything:
 - **My creator program**, which is 1 of the most important parts of launching VIXA right now
 - **Decisions**, because it helps me think through options fast and clearly
 
-That is how 1 woman runs 3 businesses. Not by doing more, but by letting AI carry the busywork so I can focus on the work only I can do. Here are [the AI tools I actually use](/blog/ai-tools-for-entrepreneurs/).
+That is how 1 woman runs 3 businesses. Not by doing more, but by letting AI carry the busywork so I can focus on the work only I can do. Here are [the AI tools I actually use](/blog/best-ai-tools-for-small-business/).
 
 **What Keeps Me Going**
 
@@ -123,7 +123,7 @@ Now tell me in the comments: **what time of day do you do your best work?** I re
 ## Keep reading
 
 - [How to Lock In Mentally and Finish 2026 Strong](/blog/how-to-lock-in-mentally/)
-- [AI Tools for Entrepreneurs: The 9 I Actually Use](/blog/ai-tools-for-entrepreneurs/)
+- [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)
 - [How to Create an AI Agent with Claude](/blog/how-to-create-an-ai-agent-with-claude/)
 - [Midface Lift in Turkey: My Honest Review and Recovery Timeline](/blog/midface-lift-in-turkey-review/)
 

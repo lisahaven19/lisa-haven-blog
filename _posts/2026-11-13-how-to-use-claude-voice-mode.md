@@ -181,7 +181,7 @@ That is literally how I started. I did not take a course. I opened the app, pres
 
 ## Your next step
 
-Tomorrow morning, before you get ready, open the Claude app and say the morning brief prompt above out loud. Just 1 morning. See how it feels to start your day already planned. And if you want to see what else I hand to AI, read my list of [AI tools for entrepreneurs](https://lisahaven.co/blog/ai-tools-for-entrepreneurs/) or how I use the [Claude Chrome extension](https://lisahaven.co/blog/claude-chrome-extension/) to book a whole trip.
+Tomorrow morning, before you get ready, open the Claude app and say the morning brief prompt above out loud. Just 1 morning. See how it feels to start your day already planned. And if you want to see what else I hand to AI, read my list of [AI tools for entrepreneurs](https://lisahaven.co/blog/best-ai-tools-for-small-business/) or how I use the [Claude Chrome extension](https://lisahaven.co/blog/claude-chrome-extension/) to book a whole trip.
 
 **Want my real AI routines in your inbox?** [Join The Haven](https://lisa-haven.beehiiv.com/subscribe?ref=blog-how-to-use-claude-voice-mode), my free weekly letter on building a life and a business with AI.
 

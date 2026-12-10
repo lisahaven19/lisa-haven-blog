@@ -156,7 +156,7 @@ Lisa Haven
 
 - [How to Manage UGC Creators with AI](/blog/how-to-manage-ugc-creators-with-ai/)
 - [What to Do When Apple Rejects Your App](/blog/what-to-do-when-apple-rejects-your-app/)
-- [AI Tools for Entrepreneurs: The 9 I Actually Use](/blog/ai-tools-for-entrepreneurs/)
+- [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)
 
 > "The plans of the diligent lead to profit as surely as haste leads to poverty."
 >

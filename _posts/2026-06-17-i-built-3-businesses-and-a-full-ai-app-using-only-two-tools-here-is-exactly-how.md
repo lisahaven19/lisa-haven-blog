@@ -158,7 +158,7 @@ Now tell me in the comments: **which tool gives you the most time back every wee
 ## Keep reading
 
 - [Claude vs ChatGPT: Which AI Should You Use for Business?](/blog/claude-vs-chatgpt/)
-- [AI Tools for Entrepreneurs: The 9 I Actually Use](/blog/ai-tools-for-entrepreneurs/)
+- [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)
 - [How to Create an AI Agent with Claude](/blog/how-to-create-an-ai-agent-with-claude/)
 
 > "Do what you can, with what you have, where you are."

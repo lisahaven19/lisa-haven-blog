@@ -1133,6 +1133,46 @@
      "text": "3 to 5 downloads for every 1,000 views. I was under 1, so the leak was the message."
     }
    ]
+  },
+  {
+   "slug": "best-ai-tools-for-small-business",
+   "out": "best-ai-tools-for-small-business-chart.jpg",
+   "eyebrow": "Best AI tools for small business",
+   "title": "My <i>top 5</i>, and the job each one does",
+   "sub": "The 5 I use every week to run 3 businesses.",
+   "blocks": [
+    {
+     "type": "rows",
+     "items": [
+      {
+       "t": "Claude",
+       "d": "Runs my business: writing, planning, building and my creator bot.",
+       "hl": true
+      },
+      {
+       "t": "ChatGPT",
+       "d": "Makes my images and handles quick research."
+      },
+      {
+       "t": "Gemini",
+       "d": "Watches long YouTube videos and gives me the lessons."
+      },
+      {
+       "t": "Higgsfield + ElevenLabs",
+       "d": "My AI avatar videos, in my real voice."
+      },
+      {
+       "t": "Monday.com",
+       "d": "Every project and hire on 1 board, so AI sees my whole business."
+      }
+     ]
+    },
+    {
+     "type": "rule",
+     "label": "My rule:",
+     "text": "Start with 1 AI assistant. Add a tool only when it kills a real time waster."
+    }
+   ]
   }
  ]
 }
