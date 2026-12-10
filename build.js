@@ -303,7 +303,7 @@ try {
   const day = d => { const m = String(d || '').match(/^\d{4}-\d{2}-\d{2}/); return m ? m[0] : ''; };
   const urls = [
     { loc: SITE + '/', priority: '1.0' },
-    { loc: SITE + '/blog', priority: '0.9' },
+    { loc: SITE + '/blog/', priority: '0.9' },
     { loc: SITE + '/start-here', priority: '0.8' },
     { loc: SITE + '/shop', priority: '0.6' },
     { loc: SITE + '/press-kit', priority: '0.5' },
@@ -432,6 +432,28 @@ try {
       return out.join('\n');
     };
 
+    // Last real edit of each post, from git history (skipped on a shallow copy,
+    // where every file would wrongly look edited today).
+    let gitOK = false;
+    try { gitOK = require('child_process').execSync('git rev-parse --is-shallow-repository', { cwd: __dirname }).toString().trim() === 'false'; } catch (e) {}
+    const postFiles = fs.existsSync(POSTS_DIR) ? fs.readdirSync(POSTS_DIR) : [];
+    const editedAt = slug => {
+      if (!gitOK) return '';
+      const f = postFiles.find(n => n.endsWith('-' + slug + '.md'));
+      if (!f) return '';
+      try { return require('child_process').execSync('git log -1 --format=%cI -- "_posts/' + f + '"', { cwd: __dirname }).toString().trim(); } catch (e) { return ''; }
+    };
+    // Newest first, so every post can link to the posts next to it (no post is left without links).
+    const ordered = live.slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const keepReading = p => {
+      const i = ordered.findIndex(x => x.slug === p.slug);
+      const pick = [];
+      [ordered[i - 1], ordered[i + 1], ...ordered].forEach(x => { if (x && x.slug !== p.slug && !pick.includes(x) && pick.length < 5) pick.push(x); });
+      return '<nav class="keep-reading" aria-label="Keep reading"><h2>Keep reading</h2><ul>'
+        + pick.map(x => '<li><a href="/blog/' + encodeURIComponent(x.slug) + '/">' + esc(x.title) + '</a></li>').join('')
+        + '</ul><p><a href="/blog/">See every post</a></p></nav>';
+    };
+
     let made = 0;
     live.forEach(p => {
       const url = SITE + '/blog/' + encodeURIComponent(p.slug) + '/';
@@ -440,6 +462,9 @@ try {
       const ogFile = path.join(__dirname, 'images', 'og', p.slug + '.jpg');
       const img = fs.existsSync(ogFile) ? SITE + '/images/og/' + encodeURIComponent(p.slug) + '.jpg?v=' + require('crypto').createHash('md5').update(fs.readFileSync(ogFile)).digest('hex').slice(0, 8) : (abs(p.image) || DEFAULT_IMG);
       const published = iso(p.date);
+      const gitEdit = editedAt(p.slug);
+      const modified = iso(p.updated) || (gitEdit && published && gitEdit > published ? iso(gitEdit) : '') || published;
+      p._modified = modified;
       const schema = {
         '@context': 'https://schema.org',
         '@type': 'BlogPosting',
@@ -447,7 +472,7 @@ try {
         description: desc,
         image: [img],
         datePublished: published || undefined,
-        dateModified: iso(p.updated) || published || undefined,
+        dateModified: modified || undefined,
         author: { '@type': 'Person', name: 'Lisa Haven', url: SITE + '/' },
         publisher: { '@type': 'Person', name: 'Lisa Haven', url: SITE + '/' },
         mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -463,6 +488,7 @@ try {
         + '\n  <meta property="og:image" content="' + esc(img) + '">'
         + (fs.existsSync(ogFile) ? '\n  <meta property="og:image:width" content="1200">\n  <meta property="og:image:height" content="630">' : '')
         + (published ? '\n  <meta property="article:published_time" content="' + published + '">' : '')
+        + (modified ? '\n  <meta property="article:modified_time" content="' + modified + '">' : '')
         + '\n  <meta property="article:author" content="Lisa Haven">'
         + (p.category ? '\n  <meta property="article:section" content="' + esc(p.category) + '">' : '')
         + '\n  <meta name="author" content="Lisa Haven">'
@@ -475,7 +501,7 @@ try {
         + '<p class="post-meta">' + esc((p.emoji || '') + ' ' + (p.category || '')) + '</p>'
         + '<h1>' + esc(p.title) + '</h1>'
         + (p.video ? '<p><video src="' + esc(p.video) + '"' + (p.image ? ' poster="' + esc(p.image) + '"' : '') + ' muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate" aria-label="' + esc(p.title) + '"></video></p>' : (p.image ? '<p><img src="' + esc(p.image) + '" alt="' + esc(p.title) + '"></p>' : ''))
-        + '<div class="post-body">' + md(p.body) + '</div></article>';
+        + '<div class="post-body">' + md(p.body) + '</div>' + keepReading(p) + '</article>';
       let html = tpl.replace(/<title>[\s\S]*?<\/title>/, () => '<title>' + esc(title) + '</title>' + head);
       html = html.replace(/(<main id="main"[^>]*>)[\s\S]*?(<\/main>)/, (m, open, close) => open + article + close);
       const dir = path.join(__dirname, 'blog', p.slug);
