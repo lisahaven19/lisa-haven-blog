@@ -3,7 +3,7 @@ title: "How to Ask ChatGPT a Question (and Get a Great Answer)"
 category: AI & Tech
 emoji: 🧠
 date: 2026-07-03T11:43:00.000-04:00
-updated: 2026-10-28T21:30:00.000-04:00
+updated: 2026-12-09T23:55:00.000-05:00
 readTime: 9 min read
 excerpt: "How to ask ChatGPT a question the right way: 5 simple steps, real before and after prompts from my 3 businesses, and a cheat sheet you can copy."
 seoTitle: "How to Ask ChatGPT a Question and Get a Great Answer"
@@ -11,17 +11,15 @@ metaDescription: "How to ask ChatGPT a question and get a great answer: 5 simple
 image: /images/uploads/how-to-ask-chatgpt-a-question-cover.jpg
 draft: false
 ---
-This week I asked ChatGPT how to grow my blog. I gave it my real goal, my real limits and what I was already doing. 1 of the ideas it gave back stopped me: write AI case studies for the companies whose tools I already use. I am working on that right now.
+Here is the short answer on **how to ask ChatGPT a question** and get a great answer: tell it who to be, give it your real situation, say exactly what you want back, set your limits, and let it ask you questions before it answers. 5 steps, about 30 extra seconds, and a completely different answer.
 
-That answer was only as good as my question. A lazy question gets you the same 10 tips everyone gets.
+I asked ChatGPT how to grow my blog and gave it my real goal, my real limits and what I was already doing. 1 of the ideas it gave back stopped me: write AI case studies for the companies whose tools I already use. A lazy question would have gotten me the same 10 tips everyone gets.
 
-Here is the short answer on **how to ask ChatGPT a question** and get a great answer: tell it who to be, give it your real situation, say exactly what you want back, set your limits, and let it ask you questions before it answers. That is it. 5 steps, about 30 extra seconds, and a completely different answer.
-
-I write my own posts, I use AI to perfect them, and I use AI to design everything for my 3 businesses: VIXA, Havenly and LUMAPROMPT.AI. I ask ChatGPT and Claude questions all day long, usually in 10 minute pieces between being a mom of 3. Below is exactly how I do it, with real before and after examples you can copy.
+I write my own posts and use AI to perfect them. I ask ChatGPT and Claude questions all day, usually in 10 minute pieces between being a mom of 3 and running VIXA, Havenly and LUMAPROMPT.AI. Below is exactly how I do it, with real before and after examples you can copy.
 
 ## Why your ChatGPT answers feel generic
 
-If you have ever searched "ChatGPT ask question" because your answers keep missing the mark, you are in the right place. Here is the truth: ChatGPT answers what you give it. Nothing more.
+Here is the truth: ChatGPT answers what you give it. Nothing more.
 
 When you type "write me an Instagram caption," you are asking it to guess your brand, your audience, your tone and your goal all at once. It cannot read your mind, so it averages everything out and hands you something that sounds like everybody else.
 

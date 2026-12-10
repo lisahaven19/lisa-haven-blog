@@ -501,7 +501,7 @@ try {
         + '<p class="post-meta">' + esc((p.emoji || '') + ' ' + (p.category || '')) + '</p>'
         + '<h1>' + esc(p.title) + '</h1>'
         + (p.video ? '<p><video src="' + esc(p.video) + '"' + (p.image ? ' poster="' + esc(p.image) + '"' : '') + ' muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate" aria-label="' + esc(p.title) + '"></video></p>' : (p.image ? '<p><img src="' + esc(p.image) + '" alt="' + esc(p.title) + '"></p>' : ''))
-        + '<div class="post-body">' + md(p.body) + '</div>' + keepReading(p) + '</article>';
+        + '<div class="post-body">' + md(p.body) + '</div>' + (/^#{1,3}\s*keep reading\b/im.test(p.body || '') ? '' : keepReading(p)) + '</article>';
       let html = tpl.replace(/<title>[\s\S]*?<\/title>/, () => '<title>' + esc(title) + '</title>' + head);
       html = html.replace(/(<main id="main"[^>]*>)[\s\S]*?(<\/main>)/, (m, open, close) => open + article + close);
       const dir = path.join(__dirname, 'blog', p.slug);
