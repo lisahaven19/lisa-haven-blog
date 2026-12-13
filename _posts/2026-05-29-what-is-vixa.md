@@ -105,14 +105,14 @@ Your conversations are personal, and VIXA treats them that way:
 
 You stay in control of what is kept and what is gone.
 
-## What's coming: VIXA on Apple iPhone
+## VIXA is now on Apple iPhone
 
-VIXA launches first on Apple iPhone with:
+VIXA is now available on the App Store for iPhone, with:
 
 - **Free tier**: 10 analyses per week
 - **Premium tier**: unlimited analyses, the full script library, date-prep briefings and weekly behavioral pattern insights
 
-And yes, building it has not been a straight line. When I first submitted VIXA to the App Store, Apple rejected it. Of course I was sad. But you cannot stop there. You fix exactly what they ask you to fix, you improve the product, and you resubmit. That is what I did, and VIXA is in review right now. I wrote the whole playbook here: [what to do when Apple rejects your app](/blog/what-to-do-when-apple-rejects-your-app/).
+And yes, building it has not been a straight line. When I first submitted VIXA to the App Store, Apple rejected it. Of course I was sad. But you cannot stop there. You fix exactly what they ask you to fix, you improve the product, and you resubmit. That is what I did, and VIXA is now available on the App Store for iPhone. I wrote the whole playbook here: [what to do when Apple rejects your app](/blog/what-to-do-when-apple-rejects-your-app/).
 
 I am also building a creator program so real women can share how VIXA helps them. If you are curious how that works behind the scenes, read [how to build a UGC creator program before launch](/blog/how-to-build-ugc-creator-program-before-launch/).
 
@@ -125,13 +125,17 @@ VIXA is an AI dating clarity app for women. It decodes his texts, explains what 
 For dating, yes. VIXA saves your full story in a private vault, tracks patterns over time and is built to give you an honest read instead of telling you what you want to hear.
 
 **When can I download VIXA?**
-VIXA is coming first to Apple iPhone and is in App Store review now. Join early access at [vixaapp.ai](https://www.vixaapp.ai) to be first in line.
+VIXA is now available on the App Store for iPhone. [Download VIXA on the App Store](https://apps.apple.com/app/id6766162123).
 
-## Get early access to VIXA
+<p style="text-align:center;margin:28px 0"><a href="https://apps.apple.com/app/id6766162123" target="_blank" rel="noopener" style="display:inline-block;background:#0A0A0A;color:#fff;text-decoration:none;font-weight:600;padding:14px 30px;border-radius:999px">Download VIXA for iPhone</a></p>
+
+## Download VIXA
 
 I'm building this for the woman who is done wasting emotional energy. She deserves better information, and she deserves VIXA.
 
-Join the early access list at [vixaapp.ai](https://www.vixaapp.ai), and follow along on Instagram and TikTok at @vixaapp.ai.
+VIXA is now available on the App Store for iPhone. Download it today, and follow along on Instagram and TikTok at @vixaapp.ai.
+
+<p style="text-align:center;margin:28px 0"><a href="https://apps.apple.com/app/id6766162123" target="_blank" rel="noopener" style="display:inline-block;background:#0A0A0A;color:#fff;text-decoration:none;font-weight:600;padding:14px 30px;border-radius:999px">Download VIXA for iPhone</a></p>
 
 Now tell me in the comments: **what is the 1 text that confused you the most?** I read every single one.
 
