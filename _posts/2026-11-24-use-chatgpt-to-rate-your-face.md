@@ -11,8 +11,8 @@ video: /images/uploads/use-chatgpt-to-rate-your-face.mp4
 cardVideo: /images/uploads/use-chatgpt-to-rate-your-face-card-top.mp4
 cardPhoto: /images/uploads/use-chatgpt-to-rate-your-face-lisa.jpg
 cover: /images/uploads/use-chatgpt-to-rate-your-face-cover.png
-seoTitle: "How to Use ChatGPT to Rate Your Face (Free Prompt)"
-metaDescription: "Learn how to use ChatGPT to rate your face the healthy way. Get my free copy and paste prompt for skin, makeup, hair, colors and selfie tips in minutes."
+seoTitle: "How to Get ChatGPT to Rate Your Face (Copy My Prompt)"
+metaDescription: "I asked ChatGPT to rate my face from 1 selfie and got a score, my best colors, a makeup plan and photo tips. Copy the exact prompt I used."
 draft: false
 ---
 

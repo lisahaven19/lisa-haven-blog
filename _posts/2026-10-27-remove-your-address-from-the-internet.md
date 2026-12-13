@@ -5,8 +5,8 @@ emoji: 🔒
 date: 2026-10-27T13:30:00.000-04:00
 readTime: 9 min read
 excerpt: "How to remove your address from the internet with AI: free steps and copy-ready prompts to find your info, opt out of people-search sites and keep it gone."
-seoTitle: "How to Remove Your Address From the Internet With AI"
-metaDescription: "How to remove your address from the internet with AI: free steps and copy-ready prompts to find your info, opt out of people-search sites and keep it gone."
+seoTitle: "How to Remove Your Address From the Internet (Free)"
+metaDescription: "Find where your home address shows up, opt out of people search sites and get it off Google for free. Step by step, with AI prompts to copy."
 image: /images/uploads/remove-your-address-from-the-internet-cover.png
 draft: false
 ---

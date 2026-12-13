@@ -6,8 +6,8 @@ date: 2026-07-03T11:43:00.000-04:00
 updated: 2026-12-09T23:55:00.000-05:00
 readTime: 9 min read
 excerpt: "How to ask ChatGPT a question the right way: 5 simple steps, real before and after prompts from my 3 businesses, and a cheat sheet you can copy."
-seoTitle: "How to Ask ChatGPT a Question and Get a Great Answer"
-metaDescription: "How to ask ChatGPT a question and get a great answer: 5 simple steps, real before and after prompts from my 3 businesses, and easy copy and paste examples."
+seoTitle: "How to Ask ChatGPT a Question (5 Steps That Work)"
+metaDescription: "Ask ChatGPT the right way and it can answer almost anything. My 5 step formula, real before and after prompts, and copy and paste examples."
 image: /images/uploads/how-to-ask-chatgpt-a-question-cover.jpg
 draft: false
 ---
