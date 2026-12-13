@@ -5,8 +5,8 @@ emoji: ⚙️
 date: 2026-11-02T21:30:00.000-05:00
 readTime: 8 min read
 excerpt: "ChatGPT custom instructions tell the AI who you are and how to answer, in every chat. Here is how to set them up in 5 minutes, plus my fill in the blank template for founders."
-seoTitle: "ChatGPT Custom Instructions: Setup Guide and Template"
-metaDescription: "ChatGPT custom instructions, explained simply: how to turn them on, what to write in each part, and a free fill in the blank template for busy founders."
+seoTitle: "Best ChatGPT Custom Instructions 2026 (Free Template)"
+metaDescription: "Copy my ChatGPT custom instructions template, plus examples by job and the 1,500 vs 5,000 character limit. Set it up in 5 minutes, no tech skills."
 image: /images/uploads/chatgpt-custom-instructions-cover.png
 draft: false
 ---
