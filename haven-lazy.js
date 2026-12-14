@@ -22,7 +22,9 @@
     'how-to-build-mental-toughness-as-a-woman-card-top': '9a0b4d24-845f-49ee-84bb-5d82226e5b71',
     'how-to-stop-chatgpt-from-agreeing-with-you-centered-card-hd': '688f2c9f-821d-4bae-b7d8-229d7ac946b6',
     'how-you-do-one-thing-is-how-you-do-everything-centered-card-hd': 'c3ef6a22-f547-4ef0-9838-ff2f8e1eb4c7',
-    'use-chatgpt-to-rate-your-face-card-top': '2639ccfe-a804-4b83-be23-e137a55b7957'
+    'use-chatgpt-to-rate-your-face-card-top': '2639ccfe-a804-4b83-be23-e137a55b7957',
+    'how-to-keep-going-when-you-want-to-quit': '4a60961c-c806-45c7-bda1-cf854fd3becf',
+    'how-to-keep-going-when-you-want-to-quit-card-top': 'b56931cc-cc71-470b-96ad-5c18e4019f01'
   };
   function fast(url){
     var m = String(url).match(/\/images\/uploads\/([a-z0-9-]+)\.mp4(#.*)?$/);
