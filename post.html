@@ -1243,8 +1243,13 @@
         (() => {
           const out = document.getElementById('viewCount');
           const seenKey = 'read-' + slug;
+          // A read counts once per device, never on refresh. Lisa's own devices never count:
+          // opening any post once with ?me=lisa marks that device as hers.
           let seen = false;
-          try { seen = !!sessionStorage.getItem(seenKey); } catch (e) {}
+          try {
+            if (new URLSearchParams(location.search).get('me') === 'lisa') localStorage.setItem('lhOwner', '1');
+            seen = localStorage.getItem('lhOwner') === '1' || !!localStorage.getItem(seenKey) || !!sessionStorage.getItem(seenKey);
+          } catch (e) {}
           const ctl = new AbortController();
           setTimeout(() => ctl.abort(), 6000);
           const req = seen
@@ -1254,7 +1259,7 @@
             .then(d => {
               if (typeof d.value !== 'number') throw new Error('no count');
               out.textContent = Math.max(1, d.value).toLocaleString();
-              try { sessionStorage.setItem(seenKey, '1'); } catch (e) {}
+              try { localStorage.setItem(seenKey, '1'); sessionStorage.setItem(seenKey, '1'); } catch (e) {}
             })
             .catch(() => { out.parentElement.style.display = 'none'; });
         })();
