@@ -94,7 +94,6 @@ Here is what that looks like for me. I built a simple CEO dashboard with AI that
 
 *Sample goals shown. My real dashboard stays private, but this is exactly how it works.*
 
-If you want to build your own, start with how I set up
 **Try this:** write your 1 big goal for the month, then 3 small goals for this week that move you toward it. Put them where you see them every morning.
 
 If you want to build your own, start with how I set up [an AI agent with Claude to run my business](https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude-to-run-your-business-step-by-step/).
@@ -108,7 +107,8 @@ David Goggins says, "The most important conversations you'll ever have are the o
 When a hard day hits, don't sit in it. Do 1 thing that moves you forward, even a small one.
 
 **Try this:** catch 1 negative thought today and say the opposite out loud. "I can't" becomes "I'm figuring it out."
- I wrote more about this in [how to build mental toughness as a woman](https://lisahaven.co/blog/how-to-build-mental-toughness-as-a-woman/).
+
+I wrote more about this in [how to build mental toughness as a woman](https://lisahaven.co/blog/how-to-build-mental-toughness-as-a-woman/).
 
 ### 6. Build your team, even if it's AI
 
