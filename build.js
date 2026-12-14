@@ -478,6 +478,18 @@ try {
         mainEntityOfPage: { '@type': 'WebPage', '@id': url },
         articleSection: p.category || undefined
       };
+      if (p.video) {
+        schema.video = {
+          '@type': 'VideoObject',
+          name: p.title,
+          description: desc,
+          thumbnailUrl: [abs(p.image) || img],
+          uploadDate: published || modified || undefined,
+          contentUrl: abs(p.video),
+          embedUrl: url,
+          publisher: { '@type': 'Person', name: 'Lisa Haven', url: SITE + '/' }
+        };
+      }
       const head = '\n  <meta name="description" content="' + esc(desc) + '">'
         + '\n  <link rel="canonical" href="' + url + '">'
         + '\n  <meta property="og:type" content="article">'
@@ -491,6 +503,7 @@ try {
         + (modified ? '\n  <meta property="article:modified_time" content="' + modified + '">' : '')
         + '\n  <meta property="article:author" content="Lisa Haven">'
         + (p.category ? '\n  <meta property="article:section" content="' + esc(p.category) + '">' : '')
+        + (p.video ? '\n  <meta property="og:video" content="' + esc(abs(p.video)) + '">\n  <meta property="og:video:type" content="video/mp4">' : '')
         + '\n  <meta name="author" content="Lisa Haven">'
         + '\n  <meta name="twitter:card" content="summary_large_image">'
         + '\n  <meta name="twitter:title" content="' + esc(p.title) + '">'
