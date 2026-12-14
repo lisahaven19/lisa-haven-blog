@@ -31,7 +31,7 @@
   function setSrc(v){
     var orig = v.dataset.lsrc, f = fast(orig);
     if (f !== orig) v.addEventListener('error', function once(){ v.removeEventListener('error', once); v.src = orig; if (v.autoplay || v.dataset.auto) v.play().catch(function(){}); });
-    v.preload = 'auto'; v.muted = true; v.src = f;
+    v.preload = 'auto'; if (!(v.closest && v.closest('.post-video'))) v.muted = true; v.src = f;
   }
 
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){

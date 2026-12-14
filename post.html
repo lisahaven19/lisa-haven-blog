@@ -1310,7 +1310,7 @@
       let tries = 0;
       const t = setInterval(function () {
         const v = document.querySelector('.post-video video');
-        if (!v) { if (++tries > 60) clearInterval(t); return; }
+        if (!v || !v.getAttribute('src')) { if (++tries > 80) clearInterval(t); return; }
         clearInterval(t);
         const b = v.parentElement.querySelector('.sound-btn');
         const evs = ['pointerup', 'touchend', 'keydown'];
@@ -1348,7 +1348,7 @@
     })();
   </script>
   <script src="/haven-fx.js?v=1206d" defer></script>
-  <script src="/haven-lazy.js?v=3" defer></script>
+  <script src="/haven-lazy.js?v=4" defer></script>
   <script src="/haven-music.js?v=2" defer></script>
 <style id="lh-search-css">
 .blog-header{gap:32px;}
