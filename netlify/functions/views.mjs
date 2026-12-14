@@ -65,6 +65,19 @@ export default async (req) => {
   const store = getStore({ name: 'views', consistency: 'strong' });
   const url = new URL(req.url);
 
+  if (req.method === 'GET' && url.searchParams.get('all')) {
+    // All posts' read counts at once, for the post cards: { counts: { slug: n } }
+    const counts = { ...SEED };
+    const { blobs } = await store.list({ prefix: 'reads/' });
+    await Promise.all(blobs.map(async b => {
+      const r = await store.get(b.key, { type: 'json' });
+      if (r) counts[b.key.slice(6)] = r.baseOk ? total(r) : Math.max(total(r), SEED[b.key.slice(6)] || 0);
+    }));
+    return new Response(JSON.stringify({ counts }), {
+      status: 200, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=60' }
+    });
+  }
+
   if (req.method === 'GET') {
     const slug = url.searchParams.get('slug') || '';
     if (!okSlug(slug)) return json(400, { error: 'bad slug' });
