@@ -2,7 +2,18 @@
 
 Every lisahaven.co post goes to The Haven subscribers (Beehiiv publication "The Haven",
 pub_9588951e-726c-4499-a402-8b7a425b766f) the same day it publishes.
-Lisa approved this design on Nov 4, 2026. Do not change the layout, images or order without asking her.
+**NEW APPROVED DESIGN (Dec 13, 2026, Lisa: "make sure the email looks like this every single time").**
+Template: `haven-template.html` (render it to see it; picture: `approved-design-dec13.png`). It replaces the Nov 4 design below.
+Order: black-to-rose top bar · masthead "The Haven · Issue No. X · date", Lisa *Haven* wordmark, tagline · big photo hero of Lisa
+(cropped at the top of her hair, dark fade at the bottom) with eyebrow, white Playfair italic headline and 1 line · "Hi friend," ·
+big serif opening line with 1 rose italic word · 2 to 3 short story paragraphs from the post · "This week on the blog" + the post's
+share card (images/og/<slug>.jpg) · title with italic rose phrase · 1 line summary · 4 numbered steps (01 to 04, rose italic numbers,
+serif title, 1 short action line) · black pill button "READ THE FULL STORY →" + read time · closing quote on black · blush "Your turn"
+box · circle photo sign-off "With love and faith, Lisa" / "3x Founder · Mom of 3" · P.S. Playbook line · cream footer with links,
+brands, address. Copy: senior copywriter, warm, premium, short sentences. Colors: ivory #FBF8F4, cream #F2EDE6, ink, rose #C47E8A, deep rose #8A4A57, blush #F6E9EB.
+On Beehiiv Free (no custom HTML), the masthead + hero go in as 1 image; build the rest as close as possible. On a paid plan, paste the template as custom HTML.
+
+(Old, replaced) Lisa approved this design on Nov 4, 2026.
 
 Look: `approved-preview.html` (open it in a browser). Images live in `/images/email/`:
 - `the-haven-email-header.jpg`: "Lisa Haven" wordmark with black heart, small circle photo, "The insider letter.", gradient band.
