@@ -1,5 +1,5 @@
 /* Site music for lisahaven.co
-   Song: "Lofi Jazzhop Chillhop (Slow Speed)" by Back_Drop (Pixabay license).
+   Song: "Midnight Whisper Lounge" by CocosMusic (Pixabay license). Picked by Lisa Dec 13, 2026.
    - On by default on every page. Browsers do not allow sound until the visitor's
      first tap, click or key, so we try right away and otherwise start at that first touch.
    - The song keeps its place from page to page.
@@ -7,8 +7,8 @@
    - It pauses while a video with sound plays, then comes back. */
 (function(){
   if(window.__lhMusic) return; window.__lhMusic = true;
-  var SRC = '/audio/lisahaven-site-music.mp3', VOL = 0.35;
-  var a = new Audio(); a.loop = true; a.preload = 'none'; a.volume = 0; window.__lhAudio = a;
+  var SRC = '/audio/lisahaven-site-music-v2.mp3', VOL = 0.35;
+  var a = new Audio(); a.loop = true; a.preload = 'auto'; a.volume = 0; window.__lhAudio = a;
   /* the song only downloads when it is about to play, so pages open fast */
   function load(){ if (!a.getAttribute('src')) { a.src = SRC; } }
   var off = false, fadeT = null, pausedForVideo = false;
@@ -63,7 +63,10 @@
   ui(!off);
   /* wait until the page has finished loading before trying */
   function start(){ if (!off) play().catch(function(){ evs.forEach(function(n){ document.addEventListener(n, first, true); }); }); }
-  if (document.readyState === 'complete') setTimeout(start, 800); else addEventListener('load', function(){ setTimeout(start, 800); });
+  /* try as soon as the page opens, then once more when it finishes loading */
+  if (!off) load();
+  if (document.readyState !== 'loading') start(); else document.addEventListener('DOMContentLoaded', start);
+  addEventListener('load', function(){ if (a.paused && !off && !pausedForVideo) start(); });
   if (!off) evs.forEach(function(n){ document.addEventListener(n, first, true); });
 
   btn.addEventListener('click', function(){
