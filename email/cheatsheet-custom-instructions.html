@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'PF';src:url('PlayfairDisplay.ttf');font-weight:400 900;font-style:normal}
+@font-face{font-family:'PF';src:url('PlayfairDisplay-Italic.ttf');font-weight:400 900;font-style:italic}
+@font-face{font-family:'IN';src:url('Inter.ttf');font-weight:300 800;font-style:normal}
+@page{size:Letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IN',sans-serif;color:#0A0A0A;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:8.5in;height:11in;background:#F2EDE6;position:relative;overflow:hidden;page-break-after:always;padding:0 0.75in}
+.page:last-child{page-break-after:auto}
+.top{position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#0A0A0A,#3D1E25 50%,#C47E8A)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:0.72in;border-bottom:0.6px solid #E3D9CF;margin-bottom:0.38in}
+.logo{font-family:'PF',serif;font-size:17pt;font-weight:700;letter-spacing:-.01em}
+.logo i{font-weight:400;color:#C47E8A}
+.navr{font-size:7.5pt;letter-spacing:.24em;text-transform:uppercase;color:#6B5E61;font-weight:600}
+.meta{font-size:7.8pt;letter-spacing:.22em;text-transform:uppercase;color:#8A4A57;font-weight:700}
+.meta span{color:#9A8A8D;font-weight:500}
+h1{font-family:'PF',serif;font-weight:800;font-size:38pt;line-height:1.02;letter-spacing:-.015em}
+h1 i,h2 i{font-weight:400;color:#C47E8A}
+h2{font-family:'PF',serif;font-weight:800;font-size:19pt;line-height:1.2;border-left:3px solid #C47E8A;padding-left:12px;margin:0 0 12px}
+h3{font-family:'PF',serif;font-weight:700;font-size:12.5pt;margin-bottom:3px}
+p,li{font-size:10.6pt;line-height:1.65;color:#1E1A1B}
+.muted{color:#5B4E51}
+ol.clean{list-style:none;counter-reset:n}
+ol.clean li{counter-increment:n;position:relative;padding-left:26px;margin:5px 0}
+ol.clean li:before{content:counter(n)".";position:absolute;left:0;font-weight:700;color:#8A4A57}
+.cols{display:flex;gap:0.35in}
+.cols>div{flex:1}
+.sec{margin-bottom:0.34in}
+.rule{height:0.6px;background:#E3D9CF;margin:0.3in 0}
+.pc{background:#0A0A0A;border-radius:14px;overflow:hidden}
+.pch{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:linear-gradient(90deg,#0A0A0A,#1d0f13);border-bottom:0.6px solid rgba(232,196,203,.18)}
+.pcl{font-size:8.5pt;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#E8C4CB}
+.pcb{font-size:8pt;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,#C47E8A,#a35f6d);padding:5px 10px;border-radius:2px}
+.pc pre{padding:18px 22px 20px;white-space:pre-wrap;font-family:'DejaVu Sans Mono',monospace;font-size:10.2pt;line-height:1.7;color:#F2EDE6}
+.big{font-family:'PF',serif;font-style:italic;color:#C47E8A;font-size:22pt;line-height:1;width:40px;flex:none}
+.item{display:flex;gap:12px;padding:10px 0;border-top:0.6px solid #E3D9CF}
+.item:last-child{border-bottom:0.6px solid #E3D9CF}
+.item p{font-size:10pt;color:#5B4E51;line-height:1.5}
+.foot{position:absolute;left:0.75in;right:0.75in;bottom:0.34in;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.24em;text-transform:uppercase;color:#9A8A8D;border-top:0.6px solid #E3D9CF;padding-top:10px}
+.btn{display:inline-block;background:linear-gradient(135deg,#E1A9B4,#C47E8A 55%,#8A4A57);color:#0A0A0A;font-size:7.8pt;letter-spacing:.2em;text-transform:uppercase;font-weight:700;padding:11px 20px;border-radius:2px}
+</style></head><body>
+
+<!-- PAGE 1 COVER -->
+<div class="page">
+  <div class="top"></div>
+  <div class="nav"><div class="logo">Lisa <i>Haven</i></div><div class="navr">Free guide · The Haven</div></div>
+  <div style="display:flex;gap:0.4in;align-items:stretch">
+    <div style="flex:1;padding-top:6px">
+      <div class="meta">⚙ AI &amp; Tech <span>&nbsp;·&nbsp; 7 page cheat sheet</span></div>
+      <h1 style="margin-top:16px">ChatGPT Custom Instructions <i>Cheat Sheet</i></h1>
+      <p class="muted" style="font-size:12pt;margin-top:18px;line-height:1.6">Set it up once. Get answers that sound like you, in every single chat. This is the exact setup I use to run 3 businesses with AI.</p>
+      <div style="margin-top:22px"><span class="btn">Set up in 10 minutes</span></div>
+    </div>
+    <div style="flex:1.12;border-radius:14px;overflow:hidden;height:5.3in"><img src="hero-lisa-white-top.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 0%;display:block"></div>
+  </div>
+
+  <div class="rule"></div>
+  <div class="meta" style="margin-bottom:12px">Inside</div>
+  <div class="cols">
+    <div>
+      <div class="item"><div class="big">01</div><div><h3>The 2 minute setup</h3><p>Turn it on, on any device.</p></div></div>
+      <div class="item"><div class="big">02</div><div><h3>My copy and paste template</h3><p>Fill in the blanks. Done.</p></div></div>
+      <div class="item"><div class="big">03</div><div><h3>3 prompts nobody thinks of</h3><p>Let ChatGPT write it for you.</p></div></div>
+    </div>
+    <div>
+      <div class="item"><div class="big">04</div><div><h3>8 power rules to steal</h3><p>The lines that change everything.</p></div></div>
+      <div class="item"><div class="big">05</div><div><h3>3 ready-made sets</h3><p>For moms, sellers and coaches.</p></div></div>
+      <div class="item"><div class="big">06</div><div><h3>The 60 second test</h3><p>Prove it's working tonight.</p></div></div>
+    </div>
+  </div>
+  <div class="foot"><span>lisahaven.co</span><span>✦</span><span>01 / 07</span></div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <div class="top"></div>
+  <div class="nav"><div class="logo">Lisa <i>Haven</i></div><div class="navr">ChatGPT Cheat Sheet</div></div>
+  <div class="sec">
+    <h2>What custom instructions <i>actually are</i></h2>
+    <p>Think of them as a sticky note on ChatGPT's desk. Before every chat, it reads the note first. A good note answers 2 questions: <b>who am I?</b> and <b>how should you answer me?</b> Without it, ChatGPT treats you like a stranger and gives you the most average answer on the internet.</p>
+    <p style="margin-top:10px"><b>How much you can write:</b> Free and Go plans get up to 1,500 characters. Plus, Pro, Business, Enterprise and Education get up to 5,000. Changes apply right away, in every chat.</p>
+  </div>
+  <div class="sec">
+    <h2>Turn it on in <i>2 minutes</i></h2>
+    <div class="cols">
+      <div><h3>On a computer</h3><ol class="clean"><li>Click your profile picture, open <b>Settings</b>.</li><li>Select <b>Personalization</b>.</li><li>Turn on <b>Enable customization</b>.</li><li>Type your rules in <b>Custom Instructions</b> and save.</li></ol></div>
+      <div><h3>On your phone</h3><ol class="clean"><li>Open <b>Settings</b>.</li><li>Tap <b>Customize ChatGPT</b>.</li><li>Turn on <b>Enable customization</b>.</li><li>Add your rules in <b>Custom Instructions</b>.</li></ol></div>
+    </div>
+  </div>
+  <div class="sec">
+    <h2>The <i>5 parts</i> every great setup has</h2>
+    <div class="item"><div class="big">01</div><div><h3>Who you are</h3><p>Your role and business in 1 or 2 lines. "Founder of a skincare brand" beats "entrepreneur."</p></div></div>
+    <div class="item"><div class="big">02</div><div><h3>Who you serve</h3><p>Your customer in plain words. This changes every marketing answer you get.</p></div></div>
+    <div class="item"><div class="big">03</div><div><h3>How to sound</h3><p>Pick 2 or 3 words, like warm, direct, playful. Then stop.</p></div></div>
+    <div class="item"><div class="big">04</div><div><h3>How to format</h3><p>Short paragraphs, bullets, length, reading level.</p></div></div>
+    <div class="item"><div class="big">05</div><div><h3>What to never do</h3><p>Your hard rules. Most people skip this part, and it saves the most time.</p></div></div>
+  </div>
+  <div class="foot"><span>lisahaven.co</span><span>✦</span><span>02 / 07</span></div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page">
+  <div class="top"></div>
+  <div class="nav"><div class="logo">Lisa <i>Haven</i></div><div class="navr">ChatGPT Cheat Sheet</div></div>
+  <h2>My copy and paste <i>template</i></h2>
+  <p class="muted" style="margin-bottom:14px">Fill in the brackets, paste it into Custom Instructions and save. It fits inside the 1,500 character free limit.</p>
+  <div class="pc"><div class="pch"><span class="pcl">Prompt 1 · Copy &amp; paste</span><span class="pcb">Copy</span></div>
+<pre>ABOUT ME
+I am the [founder / CEO / owner] of [business name], a [what you sell] for [who you sell to]. Right now I am focused on [your top goal this quarter]. I am a [mom of 2 / busy professional / solo founder], so my time comes in short blocks.
+
+MY CUSTOMER
+My customer is [describe her in 1 sentence: age, problem, what she wants].
+
+HOW TO ANSWER ME
+- Be direct. Give me the answer first, then the details.
+- Keep it short unless I ask for more.
+- Write at a 6th to 8th grade reading level.
+- Use short paragraphs and bullet points.
+- Write numbers as numerals.
+- When you write in my voice, sound [warm / confident / playful], never stiff.
+
+NEVER DO THIS
+- Never use em dashes.
+- Never use filler phrases like "great question" or "let's dive in."
+- Never make up facts, stats or quotes. If you are not sure, say so.
+- Spell out abbreviations the first time you use them.
+
+WHEN IN DOUBT
+Ask me 1 clear question before a big task instead of guessing.</pre></div>
+  <div class="foot"><span>lisahaven.co</span><span>✦</span><span>03 / 07</span></div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page">
+  <div class="top"></div>
+  <div class="nav"><div class="logo">Lisa <i>Haven</i></div><div class="navr">ChatGPT Cheat Sheet</div></div>
+  <h2>3 prompts <i>nobody thinks of</i></h2>
+  <p class="muted" style="margin-bottom:10px">Most people stare at a blank box. Paste each of these into a new chat and let ChatGPT do the work.</p>
+  <h3>The Voice DNA prompt <span style="font-family:'IN';font-size:7.5pt;letter-spacing:.2em;color:#8A4A57;font-weight:700;margin-left:8px">MY SECRET WEAPON</span></h3>
+  <p class="muted" style="font-size:9.8pt;margin-bottom:8px">So ChatGPT writes like you, not like AI.</p>
+  <div class="pc"><div class="pch"><span class="pcl">Prompt 2 · Copy &amp; paste</span><span class="pcb">Copy</span></div>
+<pre>Below are 3 things I wrote myself: [paste an email, a caption and a text message you sent].
+
+Study how I write: my sentence length, the words I use a lot, how I open and close, my tone and anything I never do. Then give me my "Voice DNA": 5 short rules ChatGPT should follow to sound exactly like me. Write them so I can paste them straight into my custom instructions, under 400 characters total.</pre></div>
+  <h3 style="margin-top:12px">The "Interview me" prompt</h3>
+  <p class="muted" style="font-size:9.8pt;margin-bottom:8px">For when you don't know what to write.</p>
+  <div class="pc"><div class="pch"><span class="pcl">Prompt 3 · Copy &amp; paste</span><span class="pcb">Copy</span></div>
+<pre>I want to set up my ChatGPT custom instructions. Interview me first. Ask me 10 questions, 1 at a time, about my work, my customers, my goals, how I like answers and what annoys me. Wait for each answer. Then write my custom instructions with these sections: About me, My customer, How to answer me, Never do this, When in doubt. Keep it under 1,500 characters.</pre></div>
+  <h3 style="margin-top:12px">The audit prompt</h3>
+  <p class="muted" style="font-size:9.8pt;margin-bottom:8px">Already have instructions? Make them sharper.</p>
+  <div class="pc"><div class="pch"><span class="pcl">Prompt 4 · Copy &amp; paste</span><span class="pcb">Copy</span></div>
+<pre>Here are my custom instructions: [paste them]. Find any rules that are vague, repeat each other or contradict each other. Show me what you would change and why, in a short list. Then give me the improved version, under [1,500 / 5,000] characters.</pre></div>
+  <div class="foot"><span>lisahaven.co</span><span>✦</span><span>04 / 07</span></div>
+</div>
+
+<!-- PAGE 4b -->
+<div class="page">
+  <div class="top"></div>
+  <div class="nav"><div class="logo">Lisa <i>Haven</i></div><div class="navr">ChatGPT Cheat Sheet</div></div>
+  <h2>8 power rules <i>worth stealing</i></h2>
+  <p class="muted" style="margin-bottom:10px">Add the ones you love to the bottom of your instructions.</p>
+  <div class="cols">
+    <div>
+      <div class="item"><div class="big">01</div><div><h3>Shortcut codes</h3><p>"When I type /short, answer in 3 bullets. /voice, rewrite it in my voice. /plan, give me numbered steps."</p></div></div>
+      <div class="item"><div class="big">02</div><div><h3>Push back on me</h3><p>"If my idea has a weak spot, tell me before you help. Be kind, but be honest."</p></div></div>
+      <div class="item"><div class="big">03</div><div><h3>Show your confidence</h3><p>"When you give me a number or a fact, tell me how sure you are and where it came from."</p></div></div>
+      <div class="item"><div class="big">04</div><div><h3>1 next step</h3><p>"End every answer with the 1 next step I should take today."</p></div></div>
+    </div>
+    <div>
+      <div class="item"><div class="big">05</div><div><h3>Options, not 1 answer</h3><p>"For anything creative, give me 3 options and tell me which 1 you would pick."</p></div></div>
+      <div class="item"><div class="big">06</div><div><h3>Protect my time</h3><p>"If a task will take me more than 30 minutes, show me a faster way first."</p></div></div>
+      <div class="item"><div class="big">07</div><div><h3>My banned words</h3><p>"Never use these words: [elevate, unleash, game-changer, delve]."</p></div></div>
+      <div class="item"><div class="big">08</div><div><h3>Monthly glow-up</h3><p>Once a month, ask: "Based on our chats, what 3 changes should I make to my custom instructions?"</p></div></div>
+    </div>
+  </div>
+  <div class="rule" style="margin:0.3in 0"></div>
+  <h2>The <i>60 second</i> test</h2>
+  <p>Open a new chat and ask these 3 questions. If the answers already sound like you, it's working.</p>
+  <ol class="clean" style="margin-top:8px"><li>"Write a 2 line caption about my business."</li><li>"What should I focus on this week?"</li><li>"/short Explain my offer to a stranger."</li></ol>
+  <div class="foot"><span>lisahaven.co</span><span>✦</span><span>05 / 07</span></div>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page">
+  <div class="top"></div>
+  <div class="nav"><div class="logo">Lisa <i>Haven</i></div><div class="navr">ChatGPT Cheat Sheet</div></div>
+  <h2>3 ready-made sets. <i>Just paste.</i></h2>
+  <p class="muted" style="margin-bottom:14px">Pick the 1 closest to your life, change the brackets and save.</p>
+  <div class="pc"><div class="pch"><span class="pcl">Set 1 · The mom running a business and a home</span><span class="pcb">Copy</span></div>
+<pre>I run [business] and a busy home with [number] kids. My time comes in 10 to 20 minute blocks. Give me the answer first, in short bullets. For home tasks, think meal plans, school weeks and budgets. For work, think quick wins I can finish today. Never give me a plan that needs more than 1 hour a day.</pre></div>
+  <div class="pc" style="margin-top:10px"><div class="pch"><span class="pcl">Set 2 · The product seller</span><span class="pcb">Copy</span></div>
+<pre>I sell [product] to [customer] on [Shopify / Etsy / Amazon / TikTok Shop]. Write like a friend recommending something she loves, not an ad. For product copy, lead with the feeling, then the benefit, then 1 proof. Always think about margins and shipping costs before you suggest anything.</pre></div>
+  <div class="pc" style="margin-top:10px"><div class="pch"><span class="pcl">Set 3 · The coach or service provider</span><span class="pcb">Copy</span></div>
+<pre>I help [who] with [result]. My offer is [offer and price]. Sound warm and expert, never salesy. When I ask for content, tie it back to 1 problem my client has. When I ask for emails, keep them under 150 words and end with 1 clear question.</pre></div>
+  <p style="margin-top:16px;font-size:9.8pt" class="muted"><b style="color:#0A0A0A">Keep it private.</b> No passwords, account numbers, home address or details about your kids. Treat it like a public bio.</p>
+  <div class="foot"><span>More guides at lisahaven.co</span><span>✦</span><span>06 / 07</span></div>
+</div>
+
+<div class="page">
+  <div class="top"></div>
+  <div class="nav"><div class="logo">Lisa <i>Haven</i></div><div class="navr">ChatGPT Cheat Sheet</div></div>
+  <h2>Same question. <i>Different answer.</i></h2>
+  <div class="cols">
+    <div><h3 style="color:#9A8A8D">Without it</h3><p>"Write a caption for my new product" gets you something long, generic and full of words like "elevate." It reads like a press release.</p></div>
+    <div><h3>With it</h3><p>ChatGPT already knows your customer and your voice. The first draft is short, sounds like you and needs only a small edit.</p></div>
+  </div>
+  <div class="rule" style="margin:0.4in 0"></div>
+  <h2>Your <i>next step</i></h2>
+  <p>Set aside 10 minutes tonight. Copy the template, fill in the brackets and save it. Then ask ChatGPT the same question you asked yesterday and compare the answers. You'll feel the difference right away.</p>
+  <div class="rule" style="margin:0.34in 0 0.3in"></div>
+  <h2>Hi, I'm <i>Lisa</i></h2>
+  <p>A woman of faith, a mom of 3 and the founder of 3 businesses I run with AI: VIXA, HAVENLY and LUMAPROMPT.AI.</p>
+  <p style="margin-top:8px">lisahaven.co is my online journal, where I share exactly how I do it, wins and lessons included.</p>
+  <p style="margin-top:8px"><b>Have a question?</b> I love getting to know people, and I'm always here. Email me at <b style="color:#8A4A57">hello@lisahaven.co</b> or say hi on the blog.</p>
+  <div style="text-align:center;margin-top:0.3in">
+    
+    <div style="width:128px;height:128px;border-radius:50%;overflow:hidden;margin:0 auto;border:2px solid #E3C3C9;padding:3px;background:#F2EDE6"><img src="lisa-circle.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:50%;display:block"></div>
+    <p class="muted" style="font-size:11.5pt;margin-top:20px">With love and faith,</p>
+    <div style="font-family:'PF';font-style:italic;font-size:36pt;color:#C47E8A;line-height:1.15;margin-top:4px">Lisa</div>
+    <div class="meta" style="color:#9A8A8D;font-weight:600;font-size:7.8pt;margin-top:10px">3x Founder &nbsp;·&nbsp; Mom of 3</div>
+  </div>
+  <div class="foot"><span>More guides at lisahaven.co</span><span>✦</span><span>07 / 07</span></div>
+</div>
+</body></html>
