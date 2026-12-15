@@ -18,7 +18,9 @@ draft: false
 
 I am taking my 2 oldest daughters, Vivi and Mili, to New York for Christmas. 4 days, 3 girls, the city all lit up.
 
-And I planned almost the whole thing in 1 evening, talking to AI while I played with my toddler.
+This is our third Christmas in New York, and I'm making it a tradition for my girls. But here's the thing: I'm not from New York. I don't know all the great restaurants, and I didn't want to spend hours on Google, reading reviews and digging through Reddit to find out what people really think.
+
+So I sat down one evening and just talked to AI, the same way I'd talk to a friend. That was it. It did the research, found what's trending, and planned almost the whole trip.
 
 So here is the short answer on how to plan a trip with AI: **tell it your dates, your hotel and what your family loves, let it build the day by day plan, then let it do the clicking for you: reservations, appointments and tickets.** You only step in for the parts that need you, like adding your card.
 
@@ -58,6 +60,8 @@ Before anything else, give AI the things that don't change: your dates, flights,
 ### 2. Tell it what your family loves
 
 This is where the plan becomes yours. I said my girls want blowouts close to the hotel, a photo shoot in DUMBO with the brick buildings and the Manhattan Bridge, skating at Rockefeller Center, trending hot chocolate, cookies, pizza and 3 hours of shopping on Fifth Avenue. I also told it when I was busy, so it planned around me.
+
+For dinners, I was very specific. I like upscale, sophisticated places with a nice bar, great drinks, great food and a good vibe. So I asked for the best steakhouse, the best Italian spot and the best sushi restaurant in the city. 1 of its picks is a favorite of mine back home in Miami, so I was excited to try the New York one. Another, COTE, I had never been to, and it sounds amazing. That alone saved me so much time.
 
 ### 3. Let it build the day by day plan
 
