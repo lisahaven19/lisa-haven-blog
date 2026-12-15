@@ -1,10 +1,10 @@
 ---
 title: "How to Plan a Trip With AI: Our NYC Christmas"
-category: AI & Tech
+category: Travel
 emoji: 🗽
 date: 2026-12-14T23:00:00.000-05:00
-readTime: 7 min read
-excerpt: "I planned our whole New York Christmas trip with AI: the itinerary, 5 restaurant reservations, blowouts for my girls and a page they can open on their phones. Here is exactly how, step by step."
+readTime: 8 min read
+excerpt: "I planned our whole New York Christmas trip with AI: the itinerary, 5 restaurant reservations, blowouts for my girls and a page they can open on their phones. Here is how, plus 5 prompts to find the best spots."
 image: /images/uploads/how-to-plan-a-trip-with-ai-lisa.jpg
 video: /images/uploads/how-to-plan-a-trip-with-ai.mp4
 cardVideo: /images/uploads/how-to-plan-a-trip-with-ai-card-top.mp4
@@ -22,9 +22,9 @@ And I planned almost the whole thing in 1 evening, talking to AI while I played 
 
 So here is the short answer on how to plan a trip with AI: **tell it your dates, your hotel and what your family loves, let it build the day by day plan, then let it do the clicking for you: reservations, appointments and tickets.** You only step in for the parts that need you, like adding your card.
 
-Below is exactly how I did it, the prompt you can copy, and what AI still can't do for you.
+Below is exactly how I did it, the prompts you can copy to find the best spots in any city, and what AI still can't do for you. And once we're back, I'll share photos from the trip and how every stop actually went.
 
-<div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;"><div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div><div style="margin-top:8px;line-height:1.6;">A screen recording of AI updating our itinerary live, the 5 steps I followed, a chart of what got booked, the copy and paste prompt, and the 3 things AI could not do for me.</div></div>
+<div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;"><div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div><div style="margin-top:8px;line-height:1.6;">A screen recording of AI updating our itinerary live, a video of it booking the girls' blowouts, the 5 steps I followed, a chart of what got booked, 5 copy and paste prompts for finding the best spots, and the 3 things AI could not do for me.</div></div>
 
 **Key takeaways**
 
@@ -81,7 +81,7 @@ I did not want a boring list. So I asked for a beautiful trip page with photos o
 
 ## The prompt I would use
 
-Copy this, fill in the blanks, and paste it into Claude or ChatGPT.
+Copy this, fill in the blanks, and paste it into Claude or ChatGPT. It builds the whole plan in 1 go.
 
 ```prompt
 Plan a [number] day trip to [city] for [who is coming, with ages].
@@ -93,6 +93,40 @@ Times I am busy: [any appointments].
 Budget feel: [easy, medium or splurge].
 
 Give me a day by day plan with times, in the order that makes the most sense for walking and traffic. For every meal, give 2 restaurant options near where we will be, with the reservation site. Flag anything that sells out, like tickets at sunset, so I can book it first.
+```
+
+## 5 prompts to find the best spots in any city
+
+This is how I found the places on our list. Swap in your city, your hotel and your dates.
+
+### Find restaurants near where you'll be
+
+```prompt
+I'm staying at [hotel] in [city] on [dates] with [who]. Find 5 restaurants within a 10 minute walk or short ride that are great for [lunch or dinner], with a [vibe, like cozy, trendy or fancy] feel. For each one, tell me the reservation site, how hard it is to get a table, and 1 dish to order.
+```
+
+### Find a backup when your first pick is full
+
+```prompt
+[Restaurant] is fully booked on [date]. Find me 3 restaurants with the same feel and food, that still have a table for [number] around [time]. Tell me why each one is a good match.
+```
+
+### Find the photo spots
+
+```prompt
+We want the best photo spots in [city] for [season or holiday]. Give me 6 spots with the best time of day for each, how crowded it gets, and how close each one is to [hotel].
+```
+
+### Find the treats everyone is talking about
+
+```prompt
+What are the most talked about [hot chocolate, desserts, pizza or coffee] spots in [city] right now? Give me 5, what to order at each, and which ones are worth the line.
+```
+
+### Find appointments close to your hotel
+
+```prompt
+Find [blowouts, a spa or nails] within a 5 minute walk of [hotel] in [city], open on [date] around [time], for [number] people. Rank them by reviews and tell me how to book.
 ```
 
 If you want more prompts like this one, written by real human experts and built for women, [get free early access to LUMAPROMPT.AI](https://www.lumaprompt.ai/?ref=blog-plan-a-trip-with-ai).
