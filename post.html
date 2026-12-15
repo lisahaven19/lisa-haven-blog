@@ -237,11 +237,6 @@
     .post-photo video { position:relative; z-index:1; display:block; width:100%; height:auto; }
     .sound-btn { position:absolute; z-index:2; right:12px; bottom:12px; width:34px; height:34px; display:flex; align-items:center; justify-content:center; padding:0; background:rgba(10,10,10,0.6); color:#F2EDE6; border:1px solid rgba(232,196,203,0.45); border-radius:50%; font-size:15px; line-height:1; cursor:pointer; backdrop-filter:blur(6px); }
     .sound-btn:hover { background:#0A0A0A; }
-    .tap-sound { position:absolute; z-index:3; left:50%; bottom:22px; transform:translateX(-50%); display:inline-flex; align-items:center; gap:9px; padding:11px 20px; border-radius:100px; border:1px solid rgba(232,196,203,.6); background:rgba(10,10,10,.72); color:#F6E9EB; font:600 12px Inter,sans-serif; letter-spacing:.14em; text-transform:uppercase; cursor:pointer; backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); box-shadow:0 10px 30px rgba(0,0,0,.35); animation:tapPulse 2.2s ease-in-out infinite; white-space:nowrap; }
-    .tap-sound:hover { background:#0A0A0A; }
-    .tap-sound[hidden] { display:none; }
-    @keyframes tapPulse { 0%,100% { box-shadow:0 10px 30px rgba(0,0,0,.35), 0 0 0 0 rgba(196,126,138,.55); } 50% { box-shadow:0 10px 30px rgba(0,0,0,.35), 0 0 0 10px rgba(196,126,138,0); } }
-    @media (prefers-reduced-motion: reduce) { .tap-sound { animation:none; } }
     .video-tease { text-align:center; margin:0 auto 12px; font:600 12px/1.4 Inter,sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#C47E8A; }
     .post-video video { -webkit-user-select:none; user-select:none; }
 
@@ -1085,7 +1080,7 @@
         const d = new Date(post.date);
         const dateStr = d.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
         const photo = post.video
-          ? (post.videoTease ? `<p class="video-tease">&#10022; ${esc(post.videoTease)}</p>` : '') + `<div class="post-photo post-video"><video data-lsrc="${esc(post.video)}"${post.image ? ` poster="${esc(post.image)}"` : ''} autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate noremoteplayback" aria-label="${esc(post.title)}"></video><button type="button" class="sound-btn" aria-label="Turn sound on">&#128263;</button><button type="button" class="tap-sound" aria-label="Tap for sound">&#128266; Tap for sound</button></div>`
+          ? (post.videoTease ? `<p class="video-tease">&#10022; ${esc(post.videoTease)}</p>` : '') + `<div class="post-photo post-video"><video data-lsrc="${esc(post.video)}"${post.image ? ` poster="${esc(post.image)}"` : ''} autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate noremoteplayback" aria-label="${esc(post.title)}"></video><button type="button" class="sound-btn" aria-label="Turn sound on">&#128263;</button></div>`
           : (post.image ? `<div class="post-photo"><img src="${esc(post.image)}" alt="${esc(post.title)}"></div>` : '');
 
         let bodyHtml = post.body && post.body.trim() ? marked.parse(post.body) : '<p><em>Full story coming soon. Stay tuned! ✨</em></p>';
@@ -1308,8 +1303,6 @@
     }, true);
     // Footer scroll reveal (for elements already in DOM)
     document.addEventListener('click', function (e) {
-      const ts = e.target.closest('.tap-sound');
-      if (ts) { const tv = ts.parentElement.querySelector('video'); if (tv) { tv.dataset.userMuted = '0'; tv.muted = false; tv.play().catch(function(){}); lhSoundIcon(ts.parentElement.querySelector('.sound-btn'), true); } return; }
       const b = e.target.closest('.sound-btn'); if (!b) return;
       const v = b.parentElement.querySelector('video'); if (!v) return;
       if (v.muted) { v.muted = false; v.play(); lhSoundIcon(b, true); }
@@ -1317,7 +1310,7 @@
     });
     // Top video: try to play with sound on. Browsers block sound until the reader taps,
     // so if blocked it plays muted and turns the sound on at the reader's first tap or key press.
-    function lhSoundIcon(b, on) { if (!b) return; var tp = b.parentElement && b.parentElement.querySelector('.tap-sound'); if (tp) tp.hidden = !!on; b.innerHTML = on ? '&#128266;' : '&#128263;'; b.setAttribute('aria-label', on ? 'Turn sound off' : 'Turn sound on'); }
+    function lhSoundIcon(b, on) { if (!b) return; b.innerHTML = on ? '&#128266;' : '&#128263;'; b.setAttribute('aria-label', on ? 'Turn sound off' : 'Turn sound on'); }
     (function () {
       let tries = 0;
       const t = setInterval(function () {
