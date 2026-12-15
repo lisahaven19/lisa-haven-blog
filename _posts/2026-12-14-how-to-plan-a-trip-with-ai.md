@@ -3,7 +3,7 @@ title: "How to Plan a Trip With AI: Our NYC Christmas"
 category: Travel
 emoji: 🗽
 date: 2026-12-14T23:00:00.000-05:00
-readTime: 8 min read
+readTime: 9 min read
 excerpt: "I planned our whole New York Christmas trip with AI: the itinerary, 5 restaurant reservations, blowouts for my girls and a page they can open on their phones. Here is how, plus 5 prompts to find the best spots."
 image: /images/uploads/how-to-plan-a-trip-with-ai-lisa.jpg
 video: /images/uploads/how-to-plan-a-trip-with-ai.mp4
@@ -185,6 +185,12 @@ I want to be honest, because this is not magic.
 3. **It can't beat a sold out time.** Sunset at SUMMIT was gone on every day we are there. You still have to plan early for the popular stuff.
 
 My rule: let AI do the searching, the comparing and the clicking. You make the final calls.
+
+## My best tip if this is your first time
+
+Just start talking to it like you'd talk to a normal person. You don't need fancy words or the perfect prompt. Tell it where you're going and who's coming, and ask it to create things for you: the plan, the list, the page, the bookings.
+
+That's really all I did.
 
 ## The part I'm most excited for
 
