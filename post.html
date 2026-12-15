@@ -235,8 +235,11 @@
     .post-photo.post-video { width:fit-content; max-width:100%; margin:0 auto 28px; }
     .post-photo.post-video video { width:auto; max-width:100%; max-height:78vh; }
     .post-photo video { position:relative; z-index:1; display:block; width:100%; height:auto; }
-    .sound-btn { position:absolute; z-index:2; right:12px; bottom:12px; width:34px; height:34px; display:flex; align-items:center; justify-content:center; padding:0; background:rgba(10,10,10,0.6); color:#F2EDE6; border:1px solid rgba(232,196,203,0.45); border-radius:50%; font-size:15px; line-height:1; cursor:pointer; backdrop-filter:blur(6px); }
-    .sound-btn:hover { background:#0A0A0A; }
+    .sound-btn { position:absolute; z-index:2; right:14px; bottom:18px; width:50px; height:50px; display:flex; align-items:center; justify-content:center; padding:0; color:#fff; font-size:20px; line-height:1; cursor:pointer; border-radius:50%; border:2px solid rgba(255,255,255,.75); background:radial-gradient(circle at 32% 28%, #FBE3E8 0%, #E3A3AF 32%, #C47E8A 62%, #8A4A57 100%); box-shadow:inset 0 3px 4px rgba(255,255,255,.65), inset 0 -4px 7px rgba(61,30,37,.4), 0 5px 0 #6E3441, 0 10px 22px rgba(0,0,0,.38), 0 0 0 0 rgba(232,169,181,.6); text-shadow:0 1px 2px rgba(61,30,37,.5); transition:transform .15s ease, box-shadow .15s ease; animation:sndGlow 2.6s ease-in-out infinite; }
+    .sound-btn:hover { transform:translateY(-2px); }
+    .sound-btn:active { transform:translateY(4px); box-shadow:inset 0 3px 4px rgba(255,255,255,.65), inset 0 -3px 6px rgba(61,30,37,.4), 0 1px 0 #6E3441, 0 4px 10px rgba(0,0,0,.35); }
+    @keyframes sndGlow { 0%,100% { box-shadow:inset 0 3px 4px rgba(255,255,255,.65), inset 0 -4px 7px rgba(61,30,37,.4), 0 5px 0 #6E3441, 0 10px 22px rgba(0,0,0,.38), 0 0 0 0 rgba(232,169,181,.6); } 50% { box-shadow:inset 0 3px 4px rgba(255,255,255,.65), inset 0 -4px 7px rgba(61,30,37,.4), 0 5px 0 #6E3441, 0 10px 22px rgba(0,0,0,.38), 0 0 0 9px rgba(232,169,181,0); } }
+    @media (prefers-reduced-motion: reduce) { .sound-btn { animation:none; } }
     .video-tease { text-align:center; margin:0 auto 12px; font:600 12px/1.4 Inter,sans-serif; letter-spacing:0.14em; text-transform:uppercase; color:#C47E8A; }
     .post-video video { -webkit-user-select:none; user-select:none; }
 
@@ -1080,7 +1083,7 @@
         const d = new Date(post.date);
         const dateStr = d.toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' });
         const photo = post.video
-          ? (post.videoTease ? `<p class="video-tease">&#10022; ${esc(post.videoTease)}</p>` : '') + `<div class="post-photo post-video"><video data-lsrc="${esc(post.video)}"${post.image ? ` poster="${esc(post.image)}"` : ''} autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate noremoteplayback" aria-label="${esc(post.title)}"></video><button type="button" class="sound-btn" aria-label="Turn sound on">&#128263;</button></div>`
+          ? (post.videoTease ? `<p class="video-tease">&#10022; ${esc(post.videoTease)}</p>` : '') + `<div class="post-photo post-video"><video data-lsrc="${esc(post.video)}"${post.image ? ` poster="${esc(post.image)}"` : ''} autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate noremoteplayback" aria-label="${esc(post.title)}"></video><button type="button" class="sound-btn" aria-label="Turn sound on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#fff"/><path d="M17 9l5 6M22 9l-5 6"/></svg></button></div>`
           : (post.image ? `<div class="post-photo"><img src="${esc(post.image)}" alt="${esc(post.title)}"></div>` : '');
 
         let bodyHtml = post.body && post.body.trim() ? marked.parse(post.body) : '<p><em>Full story coming soon. Stay tuned! ✨</em></p>';
@@ -1310,7 +1313,7 @@
     });
     // Top video: try to play with sound on. Browsers block sound until the reader taps,
     // so if blocked it plays muted and turns the sound on at the reader's first tap or key press.
-    function lhSoundIcon(b, on) { if (!b) return; b.innerHTML = on ? '&#128266;' : '&#128263;'; b.setAttribute('aria-label', on ? 'Turn sound off' : 'Turn sound on'); }
+    function lhSoundIcon(b, on) { if (!b) return; b.innerHTML = on ? '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#fff"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>' : '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="#fff"/><path d="M17 9l5 6M22 9l-5 6"/></svg>'; b.setAttribute('aria-label', on ? 'Turn sound off' : 'Turn sound on'); }
     (function () {
       let tries = 0;
       const t = setInterval(function () {
