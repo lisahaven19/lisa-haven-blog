@@ -147,6 +147,14 @@ I want to be honest, because this is not magic.
 
 My rule: let AI do the searching, the comparing and the clicking. You make the final calls.
 
+## The part I'm most excited for
+
+Honestly? The whole trip. New York is so beautiful at Christmas, and it's just so much fun to be there.
+
+I'm not even going to shop for myself. I want to enjoy the restaurants, walk around the city and watch my girls be happy. That's what makes me happy. They're girly girls, feminine just like me, and we have the best time trying everything: the cookies, the hot chocolate, the restaurants, all of it.
+
+That's the real reason I let AI do the planning. It gave me my time back, so I can spend it on them.
+
 ## FAQ
 
 **Is it safe to let AI book things for you?**
