@@ -20,7 +20,9 @@ I am taking my 2 oldest daughters, Vivi and Mili, to New York for Christmas. 4 d
 
 This is our third Christmas in New York, and I'm making it a tradition for my girls. But here's the thing: I'm not from New York. I don't know all the great restaurants, and I didn't want to spend hours on Google, reading reviews and digging through Reddit to find out what people really think.
 
-So I sat down one evening and just talked to AI, the same way I'd talk to a friend. That was it. It did the research, found what's trending, and planned almost the whole trip.
+And honestly, I'm not a planner. Planning a whole trip overwhelms me, and I already have a lot on my plate.
+
+So I sat down one evening and just talked to AI, the same way I'd talk to a friend. I even gave mine a name: Alma, my BFF. That was it. It did the research, found what's trending, and planned almost the whole trip.
 
 So here is the short answer on how to plan a trip with AI: **tell it your dates, your hotel and what your family loves, let it build the day by day plan, then let it do the clicking for you: reservations, appointments and tickets.** You only step in for the parts that need you, like adding your card.
 
@@ -69,7 +71,7 @@ Then I asked for the top things to do with teens, and what they love to eat: the
 
 The small questions add up fast. I asked how long it takes to get from the airport to our hotel. Normally I'd pull up my itinerary, find the flight, then Google the drive. AI answered in 2 seconds, because it already knew our plan.
 
-AI put everything in order so it actually works: lunch right before the DUMBO photos so we are already there, shopping on our last full day so we are not carrying bags all trip, and Christmas photos at Saks right as it gets dark and the windows light up.
+This is where it really shines. It strategized the whole trip by timing, which is the part I always struggle with. AI put everything in order so it actually works: lunch right before the DUMBO photos so we are already there, shopping on our last full day so we are not carrying bags all trip, and Christmas photos at Saks right as it gets dark and the windows light up.
 
 ### 4. Let it make the bookings
 
