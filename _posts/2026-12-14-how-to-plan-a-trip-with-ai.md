@@ -79,6 +79,8 @@ Here it is booking the girls' blowouts at Drybar, right by our hotel. It picked 
 
 I did not want a boring list. So I asked for a beautiful trip page with photos of every place, a real drone video of Central Park at night at the top, and every reservation in 1 spot. Then I sent the girls the link. They open it on their phones and see the same plan I see.
 
+When they saw it, they said, "Oh my goodness, Mommy, how did you do that?" It was so cute.
+
 ## What AI booked for us
 
 <div class="wai-box"><div class="wai-eye">✦ ONE EVENING WITH AI</div><div class="wai-h">What got <em>booked</em></div><div class="wai-row"><div class="wai-lbl">Restaurants</div><div class="wai-track"><span class="wai-bar" style="--w:100%"></span></div><div class="wai-num">5</div></div><div class="wai-row"><div class="wai-lbl">Blowouts</div><div class="wai-track"><span class="wai-bar" style="--w:20%"></span></div><div class="wai-num">1</div></div><div class="wai-row"><div class="wai-lbl">Still to book</div><div class="wai-track"><span class="wai-bar" style="--w:40%"></span></div><div class="wai-num">2</div></div><div style="font-size:12.5px;color:#7A6E66;line-height:1.5;margin-top:4px">Our real trip: 6 of 8 bookings done in 1 evening. Still to book: SUMMIT tickets and skating at Rockefeller Center.</div></div>
