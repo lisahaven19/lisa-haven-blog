@@ -63,7 +63,11 @@ This is where the plan becomes yours. I said my girls want blowouts close to the
 
 For dinners, I was very specific. I like upscale, sophisticated places with a nice bar, great drinks, great food and a good vibe. So I asked for the best steakhouse, the best Italian spot and the best sushi restaurant in the city. 1 of its picks is a favorite of mine back home in Miami, so I was excited to try the New York one. Another, COTE, I had never been to, and it sounds amazing. That alone saved me so much time.
 
+Then I asked for the top things to do with teens, and what they love to eat: the best cookies, the best hot chocolate, the best pizza. I see so many of these places go viral on Instagram, and I save them, but there's so much information. AI helped me see it all in 1 place and strategize everything in about an hour.
+
 ### 3. Let it build the day by day plan
+
+The small questions add up fast. I asked how long it takes to get from the airport to our hotel. Normally I'd pull up my itinerary, find the flight, then Google the drive. AI answered in 2 seconds, because it already knew our plan.
 
 AI put everything in order so it actually works: lunch right before the DUMBO photos so we are already there, shopping on our last full day so we are not carrying bags all trip, and Christmas photos at Saks right as it gets dark and the windows light up.
 
@@ -71,7 +75,7 @@ AI put everything in order so it actually works: lunch right before the DUMBO ph
 
 I asked it to book dinners at 8 PM and lunches at 12 PM, for 3, on Resy when it could, because I have dining credits there. When our first pick for 1 night was full until January, it found a similar spot with a table open that night and booked that instead. When the sunset times at SUMMIT were sold out on all 3 days, it told me straight and gave me the next best time.
 
-Here it is booking the girls' blowouts at Drybar, right by our hotel. It picked the shop, the time and the service and left a note that they both have long hair. I added my card, and it finished the booking.
+I asked by voice: my daughters really want a blowout when we land, so find me a trendy place really close to the hotel, with skilled stylists who do a great job. It found Drybar, a brand everyone knows, within walking distance. The girls are so excited. Here it is booking their blowouts, right by our hotel. It picked the shop, the time and the service and left a note that they both have long hair. I added my card, and it finished the booking.
 
 <video src="/images/uploads/how-to-plan-a-trip-with-ai-booking-blowouts.mp4" poster="/images/uploads/how-to-plan-a-trip-with-ai-booking-blowouts-poster.jpg" autoplay muted loop playsinline controls style="width:100%;height:auto;display:block;margin:28px 0 10px;border-radius:16px;box-shadow:0 8px 24px rgba(10,10,10,.12);" aria-label="Screen recording of Claude booking 2 Drybar blowouts at the Thompson Central Park: it holds the appointment, reviews the details, accepts the policy and gets the You are all set confirmation."></video>
 
