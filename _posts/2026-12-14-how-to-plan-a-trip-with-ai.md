@@ -87,6 +87,18 @@ I did not want a boring list. So I asked for a beautiful trip page with photos o
 
 When they saw it, they said, "Oh my goodness, Mommy, how did you do that?" It was so cute.
 
+## How does AI find the best places?
+
+The pizza place alone would have taken me forever: Reddit, Google, asking friends. So I asked Alma how it actually finds this stuff. Here is the simple version.
+
+1. **It searches the web live.** When I ask for the best pizza in New York, it runs real searches right then and reads what comes back: food guides, best of lists, news about new spots and reviews.
+2. **It reads a lot, fast.** It looks across many sources at once and notices which places keep showing up, the way you would after hours of scrolling, just in seconds.
+3. **It mixes in what it already knows.** AI has learned a lot about cities, neighborhoods and well known restaurants, so it can tell what is near your hotel and what fits your vibe.
+4. **It checks the real thing.** For bookings, it opens the actual reservation sites in my browser and looks at the open times, so it isn't guessing.
+5. **It tailors it to you.** Because I told it I like upscale places with a great bar, it filtered everything through that.
+
+My tip: ask it to **show you its sources**, and double check anything important, like hours and prices, before you go. AI is fast, but it can still get things wrong.
+
 ## What AI booked for us
 
 <div class="wai-box"><div class="wai-eye">✦ ONE EVENING WITH AI</div><div class="wai-h">What got <em>booked</em></div><div class="wai-row"><div class="wai-lbl">Restaurants</div><div class="wai-track"><span class="wai-bar" style="--w:100%"></span></div><div class="wai-num">5</div></div><div class="wai-row"><div class="wai-lbl">Blowouts</div><div class="wai-track"><span class="wai-bar" style="--w:20%"></span></div><div class="wai-num">1</div></div><div class="wai-row"><div class="wai-lbl">Still to book</div><div class="wai-track"><span class="wai-bar" style="--w:40%"></span></div><div class="wai-num">2</div></div><div style="font-size:12.5px;color:#7A6E66;line-height:1.5;margin-top:4px">Our real trip: 6 of 8 bookings done in 1 evening. Still to book: SUMMIT tickets and skating at Rockefeller Center.</div></div>
