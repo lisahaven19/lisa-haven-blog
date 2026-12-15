@@ -97,6 +97,23 @@ The pizza place alone would have taken me forever: Reddit, Google, asking friend
 4. **It checks the real thing.** For bookings, it opens the actual reservation sites in my browser and looks at the open times, so it isn't guessing.
 5. **It tailors it to you.** Because I told it I like upscale places with a great bar, it filtered everything through that.
 
+### I tested it: the best pizza in New York
+
+To show you what that really looks like, I asked AI to research 1 question for this post: where is the best pizza in New York? Here is exactly what it did, in a few minutes.
+
+<div class="wai-box"><div class="wai-eye">✦ 1 QUESTION, REAL RESEARCH</div><div class="wai-h">How AI found the <em>best pizza</em></div><div class="wai-row"><div class="wai-lbl">Search results</div><div class="wai-track"><span class="wai-bar" style="--w:100%"></span></div><div class="wai-num">111</div></div><div class="wai-row"><div class="wai-lbl">Pizzeria mentions</div><div class="wai-track"><span class="wai-bar" style="--w:87%"></span></div><div class="wai-num">97</div></div><div class="wai-row"><div class="wai-lbl">Different pizzerias</div><div class="wai-track"><span class="wai-bar" style="--w:53%"></span></div><div class="wai-num">59</div></div><div class="wai-row"><div class="wai-lbl">Websites</div><div class="wai-track"><span class="wai-bar" style="--w:27%"></span></div><div class="wai-num">30</div></div><div class="wai-row"><div class="wai-lbl">Searches</div><div class="wai-track"><span class="wai-bar" style="--w:5%"></span></div><div class="wai-num">6</div></div><div style="font-size:12.5px;color:#7A6E66;line-height:1.5;margin-top:4px">My test on December 14, 2026. Then it read 6 top lists in full and counted which pizzerias showed up the most.</div></div>
+
+It read these 6 lists in full: [Time Out](https://www.timeout.com/newyork/restaurants/best-new-york-pizza), [The Infatuation](https://www.theinfatuation.com/new-york/guides/best-pizza-nyc), [Resy](https://blog.resy.com/ultimate-guides/best-pizza-nyc/), the [Michelin Guide](https://guide.michelin.com/us/en/best-of/the-best-pizza-in-new-york-city), the [50 Top Pizza USA 2026 ranking](https://www.timeout.com/newyork/news/una-pizza-napoletana-was-yet-again-named-the-best-pizzeria-in-the-u-s-but-lindustrie-won-in-the-slice-category-052926) and a [Reddit roundup](https://www.tastingtable.com/2223997/best-pizza-spot-new-york-city-l-industrie-pizzeria/) from a Redditor who went through more than 50 threads.
+
+The winners, by how many of the 6 lists they made:
+
+1. **L'Industrie Pizzeria:** on 5 of 6 lists, Reddit's favorite, and the top slice in the 50 Top Pizza USA 2026 ranking.
+2. **Una Pizza Napoletana:** on 4 of 6, and named the best pizzeria in the US on that same ranking.
+3. **Ops:** on 4 of 6.
+4. **Mama's Too, Scarr's, Rubirosa and Stretch:** on 3 of 6 each.
+
+That's the difference. 1 Reddit thread is 1 person's opinion. This was 30 websites and 59 pizzerias, compared in minutes. I could never do that on my own in 1 evening.
+
 My tip: ask it to **show you its sources**, and double check anything important, like hours and prices, before you go. AI is fast, but it can still get things wrong. Here is the exact line I use:
 
 ```prompt
