@@ -149,9 +149,9 @@ My rule: let AI do the searching, the comparing and the clicking. You make the f
 
 ## The part I'm most excited for
 
-Honestly? The whole trip. New York is so beautiful at Christmas, and it's just so much fun to be there.
+Honestly? The whole trip. Just hearing the words New York at Christmas makes me smile. New York in December feels like stepping into a movie, and watching my girls light up is the best part.
 
-I'm not even going to shop for myself. I want to enjoy the restaurants, walk around the city and watch my girls be happy. That's what makes me happy. They're girly girls, feminine just like me, and we have the best time trying everything: the cookies, the hot chocolate, the restaurants, all of it.
+I'm not even going to shop for myself. I want to enjoy the restaurants, walk around the city and watch my girls be happy. That's what makes me happy. They're girly girls, feminine just like me, and we have the best time trying everything: the cookies, the pizza, the restaurants, all of it. They love all the trendy stuff, like that hot chocolate with the toasted s'mores swirl on top. Obviously, I'm trying it too. I feel like a big kid when I travel with my teens.
 
 That's the real reason I let AI do the planning. It gave me my time back, so I can spend it on them.
 
