@@ -92,12 +92,16 @@ When they saw it, they said, "Oh my goodness, Mommy, how did you do that?" It wa
 The pizza place alone would have taken me forever: Reddit, Google, asking friends. So I asked Alma how it actually finds this stuff. Here is the simple version.
 
 1. **It searches the web live.** When I ask for the best pizza in New York, it runs real searches right then and reads what comes back: food guides, best of lists, news about new spots and reviews.
-2. **It reads a lot, fast.** It looks across many sources at once and notices which places keep showing up, the way you would after hours of scrolling, just in seconds.
+2. **It reads a lot, fast.** If you read 1 Reddit thread, you get 1 person's opinion. AI runs several searches and compares many sources at once: guides, review sites and threads. It notices which places keep showing up, the way you would after hours of scrolling, just in seconds.
 3. **It mixes in what it already knows.** AI has learned a lot about cities, neighborhoods and well known restaurants, so it can tell what is near your hotel and what fits your vibe.
 4. **It checks the real thing.** For bookings, it opens the actual reservation sites in my browser and looks at the open times, so it isn't guessing.
 5. **It tailors it to you.** Because I told it I like upscale places with a great bar, it filtered everything through that.
 
-My tip: ask it to **show you its sources**, and double check anything important, like hours and prices, before you go. AI is fast, but it can still get things wrong.
+My tip: ask it to **show you its sources**, and double check anything important, like hours and prices, before you go. AI is fast, but it can still get things wrong. Here is the exact line I use:
+
+```prompt
+List every website, review site and Reddit thread you used for this answer, with a link to each, and tell me which places came up the most.
+```
 
 ## What AI booked for us
 
