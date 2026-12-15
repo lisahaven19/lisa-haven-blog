@@ -67,6 +67,10 @@ AI put everything in order so it actually works: lunch right before the DUMBO ph
 
 I asked it to book dinners at 8 PM and lunches at 12 PM, for 3, on Resy when it could, because I have dining credits there. When our first pick for 1 night was full until January, it found a similar spot with a table open that night and booked that instead. When the sunset times at SUMMIT were sold out on all 3 days, it told me straight and gave me the next best time.
 
+Here it is booking the girls' blowouts at Drybar, right by our hotel. It picked the shop, the time and the service and left a note that they both have long hair. I added my card, and it finished the booking.
+
+<video src="/images/uploads/how-to-plan-a-trip-with-ai-booking-blowouts.mp4" poster="/images/uploads/how-to-plan-a-trip-with-ai-booking-blowouts-poster.jpg" autoplay muted loop playsinline controls style="width:100%;height:auto;display:block;margin:28px 0 10px;border-radius:16px;box-shadow:0 8px 24px rgba(10,10,10,.12);" aria-label="Screen recording of Claude booking 2 Drybar blowouts at the Thompson Central Park: it holds the appointment, reviews the details, accepts the policy and gets the You are all set confirmation."></video>
+
 ### 5. Turn it into a page you can share
 
 I did not want a boring list. So I asked for a beautiful trip page with photos of every place, a real drone video of Central Park at night at the top, and every reservation in 1 spot. Then I sent the girls the link. They open it on their phones and see the same plan I see.
