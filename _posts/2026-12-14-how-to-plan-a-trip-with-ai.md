@@ -1,0 +1,121 @@
+---
+title: "How to Plan a Trip With AI: Our NYC Christmas"
+category: AI & Tech
+emoji: 🗽
+date: 2026-12-14T23:00:00.000-05:00
+readTime: 7 min read
+excerpt: "I planned our whole New York Christmas trip with AI: the itinerary, 5 restaurant reservations, blowouts for my girls and a page they can open on their phones. Here is exactly how, step by step."
+image: /images/uploads/how-to-plan-a-trip-with-ai-lisa.jpg
+video: /images/uploads/how-to-plan-a-trip-with-ai.mp4
+cardVideo: /images/uploads/how-to-plan-a-trip-with-ai-card-top.mp4
+cardPhoto: /images/uploads/how-to-plan-a-trip-with-ai-lisa.jpg
+cover: /images/uploads/how-to-plan-a-trip-with-ai-cover.png
+seoTitle: "How to Plan a Trip With AI (My Real NYC Itinerary)"
+metaDescription: "How to plan a trip with AI, step by step: the itinerary, restaurant reservations, blowouts and a shareable trip page, all done with Claude for our NYC Christmas."
+draft: false
+---
+<style>.wai-box{margin:30px 0;background:#FDFBF7;border:1px solid #E8E1D8;border-radius:22px;padding:22px 20px}.wai-eye{font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700}.wai-h{font-family:'Playfair Display',serif;font-size:22px;font-weight:800;margin:6px 0 14px;color:#0A0A0A;line-height:1.25}.wai-h em{color:#C47E8A}.wai-row{display:flex;align-items:center;gap:12px;margin-bottom:14px}.wai-lbl{width:30%;font-size:14px;color:#0A0A0A;font-weight:600}.wai-track{flex:1;height:20px;background:#F2EDE6;border-radius:100px;overflow:hidden}.wai-bar{display:block;height:100%;width:var(--w);border-radius:100px;background:linear-gradient(90deg,#3D1E25,#C47E8A)}.wai-num{width:58px;text-align:right;font-family:'Playfair Display',serif;font-weight:800;font-size:17px;color:#0A0A0A}@supports (animation-timeline: view()){.wai-bar{animation:waiGrow linear both;animation-timeline:view();animation-range:entry 20% cover 45%}}@keyframes waiGrow{from{width:0}to{width:var(--w)}}@media (prefers-reduced-motion: reduce){.wai-bar{animation:none!important}}</style>
+
+I am taking my 2 oldest daughters, Vivi and Mili, to New York for Christmas. 4 days, 3 girls, the city all lit up.
+
+And I planned almost the whole thing in 1 evening, talking to AI while I played with my toddler.
+
+So here is the short answer on how to plan a trip with AI: **tell it your dates, your hotel and what your family loves, let it build the day by day plan, then let it do the clicking for you: reservations, appointments and tickets.** You only step in for the parts that need you, like adding your card.
+
+Below is exactly how I did it, the prompt you can copy, and what AI still can't do for you.
+
+<div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;"><div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div><div style="margin-top:8px;line-height:1.6;">A screen recording of AI updating our itinerary live, the 5 steps I followed, a chart of what got booked, the copy and paste prompt, and the 3 things AI could not do for me.</div></div>
+
+**Key takeaways**
+
+- AI is great at the boring parts of travel: comparing places, checking open tables and filling in booking forms.
+- The more you tell it about your family, the better the plan gets.
+- You stay in charge of payments. AI fills in the form, you add the card.
+- A shareable trip page beats a PDF. Everyone sees the same plan, and it updates.
+
+## Can AI really plan a whole trip?
+
+Yes, and it did more than I expected.
+
+I use Claude for this, mostly by voice. I told it our dates, our hotels and what the girls wanted: blowouts the day we land, photos in DUMBO, ice skating under the tree, the best hot chocolate in the city and a lot of shopping.
+
+It came back with a full day by day plan. Then I asked it to make the reservations. It opened the booking sites in my browser and filled everything in, the same way I would, just faster.
+
+You are in good company if you want to try this. In a January 2026 survey of US travelers, 96% of the people who had used AI to plan a trip said they would use it again ([TakeUp's report, via Hotel Management](https://www.hotelmanagement.net/tech/report-ai-planned-travel-surges-2026-growth-still-ahead)).
+
+## Watch it work: a live change to our itinerary
+
+This is the part I love. I asked out loud for 1 more stop, Christmas photos at the Saks windows, and the trip page updated in front of me.
+
+<video src="/images/uploads/how-to-plan-a-trip-with-ai-screen-recording.mp4" poster="/images/uploads/how-to-plan-a-trip-with-ai-screen-recording-poster.jpg" autoplay muted loop playsinline controls style="width:100%;height:auto;display:block;margin:28px 0 10px;border-radius:16px;box-shadow:0 8px 24px rgba(10,10,10,.12);" aria-label="Screen recording of Claude updating our New York trip page: a drone video over Central Park at the top, the 4 days with photos, the reservations section, and a new Christmas photo stop at Saks Fifth Avenue added live."></video>
+
+## How to plan a trip with AI in 5 steps
+
+### 1. Give it the facts first
+
+Before anything else, give AI the things that don't change: your dates, flights, hotels and who is coming. Mine was simple. We land Monday morning, stay at the Essex House by Central Park for 2 nights, move to the Thompson for the last night, and fly home early on Christmas Eve.
+
+### 2. Tell it what your family loves
+
+This is where the plan becomes yours. I said my girls want blowouts close to the hotel, a photo shoot in DUMBO with the brick buildings and the Manhattan Bridge, skating at Rockefeller Center, trending hot chocolate, cookies, pizza and 3 hours of shopping on Fifth Avenue. I also told it when I was busy, so it planned around me.
+
+### 3. Let it build the day by day plan
+
+AI put everything in order so it actually works: lunch right before the DUMBO photos so we are already there, shopping on our last full day so we are not carrying bags all trip, and Christmas photos at Saks right as it gets dark and the windows light up.
+
+### 4. Let it make the bookings
+
+I asked it to book dinners at 8 PM and lunches at 12 PM, for 3, on Resy when it could, because I have dining credits there. When our first pick for 1 night was full until January, it found a similar spot with a table open that night and booked that instead. When the sunset times at SUMMIT were sold out on all 3 days, it told me straight and gave me the next best time.
+
+### 5. Turn it into a page you can share
+
+I did not want a boring list. So I asked for a beautiful trip page with photos of every place, a real drone video of Central Park at night at the top, and every reservation in 1 spot. Then I sent the girls the link. They open it on their phones and see the same plan I see.
+
+## What AI booked for us
+
+<div class="wai-box"><div class="wai-eye">✦ ONE EVENING WITH AI</div><div class="wai-h">What got <em>booked</em></div><div class="wai-row"><div class="wai-lbl">Restaurants</div><div class="wai-track"><span class="wai-bar" style="--w:100%"></span></div><div class="wai-num">5</div></div><div class="wai-row"><div class="wai-lbl">Blowouts</div><div class="wai-track"><span class="wai-bar" style="--w:20%"></span></div><div class="wai-num">1</div></div><div class="wai-row"><div class="wai-lbl">Still to book</div><div class="wai-track"><span class="wai-bar" style="--w:40%"></span></div><div class="wai-num">2</div></div><div style="font-size:12.5px;color:#7A6E66;line-height:1.5;margin-top:4px">Our real trip: 6 of 8 bookings done in 1 evening. Still to book: SUMMIT tickets and skating at Rockefeller Center.</div></div>
+
+## The prompt I would use
+
+Copy this, fill in the blanks, and paste it into Claude or ChatGPT.
+
+```prompt
+Plan a [number] day trip to [city] for [who is coming, with ages].
+Dates: [dates]. Flights: [arrival and departure times].
+Hotels: [hotel names and which nights].
+We love: [3 to 5 things, like food, shopping, photos, spas].
+Must do: [your must do list].
+Times I am busy: [any appointments].
+Budget feel: [easy, medium or splurge].
+
+Give me a day by day plan with times, in the order that makes the most sense for walking and traffic. For every meal, give 2 restaurant options near where we will be, with the reservation site. Flag anything that sells out, like tickets at sunset, so I can book it first.
+```
+
+If you want more prompts like this one, written by real human experts and built for women, [get free early access to LUMAPROMPT.AI](https://www.lumaprompt.ai/?ref=blog-plan-a-trip-with-ai).
+
+## What AI can't do for you (yet)
+
+I want to be honest, because this is not magic.
+
+1. **It does not pay for you.** Every time, it stopped at the card. I added it myself. That is how it should be.
+2. **It can't make a full restaurant open up.** Our first choice for 1 night was booked until January. AI can set an alert and find a great backup, but it can't create a table.
+3. **It can't beat a sold out time.** Sunset at SUMMIT was gone on every day we are there. You still have to plan early for the popular stuff.
+
+My rule: let AI do the searching, the comparing and the clicking. You make the final calls.
+
+## FAQ
+
+**Is it safe to let AI book things for you?**
+I let it fill in the forms, but I add my own card and I check every booking before it goes through.
+
+**Which AI is best for planning a trip?**
+I use Claude because it can work in my browser and remember the whole plan. If you are not sure which one fits you, read [which AI should I use](/blog/which-ai-should-i-use/).
+
+**Do I need to know how to code?**
+No. I talk to it out loud, like a friend. Here is [how I use Claude voice mode](/blog/how-to-use-claude-voice-mode/) every day.
+
+Want better answers from any AI? Start with [how to ask ChatGPT better questions](/blog/how-to-ask-chatgpt-better-questions/).
+
+Your turn: would you let AI plan your next family trip? Tell me in the comments, and tell me where you are going.
+
+*"The world is a book, and those who do not travel read only one page."*
