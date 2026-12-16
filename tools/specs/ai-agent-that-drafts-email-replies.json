@@ -1,0 +1,30 @@
+{
+ "slug": "ai-agent-that-drafts-email-replies",
+ "category": "AI & Tech",
+ "cover": {
+  "title": "How to Create an AI Agent",
+  "accent": "That Drafts Your Emails",
+  "subtitle": "In your voice, every morning. You just hit send.",
+  "tagline": "How I do it with Claude."
+ },
+ "pins": [
+  {
+   "title": "My AI Writes My Emails",
+   "accent": "While I Do My Makeup",
+   "subtitle": "How Claude drafts every reply in my voice",
+   "tagline": "Mom of 3. 3 businesses. AI."
+  },
+  {
+   "title": "How I Answer",
+   "accent": "Thousands of Emails",
+   "subtitle": "My AI agent drafts. I read and hit send.",
+   "tagline": "Plus my 3 rules."
+  },
+  {
+   "title": "English Is My",
+   "accent": "Second Language",
+   "subtitle": "So AI drafts my emails, and I'm learning to write better",
+   "tagline": "Real story inside."
+  }
+ ]
+}
