@@ -308,6 +308,8 @@ try {
     { loc: SITE + '/shop', priority: '0.6' },
     { loc: SITE + '/press-kit', priority: '0.5' },
     { loc: SITE + '/contact', priority: '0.4' },
+    { loc: SITE + '/ai-quiz', priority: '0.6' },
+    { loc: SITE + '/ai-time-calculator', priority: '0.6' },
     { loc: SITE + '/privacy-policy', priority: '0.2' },
     { loc: SITE + '/disclosure', priority: '0.3' }
   ];
