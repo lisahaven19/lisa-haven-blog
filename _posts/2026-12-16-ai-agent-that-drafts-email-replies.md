@@ -21,7 +21,7 @@ And every morning, my replies are already written. In my voice. Waiting for me t
 
 Here is the short answer. **An AI agent that drafts your email replies reads every new email, checks if you already answered, and writes a reply in your voice as a draft.** It never sends anything. You read it, tweak it, and send it yourself.
 
-<div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;"><div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div><div style="margin-top:8px;line-height:1.6;">A screen recording of my agent writing a reply, what it does every morning, the mistake that made it better, my 3 rules, and the money math.</div></div>
+<div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;"><div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div><div style="margin-top:8px;line-height:1.6;">A 39 second video of how it works, a screen recording of my agent writing a reply, what it does every morning, the mistake that made it better, my 3 rules, and the money math.</div></div>
 
 **Key takeaways**
 
@@ -49,6 +49,12 @@ I set up a scheduled run in Claude, so this happens on its own every morning. Wh
 <div class="em-steps"><div class="em-step"><span class="em-n">1</span><div><b>Read every new email</b>In all my inboxes.</div></div><div class="em-step"><span class="em-n">2</span><div><b>Checked my Sent folder</b>So it never answers something I already answered.</div></div><div class="em-step"><span class="em-n">3</span><div><b>Written 1 reply in my voice</b>For each email that needs one.</div></div><div class="em-step"><span class="em-n">4</span><div><b>Left each reply as a draft</b>Open in Apple Mail, ready for me.</div></div><div class="em-step"><span class="em-n">5</span><div><b>Sent nothing</b>Not 1 email.</div></div></div>
 
 I open my laptop, read the drafts, change what I want, and hit send.
+
+## How it works, in 39 seconds
+
+Here is the whole morning, start to finish: the 7 AM scheduled run, the inbox check, the draft, and my real screen.
+
+<video src="https://userdata.jitter.video/a1bb2b69fc004b6685bbb13186bda894.mp4" autoplay muted loop playsinline controls preload="auto" style="width:100%;height:auto;display:block;margin:24px 0 10px;border-radius:16px;box-shadow:0 8px 24px rgba(10,10,10,.12);" aria-label="Explainer video: a scheduled run in Claude starts at 7 AM, reads the inbox, skips emails already answered, writes a reply draft in Apple Mail, then a real screen recording of Claude typing the reply. You read, you hit send."></video>
 
 ## Watch it draft a reply live
 
