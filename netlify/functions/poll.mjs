@@ -6,6 +6,7 @@ import { getStore } from '@netlify/blobs';
 
 const POLLS = {
   'ai-2026': ['chatgpt', 'claude', 'both', 'whats-claude'],
+  'more-of-2027': ['ai-howtos', 'behind-scenes', 'my-life'],
 };
 
 const json = (status, body) => new Response(JSON.stringify(body), {
