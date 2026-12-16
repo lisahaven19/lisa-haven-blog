@@ -50,3 +50,6 @@ For a new video: keep writing `video:` / `cardVideo:` as `/images/uploads/<name>
 ## Deep Rose for small text (Lisa approved, Dec 10, 2026)
 - Small rose text on light backgrounds uses Deep Rose `#8A4A57` (passes the 4.5 to 1 readability standard). `--rose-dark` is now `#8A4A57`.
 - Keep Dusty Rose `#C47E8A` for big headlines, accents and text on black. Never change the "Haven" logo gradient or the black to pink gradients.
+
+## Share card photo (Lisa's rule, Dec 16, 2026)
+- Every post thumbnail (share card) uses Lisa's white ruffles photo (`/images/uploads/hero-lisa-white.jpg`, the default `photo` in `tools/specs/share-cards.json`) unless she gives that post its own photo. New posts: leave `photo` off the card entry so the default is used.

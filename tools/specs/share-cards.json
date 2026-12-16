@@ -1,5 +1,5 @@
 {
-  "photo": "/images/uploads/hero-red.jpg",
+  "photo": "/images/uploads/hero-lisa-white.jpg",
   "cards": {
     "_site": {
       "eyebrow": "Lisa Haven · Founder blog",
@@ -292,6 +292,12 @@
       "accent": "with AI.",
       "sub": "Our NYC Christmas, planned and booked in 1 evening.",
       "photo": "/images/uploads/how-to-plan-a-trip-with-ai-lisa.jpg"
+    },
+    "ai-agent-that-drafts-email-replies": {
+      "eyebrow": "lisahaven.co · AI & Tech",
+      "title": "My AI agent drafts",
+      "accent": "all my email replies.",
+      "sub": "In my voice, every morning. I just hit send."
     }
   }
 }
