@@ -2218,21 +2218,69 @@
   .jr-pfoot{margin-top:14px;font-size:12.5px;color:rgba(255,255,255,.55);min-height:18px}
   @media(max-width:700px){.jr-poll{margin:0 14px 36px;padding:24px 18px}.jr-popts{grid-template-columns:1fr}}
   @media(prefers-reduced-motion:reduce){.jr-poll::after{animation:none}}
+
+  /* masthead motion (Dec 17, 2026) */
+  .jr{overflow-x:clip}.jr-mast{position:relative;isolation:isolate}
+  .jr-mast h1{position:relative;display:inline-block}
+  .jr-mast h1 .jl{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:jlUp .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .jr-mast h1 .jl:nth-child(1){animation-delay:.05s}.jr-mast h1 .jl:nth-child(2){animation-delay:.13s}.jr-mast h1 .jl:nth-child(3){animation-delay:.21s}
+  @keyframes jlUp{to{opacity:1;transform:none}}
+  .jr-mast h1 em{display:inline-block;background:linear-gradient(100deg,#8A4A57 0%,#C47E8A 30%,#F3D3D9 46%,#C47E8A 60%,#8A4A57 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .08em .12em 0;opacity:0;animation:jlIn 1.1s .35s cubic-bezier(.2,.8,.2,1) forwards,jlShine 5s 1.6s ease-in-out infinite}
+  @keyframes jlIn{from{opacity:0;transform:translateY(30px) scale(.96);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+  @keyframes jlShine{0%{background-position:100% 0}50%{background-position:0 0}100%{background-position:100% 0}}
+  .jr-swash{display:block;width:min(560px,70%);height:26px;margin:-4px auto 0}
+  .jr-swash path{fill:none;stroke:#C47E8A;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;animation:jrDraw 1.8s 1.1s cubic-bezier(.6,0,.2,1) forwards}
+  @keyframes jrDraw{to{stroke-dashoffset:0}}
+  .jr-spk{position:absolute;color:#C47E8A;pointer-events:none;opacity:0;animation:jrTw 3.6s ease-in-out infinite}
+  .jr-spk.a{top:150px;left:14%;font-size:22px;animation-delay:.4s}.jr-spk.b{top:210px;right:13%;font-size:30px;animation-delay:1.6s}
+  .jr-spk.c{top:330px;left:22%;font-size:14px;animation-delay:2.4s}.jr-spk.d{top:120px;right:27%;font-size:12px;animation-delay:3s}.jr-spk.e{top:360px;right:21%;font-size:18px;animation-delay:.9s}
+  @keyframes jrTw{0%,100%{opacity:0;transform:scale(.4) rotate(0)}45%,55%{opacity:.9;transform:scale(1.1) rotate(90deg)}}
+  .jr-orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none;z-index:-1;opacity:.55}
+  .jr-orb.o1{width:420px;height:420px;background:#F0D4D9;top:60px;left:8%;animation:jrDrift 14s ease-in-out infinite alternate}
+  .jr-orb.o2{width:340px;height:340px;background:#EADFD2;top:160px;right:6%;animation:jrDrift 17s ease-in-out infinite alternate-reverse}
+  @keyframes jrDrift{to{transform:translate(70px,40px) scale(1.15)}}
+  .jr-mast p{opacity:0;animation:jlUp .9s .9s cubic-bezier(.2,.8,.2,1) forwards;transform:translateY(16px)}
+  .jr-rule{transform:scaleX(0);animation:jrRule 1.4s 1.3s cubic-bezier(.6,0,.2,1) forwards}
+  @keyframes jrRule{to{transform:scaleX(1)}}
+  .jr-rule::after{animation:jrSpin 8s linear infinite}
+  @keyframes jrSpin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+  /* poll: make choices clearly tappable */
+  .jr-poll{border:1px solid rgba(232,196,203,.25)}
+  .jr-poll::before{content:"";position:absolute;inset:0;border-radius:22px;padding:2px;background:conic-gradient(from var(--pa,0deg),#3D1E25,#C47E8A,#F6E9EB,#C47E8A,#3D1E25);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:pollRing 6s linear infinite;pointer-events:none}
+  @property --pa{syntax:'<angle>';initial-value:0deg;inherits:false}
+  @keyframes pollRing{to{--pa:360deg}}
+  .jr-phint{display:inline-flex;align-items:center;gap:8px;margin:-8px 0 16px;font:500 13.5px Inter,sans-serif;color:#F6E9EB;background:rgba(196,126,138,.18);border:1px solid rgba(232,196,203,.4);padding:7px 14px;border-radius:100px}
+  .jr-phint i{font-style:normal;display:inline-block;animation:pollTap 1.4s ease-in-out infinite}
+  @keyframes pollTap{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+  .jr-popt{border:1.5px solid rgba(232,196,203,.55);background:rgba(255,255,255,.07);padding:16px 16px 58px;animation:pollGlow 3s ease-in-out infinite}
+  .jr-popt:nth-child(2){animation-delay:1s}.jr-popt:nth-child(3){animation-delay:2s}
+  @keyframes pollGlow{0%,100%{box-shadow:0 0 0 0 rgba(196,126,138,0)}50%{box-shadow:0 0 0 4px rgba(196,126,138,.28)}}
+  .jr-popt .vote{position:absolute;left:16px;right:16px;bottom:14px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:100px;background:linear-gradient(90deg,#8A4A57,#C47E8A);color:#fff;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;transition:transform .25s,box-shadow .25s}
+  .jr-popt .vote::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-sizing:border-box}
+  .jr-popt:hover:not([disabled]) .vote{transform:scale(1.04);box-shadow:0 8px 22px rgba(196,126,138,.45)}
+  .jr-popt:hover:not([disabled]){border-color:#E8C4CB;background:rgba(196,126,138,.16)}
+  .jr-poll.done .jr-popt{animation:none;padding-bottom:16px}.jr-poll.done .vote{display:none}.jr-poll.done .jr-phint{display:none}
+  .jr-popt.mine b::after{content:"  ✓ your vote";font:600 12px Inter,sans-serif;color:#E8C4CB;letter-spacing:.04em}
+  @media(prefers-reduced-motion:reduce){.jr-mast h1 .jl,.jr-mast h1 em,.jr-mast p{animation:none;opacity:1;transform:none;filter:none}.jr-swash path{animation:none;stroke-dashoffset:0}.jr-spk,.jr-orb,.jr-rule::after,.jr-poll::before,.jr-popt,.jr-phint i{animation:none}.jr-rule{animation:none;transform:none}.jr-spk{opacity:.6}}
   </style>
   <div class="jr" id="journal">
     <header class="jr-mast jr-in">
       <div class="jr-date"><span id="jrToday"></span><span>·</span><span id="jrCount">The Blog</span></div>
-      <h1>The <em>Journal.</em></h1>
+      <span class="jr-orb o1"></span><span class="jr-orb o2"></span>
+      <span class="jr-spk a">✦</span><span class="jr-spk b">✦</span><span class="jr-spk c">✦</span><span class="jr-spk d">✦</span><span class="jr-spk e">✦</span>
+      <h1><span class="jl">T</span><span class="jl">h</span><span class="jl">e</span> <em>Journal.</em></h1>
+      <svg class="jr-swash" viewBox="0 0 560 26" aria-hidden="true"><path d="M6 18 C 120 4, 220 4, 300 14 S 470 24, 554 8"/></svg>
       <p>Real notes on building 3 businesses with AI, being a mom of 3, faith, and the life in between. New stories every week.</p>
       <div class="jr-rule"></div>
     </header>
     <section class="jr-in"><div class="jr-poll" id="jrPoll" data-poll="more-of-2027">
       <span class="jr-eye">✦ Quick vote</span>
       <h2>What do you want to see <em>more of?</em></h2>
+      <div class="jr-phint"><i>↓</i> Tap 1 to vote and see the results</div>
       <div class="jr-popts">
-        <button type="button" class="jr-popt" data-choice="ai-howtos"><span class="fill"></span><b>More AI how-to posts</b><small>Step by step, so you can copy exactly what I do</small><span class="pct"></span></button>
-        <button type="button" class="jr-popt" data-choice="behind-scenes"><span class="fill"></span><b>Behind the scenes</b><small>How I build my 3 businesses, wins and mistakes</small><span class="pct"></span></button>
-        <button type="button" class="jr-popt" data-choice="mini-series"><span class="fill"></span><b>A mini series of my life</b><small>Short videos of my real days: 3 businesses, 3 daughters, faith and the gym</small><span class="pct"></span></button>
+        <button type="button" class="jr-popt" data-choice="ai-howtos"><span class="fill"></span><b>More AI how-to posts</b><small>Step by step, so you can copy exactly what I do</small><span class="pct"></span><span class="vote">Vote</span></button>
+        <button type="button" class="jr-popt" data-choice="behind-scenes"><span class="fill"></span><b>Behind the scenes</b><small>How I build my 3 businesses, wins and mistakes</small><span class="pct"></span><span class="vote">Vote</span></button>
+        <button type="button" class="jr-popt" data-choice="mini-series"><span class="fill"></span><b>A mini series of my life</b><small>Short videos of my real days: 3 businesses, 3 daughters, faith and the gym</small><span class="pct"></span><span class="vote">Vote</span></button>
       </div>
       <div class="jr-pfoot" id="jrPfoot">1 tap. I read every vote.</div>
     </div></section>

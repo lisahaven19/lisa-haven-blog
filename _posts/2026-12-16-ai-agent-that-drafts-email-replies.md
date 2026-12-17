@@ -7,8 +7,8 @@ readTime: 7 min read
 excerpt: "I get thousands of emails across 3 businesses. Every morning, Claude has my replies already written in my voice. Here is how my AI email agent works, the mistake that made it better, and my 3 rules."
 image: /images/uploads/ai-agent-that-drafts-email-replies-lisa.jpg
 video: /images/uploads/ai-agent-that-drafts-email-replies.mp4
-cardVideo: /images/uploads/ai-agent-that-drafts-email-replies-card-top.mp4
-cardPhoto: /images/uploads/ai-agent-that-drafts-email-replies-lisa.jpg
+cardVideo: /images/uploads/ai-agent-that-drafts-email-replies-card-hd.mp4
+cardPhoto: /images/uploads/ai-agent-that-drafts-email-replies-card-hd.jpg
 cover: /images/uploads/ai-agent-that-drafts-email-replies-cover.png
 seoTitle: "How to Create an AI Agent That Drafts Your Email Replies"
 metaDescription: "How to create an AI agent that drafts all your email replies in your voice. I use Claude every morning: it reads my inbox, writes drafts, and never sends."
