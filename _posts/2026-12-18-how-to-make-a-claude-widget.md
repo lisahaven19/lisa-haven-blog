@@ -1,17 +1,17 @@
 ---
-title: "How to Make a Claude Home Screen Widget in 5 Minutes"
+title: "How to Make a Claude Widget for Your Home Screen (4 Ideas + Prompts)"
 category: AI & Tech
 emoji: 📱
 date: 2026-12-18T12:00:00.000-05:00
 readTime: 7 min read
-excerpt: "Your phone's Home Screen can now run your whole business. Here is how to make your own Claude widget in 5 minutes, step by step, plus 4 widget ideas in 4 different styles with the exact prompts to copy."
+excerpt: "Your phone's Home Screen can now run your whole business. Here is how to make a Claude widget in 5 minutes, step by step, plus 4 widget ideas in 4 different styles with the exact prompts to copy."
 image: /images/uploads/how-to-make-a-claude-widget-card-hd.jpg
 video: /images/uploads/how-to-make-a-claude-widget.mp4
 cardVideo: /images/uploads/how-to-make-a-claude-widget-card-hd.mp4
 cardPhoto: /images/uploads/how-to-make-a-claude-widget-card-hd.jpg
 cover: /images/uploads/how-to-make-a-claude-widget-cover.png
-seoTitle: "How to Make a Claude Home Screen Widget in 5 Minutes"
-metaDescription: "How to make a Claude Home Screen widget on iPhone or Android in 5 minutes. Step by step, with 4 widget ideas and the exact prompts to copy."
+seoTitle: "How to Make a Claude Widget: 4 Home Screen Ideas + Prompts"
+metaDescription: "How to make a Claude widget for your iPhone or Android Home Screen in 5 minutes. Step by step, plus 4 cute Claude widget ideas and the exact prompts to copy."
 draft: false
 ---
 <style>.cw-box{margin:30px 0;background:#FDFBF7;border:1px solid #E8E1D8;border-radius:22px;padding:22px 20px}.cw-eye{font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700}.cw-h{font-family:'Playfair Display',serif;font-size:24px;font-weight:800;margin:6px 0 8px;color:#0A0A0A;line-height:1.25}.cw-h em{color:#C47E8A}.cw-sub{font-size:14.5px;color:#7A6E66;margin:0 0 16px;line-height:1.55}.cw-sim{display:grid;grid-template-columns:minmax(0,250px) 1fr;gap:22px;align-items:center}.cw-ph{position:relative;border-radius:34px;background:radial-gradient(120% 80% at 50% 0%,#F6E9EB,#EDE3DA);padding:14px 10px}.cw-ph img{display:block;width:100%;height:auto;margin:0!important;border-radius:0!important;box-shadow:none!important;transition:opacity .25s}.cw-n{font-family:'Playfair Display',serif;font-size:15px;color:#8A4A57;font-weight:700;letter-spacing:.06em}.cw-t{font-family:'Playfair Display',serif;font-size:26px;font-weight:800;line-height:1.2;margin:4px 0 8px;color:#0A0A0A}.cw-d{font-size:16px;line-height:1.6;color:#3A3330;margin:0 0 16px}.cw-dots{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.cw-dot{width:36px;height:36px;border-radius:50%;border:1px solid #E8C4CB;background:#fff;font:700 14px Inter,sans-serif;color:#8A4A57;cursor:pointer;transition:all .2s}.cw-dot.on{background:linear-gradient(135deg,#3D1E25,#C47E8A);color:#fff;border-color:transparent;transform:scale(1.08)}.cw-nav{display:flex;gap:10px}.cw-btn{flex:1;padding:13px 16px;border-radius:100px;border:none;font:700 15px Inter,sans-serif;cursor:pointer;transition:transform .2s}.cw-btn:hover{transform:translateY(-1px)}.cw-next{background:#0A0A0A;color:#fff}.cw-prev{background:#F2EDE6;color:#0A0A0A}.cw-gal{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cw-g{display:block;text-align:left;background:#fff;border:1px solid #EFE7DE;border-radius:18px;padding:12px;cursor:pointer;font:inherit;color:#0A0A0A;transition:transform .2s,border-color .2s,box-shadow .2s}.cw-g:hover,.cw-g:focus-visible{transform:translateY(-2px);border-color:#C47E8A;box-shadow:0 8px 22px rgba(196,126,138,.2);outline:none}.cw-g img{display:block;width:100%;height:120px;object-fit:contain;margin:0 0 10px!important;border-radius:0!important;box-shadow:none!important}.cw-g b{display:block;font-family:'Playfair Display',serif;font-size:17px}.cw-g small{display:block;color:#7A6E66;font-size:13px;margin-top:2px}.cw-g .go{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;color:#8A4A57}.cw-chk{display:grid;gap:10px}.cw-q{background:#fff;border:1px solid #EFE7DE;border-radius:16px;padding:14px 16px}.cw-q p{margin:0 0 10px!important;font-weight:600;font-size:15.5px}.cw-yn{display:flex;gap:8px}.cw-yn button{flex:1;padding:10px;border-radius:100px;border:1px solid #E8C4CB;background:#fff;font:700 14px Inter,sans-serif;cursor:pointer;color:#0A0A0A}.cw-yn button.pick{background:#0A0A0A;color:#fff;border-color:#0A0A0A}.cw-res{margin-top:12px;padding:14px 16px;border-radius:16px;background:#F2EDE6;font-size:15px;line-height:1.55;min-height:24px}.cw-wid{display:block;max-width:420px;width:100%;margin:18px auto!important;border-radius:0!important;box-shadow:0 18px 40px rgba(42,34,48,.14)!important}.cw-wid.sm{max-width:220px}.cw-note{font-size:13px;color:#7A6E66;text-align:center;margin-top:-6px}@media (max-width:640px){.cw-sim{grid-template-columns:1fr}.cw-ph{max-width:240px;margin:0 auto}.cw-t{font-size:22px}.cw-g img{height:90px}}</style><style>.mp-poll{margin:34px 0;background:#0A0A0A;border-radius:22px;padding:26px 20px;color:#fff}.mp-poll .eye{font-size:11px;letter-spacing:.22em;color:#E8A9B5;font-weight:700}.mp-poll h3,.post-body .mp-poll h3{font-family:'Playfair Display',serif;font-size:24px;line-height:1.25;margin:8px 0 6px;color:#fff!important}.mp-poll h3 em{color:#E8A9B5}.mp-poll p{color:#D9CDD0!important;font-size:15px;margin:0 0 16px}.mp-opts{display:grid;gap:10px}.mp-opt{position:relative;overflow:hidden;display:block;width:100%;text-align:left;background:#1A1013;border:1px solid rgba(232,196,203,.35);border-radius:16px;padding:14px 64px 14px 16px;color:#fff;font:inherit;cursor:pointer;transition:border-color .2s,transform .2s}.mp-opt:hover,.mp-opt:focus-visible{border-color:#E8A9B5;transform:translateY(-1px);outline:none}.mp-opt b{position:relative;display:block;font-family:'Playfair Display',serif;font-size:17px}.mp-opt small{position:relative;display:block;color:#CDBFC2;font-size:13.5px;margin-top:2px}.mp-opt .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,rgba(196,126,138,.45),rgba(196,126,138,.15));transition:width .8s ease}.mp-opt .pct{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-family:'Playfair Display',serif;font-weight:800;font-size:18px;color:#E8A9B5}.mp-opt.mine{border-color:#E8A9B5}.mp-opt:disabled{cursor:default}.mp-foot{margin-top:12px;font-size:13px;color:#B9A9AC!important}@media (prefers-reduced-motion:reduce){.mp-opt,.mp-opt .fill{transition:none}}</style>
@@ -19,7 +19,7 @@ Your phone's Home Screen can now run your whole business. And it takes about 5 m
 
 Claude can now make **Home Screen widgets**. You tell Claude what you want to see, like your top 3 to-dos or a launch countdown, and it builds a little live box you can put right next to your apps. No code. No design skills.
 
-Here is the short answer. **To make a Claude Home Screen widget, ask Claude for one in a typed chat in the mobile app, then hold your Home Screen, tap Edit, tap Add Widget, find Claude, and choose the widget you made.** That's it.
+Here is the short answer. **To make a Claude widget, ask Claude for one in a typed chat in the mobile app, then hold your Home Screen, tap Edit, tap Add Widget, find Claude, and choose the widget you made.** That's it.
 
 <div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;"><div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div><div style="margin-top:8px;line-height:1.6;">A short how-to video, a phone you can tap through step by step, a 10 second check to see if it works on your phone, and 4 widgets in 4 different styles with the exact prompts to copy.</div></div>
 
@@ -46,11 +46,12 @@ This is the part people get stuck on, so I made it something you can tap. Use th
 A few things that are good to know:
 
 - **You make it in a typed chat in the mobile app.** Not in voice mode, not in an incognito chat.
+- **Want a head start?** The Claude app also has ready-made widget templates in Settings > Widgets.
 - **No paid plan, no widget.** If you see "This needs a Pro, Max, or Ultra plan", that's why.
 - **Using Face ID to lock the Claude app?** iPhone hides Claude's widgets when the app needs Face ID or Touch ID.
 - **Each widget can use 1 connected app** (like your calendar) plus websites. Most money and health apps are not supported yet.
 
-## 4 widgets, 4 styles: tap one to get its prompt
+## 4 Claude widget ideas: tap one to get its prompt
 
 I made these 4 to show you how different they can look. Same app, same 5 minutes, completely different style. Tap a widget to jump to the exact prompt.
 
