@@ -298,6 +298,12 @@
       "title": "How to create",
       "accent": "an AI agent that drafts your emails.",
       "sub": "In your voice, every morning. You just hit send."
+    },
+    "how-to-make-a-claude-widget": {
+      "eyebrow": "lisahaven.co · AI & Tech",
+      "title": "How to make a Claude",
+      "accent": "Home Screen widget.",
+      "sub": "5 minutes. No code. 4 prompts to copy."
     }
   }
 }
