@@ -21,13 +21,13 @@ Claude can now make **Home Screen widgets**. You tell Claude what you want to se
 
 Here is the short answer. **To make a Claude Home Screen widget, ask Claude for one in a typed chat in the mobile app, then hold your Home Screen, tap Edit, tap Add Widget, find Claude, and choose the widget you made.** That's it.
 
-<div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;"><div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div><div style="margin-top:8px;line-height:1.6;">A 39 second how-to video, a phone you can tap through step by step, a 10 second check to see if it works on your phone, and 4 widgets in 4 different styles with the exact prompts to copy.</div></div>
+<div style="margin:28px 0;padding:20px 24px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;"><div style="font-size:12px;letter-spacing:.2em;color:#8A4A57;font-weight:700;">✦ INSIDE THIS POST</div><div style="margin-top:8px;line-height:1.6;">A short how-to video, a phone you can tap through step by step, a 10 second check to see if it works on your phone, and 4 widgets in 4 different styles with the exact prompts to copy.</div></div>
 
 **Quick question before we start:** what is the 1 thing you check on your phone 20 times a day? Keep that in mind. That's your first widget.
 
-## Watch it first: the whole thing in 39 seconds
+## Watch it first: the whole thing in under 1 minute
 
-<video src="https://userdata.jitter.video/2b8fa8fe1c3c4f539852d45c6a6fc747.mp4" controls playsinline preload="metadata" style="width:100%;border-radius:18px;box-shadow:0 18px 44px rgba(42,34,48,.16);margin:10px 0 6px;"></video>
+<video src="https://userdata.jitter.video/4ea9da208d85479fbe46aa44212bdf90.mp4" controls playsinline preload="metadata" style="width:100%;border-radius:18px;box-shadow:0 18px 44px rgba(42,34,48,.16);margin:10px 0 6px;"></video>
 <p class="cw-note">Illustration. Your screens may look a little different.</p>
 
 ## Will it work on your phone? Check in 10 seconds
