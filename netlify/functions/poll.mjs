@@ -9,6 +9,7 @@ const POLLS = {
   'more-of-2027': ['ai-howtos', 'behind-scenes', 'mini-series'],
   'mini-series-format': ['short-clips', 'episodes', 'both'],
   'first-widget': ['todo', 'countdown', 'numbers', 'verse'],
+  'mom-ai-first': ['meals', 'trips', 'email', 'learn'],
 };
 
 const json = (status, body) => new Response(JSON.stringify(body), {
