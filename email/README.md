@@ -1,5 +1,7 @@
 # The Haven: new post email
 
+**TEXT SIZE RULE (Lisa, Dec 20, 2026): no text in the email is ever smaller than the body text (17px, the size of the paragraphs under "Hi friend,"). That includes the masthead line under "Lisa Haven", eyebrows, the read-time line, captions, the sign-off titles and footer links. In the rendered images, size small text so it shows at least 17px on a 600px-wide email. People can't read tiny text. Keep it cohesive.**
+
 Every lisahaven.co post goes to The Haven subscribers (Beehiiv publication "The Haven",
 pub_9588951e-726c-4499-a402-8b7a425b766f) the same day it publishes.
 **NEW APPROVED DESIGN (Dec 13, 2026, Lisa: "make sure the email looks like this every single time").**
