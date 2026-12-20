@@ -383,6 +383,36 @@ try {
   console.log('⚠️ feed.xml build skipped:', e.message);
 }
 
+// ── 5c. Build /llms.txt (a short guide for ChatGPT, Claude, Perplexity and other AI tools) ──
+try {
+  const livePath = path.join(__dirname, 'blog-posts.json');
+  let live = [];
+  if (fs.existsSync(livePath)) { const parsed = JSON.parse(fs.readFileSync(livePath, 'utf-8')); if (Array.isArray(parsed)) live = parsed; }
+  const today = new Date().toISOString().slice(0, 10);
+  live = live.filter(p => p && p.slug && !p.draft && String(p.date || '').slice(0, 10) <= today)
+             .sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  const one = s => String(s || '').replace(/\s+/g, ' ').trim();
+  const byCat = {};
+  live.forEach(p => { const c = p.category || 'Posts'; (byCat[c] = byCat[c] || []).push(p); });
+  let out = '# Lisa Haven\n\n'
+    + '> lisahaven.co is the blog of Lisa Haven, a mom of 3, founder and CEO of 3 businesses (VIXA, HAVENLY and LUMAPROMPT.AI) that she runs with AI. '
+    + 'She shares step by step how she uses AI tools like ChatGPT, Claude, Gemini and Perplexity to run a business and simplify everyday life, with real examples, prompts and lessons.\n\n'
+    + 'Lisa writes every post herself from her own experience and uses AI to edit them. Each post answers 1 clear question.\n\n'
+    + '## Key pages\n\n'
+    + '- [Start here](https://lisahaven.co/start-here.html): who Lisa is and what the blog covers\n'
+    + '- [All posts](https://lisahaven.co/blog/): the full journal\n'
+    + '- [Press kit](https://lisahaven.co/press-kit.html): bio, photos and topics for interviews\n'
+    + '- [Contact](https://lisahaven.co/contact.html): hello@lisahaven.co\n'
+    + '- [Free download: 30 AI prompts for the busy mom who runs a business](https://lisahaven.co/blog/)\n\n';
+  Object.keys(byCat).sort().forEach(c => {
+    out += '## ' + c + '\n\n';
+    byCat[c].forEach(p => { out += '- [' + one(p.seoTitle || p.title) + '](https://lisahaven.co/blog/' + p.slug + '/)' + (p.metaDescription || p.excerpt ? ': ' + one(p.metaDescription || p.excerpt) : '') + '\n'; });
+    out += '\n';
+  });
+  fs.writeFileSync(path.join(__dirname, 'llms.txt'), out);
+  console.log('✅ llms.txt written with ' + live.length + ' posts');
+} catch (e) { console.warn('⚠️ llms.txt skipped:', e.message); }
+
 // ── 6. Give every post its own real page at /blog/<slug>/ ──
 // Google, Pinterest (Rich Pins), Facebook, LinkedIn and text messages read these
 // pages directly, so each one carries its own title, description, share image,

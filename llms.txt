@@ -1,0 +1,82 @@
+# Lisa Haven
+
+> lisahaven.co is the blog of Lisa Haven, a mom of 3, founder and CEO of 3 businesses (VIXA, HAVENLY and LUMAPROMPT.AI) that she runs with AI. She shares step by step how she uses AI tools like ChatGPT, Claude, Gemini and Perplexity to run a business and simplify everyday life, with real examples, prompts and lessons.
+
+Lisa writes every post herself from her own experience and uses AI to edit them. Each post answers 1 clear question.
+
+## Key pages
+
+- [Start here](https://lisahaven.co/start-here.html): who Lisa is and what the blog covers
+- [All posts](https://lisahaven.co/blog/): the full journal
+- [Press kit](https://lisahaven.co/press-kit.html): bio, photos and topics for interviews
+- [Contact](https://lisahaven.co/contact.html): hello@lisahaven.co
+- [Free download: 30 AI prompts for the busy mom who runs a business](https://lisahaven.co/blog/)
+
+## AI & Tech
+
+- [How to Make a Claude Widget: 4 Home Screen Ideas + Prompts](https://lisahaven.co/blog/how-to-make-a-claude-widget/): How to make a Claude widget for your iPhone or Android Home Screen in 5 minutes. Step by step, plus 4 cute Claude widget ideas and the exact prompts to copy.
+- [How to Create an AI Agent That Drafts Your Email Replies](https://lisahaven.co/blog/ai-agent-that-drafts-email-replies/): How to create an AI agent that drafts all your email replies in your voice. I use Claude every morning: it reads my inbox, writes drafts, and never sends.
+- [Which AI Should I Use? 10 Tools and What Each Does Best](https://lisahaven.co/blog/which-ai-should-i-use/): Which AI should I use? The 10 most useful AI tools in 2026, what each one does best, what it costs to start, and 3 hidden gems most people miss.
+- [Perplexity vs ChatGPT for Research: Which Is Better?](https://lisahaven.co/blog/perplexity-vs-chatgpt-for-research/): Perplexity vs ChatGPT for research: which one finds better sources, which is faster and what each costs. My real test, my 4 step flow and a quick quiz.
+- [Grok Bot vs My Own AI Bot: Which Wins? (Honest Review)](https://lisahaven.co/blog/grok-bot-vs-my-own-ai-bot/): Grok Bot vs my own AI bot: what Grok Bot does, what it costs now, and how the bot I built with Claude runs my creator program 24/7. Plus a quiz to pick yours.
+- [AI Agent vs Chatbot: Which One Should You Use?](https://lisahaven.co/blog/ai-agent-vs-chatbot/): AI agent vs chatbot: what each one does, what they cost and which to start with. Tap a live demo of the $5 bot and the AI agent that help me run 3 businesses.
+- [How to Stop ChatGPT From Agreeing With You (Free Prompt)](https://lisahaven.co/blog/how-to-stop-chatgpt-from-agreeing-with-you/): Learn how to stop ChatGPT from agreeing with you. Get my free honesty prompt for ChatGPT and Claude, plus a simple test to catch a yes-man AI in 2 minutes.
+- [How to Get ChatGPT to Rate Your Face (Copy My Prompt)](https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/): I asked ChatGPT to rate my face from 1 selfie and got a score, my best colors, a makeup plan and photo tips. Copy the exact prompt I used.
+- [Is OpenClaw Safe? Why I Chose Claude Instead](https://lisahaven.co/blog/is-openclaw-safe/): Is OpenClaw safe? What the 2026 security reports found, the fixes since, a free safety checklist, and why I run my 3 businesses on Claude instead.
+- [How to Summarize YouTube Videos With Gemini (Live Demo)](https://lisahaven.co/blog/summarize-youtube-videos-with-gemini/): How to summarize YouTube videos with Gemini: use the Ask button, get timestamps, and turn any long video into a step by step plan. My live demo and prompts.
+- [How to Use ChatGPT for Poshmark Photos (Real Before and After)](https://lisahaven.co/blog/chatgpt-poshmark-photos/): How to use ChatGPT for Poshmark photos: put your real clothes on an AI model in minutes, no try-on. My exact prompt, before and after, and 5 rules to stay safe.
+- [How to Make an AI Avatar of Yourself (Real Before and After)](https://lisahaven.co/blog/how-to-make-an-ai-avatar-of-yourself/): How to make an AI avatar of yourself that looks and sounds like you. My step by step setup with Higgsfield and ElevenLabs, plus my real before and after video.
+- [How to Use Claude Voice Mode as a Busy Mom (My Routine)](https://lisahaven.co/blog/how-to-use-claude-voice-mode/): How to use Claude voice mode, step by step. I plan my day, my CEO to-do list and my calendar by voice while doing my makeup. Settings, prompts and real tips.
+- [What Is Railway App? How I Automate 3 Businesses](https://lisahaven.co/blog/what-is-railway-app/): What is Railway app? A simple cloud home where your AI bots run 24/7. Here is how I use it for $5 a month to run my Discord, Slack and creator program.
+- [ChatGPT Memory: How to Use It and Stay Private](https://lisahaven.co/blog/chatgpt-memory/): ChatGPT memory, explained simply: how it works, how to see and delete what it knows, the prompt that shows what it remembers, and what never to share.
+- [30 ChatGPT Codes for Business: Copy and Paste List](https://lisahaven.co/blog/chatgpt-codes/): ChatGPT codes explained: what slash codes really are, 30 copy and paste codes for business, and the 1 setting that makes ChatGPT follow your codes every time.
+- [Best ChatGPT Custom Instructions 2026 (Free Template)](https://lisahaven.co/blog/chatgpt-custom-instructions/): Copy my ChatGPT custom instructions template, plus examples by job and the 1,500 vs 5,000 character limit. Set it up in 5 minutes, no tech skills.
+- [ChatGPT Prompts for Busy Moms: 10 That Actually Work](https://lisahaven.co/blog/chatgpt-prompts-for-busy-moms/): 10 ChatGPT prompts for busy moms, ready to copy: brain dump, weekly schedule, school emails, chores, homework help and more. Fill in the blanks and save hours.
+- [How to Remove Your Address From the Internet (Free)](https://lisahaven.co/blog/remove-your-address-from-the-internet/): Find where your home address shows up, opt out of people search sites and get it off Google for free. Step by step, with AI prompts to copy.
+- [Best AI Tools for Small Business: My Top 5](https://lisahaven.co/blog/best-ai-tools-for-small-business/): The best AI tools for small business, from a mom who runs 3 businesses with AI: my top 5, the real job each one does, what it costs and what to skip first.
+- [Claude vs ChatGPT (2026): Which AI Is Better for Business?](https://lisahaven.co/blog/claude-vs-chatgpt/): Claude vs ChatGPT: a founder who runs 3 businesses with AI compares price, writing, coding, images and privacy, plus the exact way to use both for business.
+- [How to Use AI to Answer Customer Emails (Free Prompts)](https://lisahaven.co/blog/how-to-use-ai-to-answer-customer-emails/): How to use AI to answer customer emails: build 1 answer bank, let AI draft replies in your voice, then check and send. My 5 step system and copy-ready prompts.
+- [How to Use ChatGPT to Meal Plan for the Week](https://lisahaven.co/blog/how-to-use-chatgpt-to-meal-plan/): How to use ChatGPT to meal plan for the week: give it your family, schedule and budget, get 7 dinners and 1 grocery list in minutes. Plus my 5 step system.
+- [How to Use AI to Write Blog Posts That Rank on Google](https://lisahaven.co/blog/how-to-use-ai-to-write-blog-posts-that-rank/): How to use AI to write blog posts that rank on Google with free tools only: find real searches, answer first, add your story and let AI edit. My 6 step system.
+- [How to Use AI Without Sounding Like AI: 7 Steps](https://lisahaven.co/blog/how-to-use-ai-without-sounding-like-ai/): How to use AI without sounding like AI: my 7 step system to keep your real voice in every post, email and caption, plus a robot word list and my prompts.
+- [How to Manage UGC Creators with AI: My 6 Step System](https://lisahaven.co/blog/how-to-manage-ugc-creators-with-ai/): How to manage UGC creators with AI: the 6 step system I use to run about 30 creators with 2 managers, plus the exact prompts I copy and paste every week.
+- [How to Ask ChatGPT a Question (5 Steps That Work)](https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/): Ask ChatGPT the right way and it can answer almost anything. My 5 step formula, real before and after prompts, and copy and paste examples.
+
+## Business
+
+- [How to Build an AI App Without a Tech Team: 2 Tools](https://lisahaven.co/blog/i-built-3-businesses-and-a-full-ai-app-using-only-two-tools-here-is-exactly-how/): I built an AI app, a beauty brand, a prompt platform and a blog with only 2 AI tools and no tech team. Here is exactly how, and how you can do it too.
+
+## Business Tips
+
+- [How to Build a UGC Creator Program Before Launch](https://lisahaven.co/blog/how-to-build-ugc-creator-program-before-launch/): How to build a UGC creator program before launch: 7 lessons from lining up creators for my app early, plus how I use AI to run the program day to day.
+- [How to Create an AI Agent with Claude (Step by Step)](https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/): The exact system I use to run 3 businesses with a Claude AI agent that briefs me every morning. No code, no tech team, about 20 minutes to build.
+
+## Founder Life
+
+- [What to Do After Your App Launches (Real Week 1 Numbers)](https://lisahaven.co/blog/what-to-do-after-your-app-launches/): What to do after your app launches: my real first week with VIXA, the honest numbers, the 5 things I fixed fast, and how I use AI to run it all as a founder.
+- [How to Launch an App: 7 Lessons From a Founder](https://lisahaven.co/blog/how-to-launch-an-app/): How to launch an app as a founder: validate first, write legal pages early, read Apple's rules, line up creators before launch day and run it all with AI.
+- [What to Do When Apple Rejects Your App: 5 Founder Steps](https://lisahaven.co/blog/what-to-do-when-apple-rejects-your-app/): What to do when Apple rejects your app: read the message, fix the exact issue and resubmit. My 5 step playbook, plus how I use AI to keep my team moving.
+- [Why I Created Havenly Makeup Remover Wipes for Gen Z](https://lisahaven.co/blog/why-i-created-havenly-makeup-remover-wipes-for-gen-z/): The real story behind Havenly: bigger, thicker makeup remover wipes built for Gen Z, and why I started a beauty brand as a mom of 3.
+- [What Is VIXA? The AI Dating Clarity App for Women](https://lisahaven.co/blog/what-is-vixa/): VIXA is an AI dating clarity app that reads tone, timing and effort in texts so women get real answers instead of group chat guesswork. Here is why I built it.
+
+## Mindset & Growth
+
+- [How to Keep Going When You Want to Quit (7 Steps)](https://lisahaven.co/blog/how-to-keep-going-when-you-want-to-quit/): Apple rejected my app 4 times and I didn't quit. Here are the 7 steps that keep me going, from faith to small daily wins, so you can keep going too.
+- [How to Build Mental Toughness as a Woman: 9 Lessons](https://lisahaven.co/blog/how-to-build-mental-toughness-as-a-woman/): Learn how to build mental toughness as a woman with 9 real lessons from a founder and mom of 3, from moving countries at 13 to building 3 businesses with AI.
+- [How You Do One Thing Is How You Do Everything | Lisa Haven](https://lisahaven.co/blog/how-you-do-one-thing-is-how-you-do-everything/): How you do one thing is how you do everything. A founder and mother of 3 on effort, gut feelings, signs, and why what is meant for you always finds you.
+- [When to Let an Employee Go: My 1 Warning Rule](https://lisahaven.co/blog/when-to-let-an-employee-go/): When to let an employee go: set clear KPIs, give 1 fair warning in writing, then decide. The simple rule I use to protect my company, with an AI prompt.
+- [How to Lock In Mentally: Finish 2026 Strong](https://lisahaven.co/blog/how-to-lock-in-mentally/): How to lock in mentally, even with a full life: 1 goal, an if-then plan, short focus blocks and AI that keeps you on track. Start today and finish 2026 strong.
+- [Building in Public Before Revenue: Why I Started Early](https://lisahaven.co/blog/building-in-public-before-revenue/): Most founders wait until they make money to talk about their business. I am building in public before revenue, on purpose. Here is why it works.
+- [Law of Attraction for Entrepreneurs: What Nobody Says](https://lisahaven.co/blog/i-manifested-three-companies-heres-the-part-the-law-of-attraction-crowd-wont-tell-you/): The law of attraction for entrepreneurs is real, but not the way it is sold. How I manifested 3 businesses with a clear vision plus daily discipline.
+- [Why I Went Carnivore: My Energy as a CEO Mom](https://lisahaven.co/blog/why-i-went-carnivore/): I needed something that would give me energy at 5am, clarity at noon, and still leave fuel in the tank for my daughters at 8pm. The carnivore diet did that.
+
+## The Journey
+
+- [How to Build a Business While Raising Kids: 0 to 3](https://lisahaven.co/blog/from-zero-to-three-companies/): Building 3 businesses as a mom of 3 daughters taught me what no business book could. The real lessons on time, focus and doing it anyway, unfiltered.
+
+## Travel
+
+- [How to Plan a Trip With AI (My Real NYC Itinerary)](https://lisahaven.co/blog/how-to-plan-a-trip-with-ai/): How to plan a trip with AI, step by step: the itinerary, restaurant reservations, blowouts and a shareable trip page, all done with Claude for our NYC Christmas.
+- [Claude Chrome Extension: How It Booked My Trip](https://lisahaven.co/blog/claude-chrome-extension/): How the Claude Chrome extension found and booked my Cancun all inclusive on Expedia, under $1,000 a night. My exact prompt, the spa review and every photo.
+- [Midface Lift in Turkey: My Honest Review and Recovery](https://lisahaven.co/blog/midface-lift-in-turkey-review/): My honest midface lift in Turkey review: 9 procedures, real recovery photos from day 1 to month 3, how I used AI to pick my surgeon, and what nobody tells you.
+
