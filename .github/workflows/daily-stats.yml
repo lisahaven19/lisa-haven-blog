@@ -1,0 +1,52 @@
+name: Daily stats robot
+
+# Every morning around 6 AM New York time, pull Google Search Console and
+# Google Analytics numbers and save them on the "stats" branch.
+# Runs on GitHub's servers. Lisa's computer can be off.
+on:
+  schedule:
+    - cron: "7 11 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/373132022302/locations/global/workloadIdentityPools/github/providers/github
+          service_account: stats-robot@lisahaven-stats.iam.gserviceaccount.com
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install --quiet google-auth requests
+
+      - name: Pull numbers
+        run: python3 tools/stats/pull_stats.py /tmp/stats
+
+      - name: Save to the stats branch
+        run: |
+          git config user.name "stats-robot"
+          git config user.email "stats-robot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin stats >/dev/null; then
+            git fetch --depth 1 origin stats
+            git worktree add /tmp/sb origin/stats
+            cd /tmp/sb && git checkout -B stats
+          else
+            git worktree add --detach /tmp/sb
+            cd /tmp/sb && git checkout --orphan stats && git rm -rq --cached . && find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          fi
+          mkdir -p stats/history
+          cp /tmp/stats/latest.json stats/latest.json
+          cp /tmp/stats/history/*.json stats/history/
+          git add stats
+          git commit -m "Daily stats $(date -u +%F) [skip ci] [skip netlify]" || echo "no change"
+          git push origin stats
