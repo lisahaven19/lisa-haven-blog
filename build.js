@@ -403,7 +403,7 @@ try {
     + '- [All posts](https://lisahaven.co/blog/): the full journal\n'
     + '- [Press kit](https://lisahaven.co/press-kit.html): bio, photos and topics for interviews\n'
     + '- [Contact](https://lisahaven.co/contact.html): hello@lisahaven.co\n'
-    + '- [Free download: 30 AI prompts for the busy mom who runs a business](https://lisahaven.co/blog/)\n\n';
+    + '- [Free download: 30 AI prompts to run your business smarter](https://lisahaven.co/blog/)\n\n';
   Object.keys(byCat).sort().forEach(c => {
     out += '## ' + c + '\n\n';
     byCat[c].forEach(p => { out += '- [' + one(p.seoTitle || p.title) + '](https://lisahaven.co/blog/' + p.slug + '/)' + (p.metaDescription || p.excerpt ? ': ' + one(p.metaDescription || p.excerpt) : '') + '\n'; });
