@@ -44,6 +44,8 @@ C is the share of the frame to cut from the top (0.03 = 3%). Find it by looking 
 
 ## Rules that matter in this repo
 
+- Answer first (Lisa's rule, Dec 20, 2026; Rulebook rules 178 to 181): every post answers its search phrase in the first or second paragraph, in 1 or 2 plain sentences with the phrase in them and the key part in bold, before any story. The first sentence under each heading answers that heading.
+
 - Only 1 post per calendar day: `build.js` skips a new post whose date matches a post already in `blog-posts.json`.
 - Categories in use: Business Tips, AI & Tech, Founder Life, Mindset & Growth, The Journey.
 - No em dashes anywhere. Never the words "single mom". Numbers as numerals.
