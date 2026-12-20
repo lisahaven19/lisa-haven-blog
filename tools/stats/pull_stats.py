@@ -57,7 +57,7 @@ def row(r, keys):
     return d
 
 
-out = {"generatedAt": dt.datetime.utcnow().isoformat() + "Z",
+out = {"generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
        "range": {"start": start.isoformat(), "end": end.isoformat()},
        "previousRange": {"start": pstart.isoformat(), "end": pend.isoformat()}}
 
@@ -96,7 +96,19 @@ try:
     p = ga({"dateRanges": rng[:1], "dimensions": [{"name": "pagePath"}],
             "metrics": [{"name": "screenPageViews"}, {"name": "activeUsers"}],
             "orderBys": [{"metric": {"metricName": "screenPageViews"}, "desc": True}], "limit": 25})
+    d56 = (end - dt.timedelta(days=55)).isoformat()
+    dd = ga({"dateRanges": [{"startDate": d56, "endDate": end.isoformat()}],
+             "dimensions": [{"name": "date"}],
+             "metrics": [{"name": "activeUsers"}, {"name": "screenPageViews"}],
+             "orderBys": [{"dimension": {"dimensionName": "date"}}], "limit": 100})
+    days = []
+    for r in dd.get("rows", []):
+        ds = r["dimensionValues"][0]["value"]
+        days.append({"date": f"{ds[:4]}-{ds[4:6]}-{ds[6:]}",
+                     "users": float(r["metricValues"][0]["value"]),
+                     "views": float(r["metricValues"][1]["value"])})
     out["analytics"] = {
+        "days": days,
         "now": dict(zip(["activeUsers", "views", "sessions"], vals.get("now", [0, 0, 0]))),
         "before": dict(zip(["activeUsers", "views", "sessions"], vals.get("before", [0, 0, 0]))),
         "pages": [{"path": r["dimensionValues"][0]["value"],

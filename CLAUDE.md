@@ -19,6 +19,21 @@ The writing rules live in Lisa's "Blog Post Rulebook" artifact (claude.ai). Foll
 7. **Pinterest.** Upload each pin in Pinterest (Claude in Chrome) linking to `https://lisahaven.co/blog/<slug>/`, with title, description, board, alt text and tagged topics, scheduled 1 a day.
 8. **Google (required, every post).** Last step: in Search Console (sc-domain:lisahaven.co), URL Inspection on `https://lisahaven.co/blog/<slug>/`, then Request Indexing. No need to ask Lisa.
 
+## Last post check (Lisa's rule, Dec 20, 2026): ALWAYS FIRST
+Before starting ANY new post (even if Lisa only mentions "the next post"), check the last post finished every step, and tell her plainly if anything did not go through before doing new work:
+1. Live: `lisahaven.co/blog/<slug>/` loads and is in the sitemap (Netlify deploy `ready`).
+2. Pinterest: all its pins are up or scheduled (1 a day), linked to the post, on the right board.
+3. The Haven email: sent to subscribers on Beehiiv the same day (check Beehiiv list_posts for a confirmed post with that title).
+4. Google: Request Indexing done in Search Console.
+5. Command Center: the post's to-dos crossed off.
+Say it like: "Hey Lisa, the last post's newsletter did not go out. Let's finish that first, then start the new one." Then finish the missing step.
+
+## The Haven email on the free Beehiiv plan (Dec 19, 2026)
+Beehiiv write tools are blocked on the free plan. Build the email in the Beehiiv website through Claude in Chrome: duplicate the last sent issue, swap the content in the editor, send a test to hello@lisahaven.co, show Lisa the test as an image in chat, then send to all subscribers once she says yes.
+
+## Daily numbers (Dec 20, 2026)
+A GitHub robot (`.github/workflows/daily-stats.yml`, `tools/stats/pull_stats.py`) pulls Search Console and Google Analytics every morning into the `stats` branch (`stats/latest.json`). It signs in with no stored key (Workload Identity Federation, project lisahaven-stats, account stats-robot@lisahaven-stats.iam.gserviceaccount.com). Server scheduled tasks read it: daily numbers 7:41 AM, Monday post refresh 10:23 AM (3 near-win posts upgraded in a preview pull request, Lisa says "publish").
+
 ## Card videos (Lisa's rule, Dec 6, 2026)
 
 Every post card video (`cardVideo`) must start right at the very top of Lisa's hair: no empty sky, wall or ceiling above her head, and never a cut-off head. Make it from the full clip, cropping the top so the highest point of her hair (across the whole clip, since she moves) sits at the top edge with a hair's width of room:
