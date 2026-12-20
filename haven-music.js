@@ -8,7 +8,7 @@
 (function(){
   if(window.__lhMusic) return; window.__lhMusic = true;
   var SRC = '/audio/lisahaven-site-music-v2.mp3', VOL = 0.35;
-  var a = new Audio(); a.loop = true; a.preload = 'auto'; a.volume = 0; window.__lhAudio = a;
+  var a = new Audio(); a.loop = true; a.preload = 'metadata'; a.volume = 0; window.__lhAudio = a;
   /* the song only downloads when it is about to play, so pages open fast */
   function load(){ if (!a.getAttribute('src')) { a.src = SRC; } }
   var off = false, fadeT = null, pausedForVideo = false;
