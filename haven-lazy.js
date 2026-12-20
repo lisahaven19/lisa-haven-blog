@@ -41,7 +41,8 @@
     'how-to-make-a-claude-widget-card-hd': '6262a54a-cc77-4dae-87c6-c6f3f44bb613',
     'how-to-make-a-claude-widget': 'd1b604f0-e21d-450c-84cf-5b05d9ad492b',
     'how-to-use-ai-as-a-mom-card-top': 'fa44be2d-b492-4382-815e-2549ad2795fd',
-    'how-to-use-ai-as-a-mom': '2a803565-ea1f-4034-9124-16b0946963ed'
+    'how-to-use-ai-as-a-mom': '2a803565-ea1f-4034-9124-16b0946963ed',
+    'summarize-youtube-videos-with-gemini-workflow': '8f14bab5-9095-4804-b407-c2a4d150066f'
   };
   function fast(url){
     var m = String(url).match(/\/images\/uploads\/([a-z0-9-]+)\.mp4(#.*)?$/);
