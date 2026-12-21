@@ -37,6 +37,19 @@ Most people open ChatGPT, type "write a blog post about productivity," and hit p
 
 Fix those 4 things and you are ahead of most blogs on the internet.
 
+Violetta Bonenkamp, founder of Fe/male Switch, tests this on her own sites. Here is what her numbers showed:
+
+<div style="margin:28px 0;padding:24px 26px;border-radius:16px;background:#FDFBF7;border:1px solid #E8E1D8;border-left:4px solid #C47E8A;">
+<p style="margin:0 0 14px;line-height:1.7;">"I run a lot of <a href="https://blog.mean.ceo/">SEO tests</a> on my own content, and the failed ones teach me the most.</p>
+<p style="margin:0 0 14px;line-height:1.7;">In one test my team wanted to see if pages built from public data could rank fast, so we launched about 700 at once, 95% of them from one template filled with text from an official EU portal. Google indexed around 640 in four days. A week later it dropped around 390, the home page included, and impressions fell from about 1,900 a day to about 10. Lesson: Google judges the whole site by its weakest pages, and copied text counts as zero. Give every page your own analysis or numbers before you let Google index it.</p>
+<p style="margin:0 0 14px;line-height:1.7;">In another, we wanted more traffic from monthly news topics, so we went from 129 to about 350 posts a month. Over the same months, impressions on those posts in their own month fell from 5.2 million to 100,000. Part of the reason: several similar series ran side by side, so our own posts competed for the same searches. Lesson: one clear page per topic and month beats three similar ones.</p>
+<p style="margin:0 0 14px;line-height:1.7;">Then we checked whether to replace dated posts with one evergreen page updated every month. The data pointed the other way: 86% of clicks came from searches that include the month, and 90% of month-and-year clicks went to the page for that exact month. If a topic changes every month, put the month and year in the title. And give every post time before you judge it: our statistics posts got 85% of their clicks after their first 30 days online."</p>
+<div style="display:flex;align-items:center;gap:14px;margin-top:18px;">
+<img src="https://static.tildacdn.net/tild6433-6630-4937-a331-376663396136/Violetta.png" alt="Violetta Bonenkamp, founder of Fe/male Switch and Mean CEO" width="56" height="56" loading="lazy" style="width:56px;height:56px;border-radius:50%;object-fit:cover;">
+<div style="line-height:1.5;"><strong>Violetta Bonenkamp</strong><br>Founder of Fe/male Switch and Mean CEO</div>
+</div>
+</div>
+
 ## How to use AI to write blog posts that rank in 6 steps
 
 ![The 6 step system to rank blog posts with AI: find the search, check the results, answer first, add your story, let AI edit, link and share. All with free tools.](/images/uploads/how-to-use-ai-to-write-blog-posts-that-rank-chart-v2.jpg)
