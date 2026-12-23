@@ -176,5 +176,6 @@ Quick poll for the comments: **which code are you trying first?** Reply with the
 - [ChatGPT Custom Instructions: The Setup That Saves Me Hours](/blog/chatgpt-custom-instructions/)
 - [How to Ask ChatGPT a Question (and Get a Great Answer)](/blog/how-to-ask-chatgpt-better-questions/)
 - [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)
+- [How to Remove Your Address From the Internet With AI](/blog/remove-your-address-from-the-internet/)
 
 > "Small shortcuts, used every day, add up to big freedom."
