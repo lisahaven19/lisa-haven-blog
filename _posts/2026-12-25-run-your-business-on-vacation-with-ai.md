@@ -3,7 +3,7 @@ title: "How to Run Your Business on Vacation With AI (5 Steps + Prompts)"
 category: AI & Tech
 emoji: 🧳
 date: 2026-12-25T12:00:00.000-05:00
-readTime: 8 min read
+readTime: 10 min read
 excerpt: "How to run your business on vacation with AI: what to hand over, what to keep, and the 5 step setup to finish before you pack. Every prompt is ready to copy."
 image: /images/uploads/run-your-business-on-vacation-with-ai-card.jpg
 video: /images/uploads/run-your-business-on-vacation-with-ai.mp4
@@ -19,7 +19,7 @@ Your laptop doesn't have to ruin your vacation. But it might need 1 seat in the 
 
 Here is how to run your business on vacation with AI: **let AI sort your inbox, draft your replies and answer the questions you always get, while you check in once a day and make the real decisions.** You set it up before you leave, you test it for a day, and then you go enjoy your people.
 
-I just did this. I took my 2 older girls to New York for 4 days the week of Christmas, with 3 businesses still running back home. Some of it worked beautifully. 1 thing broke every single morning. I'll show you both.
+I just did this. I took my 2 teens to New York for 4 days the week of Christmas, with 3 businesses still running back home. And no, I didn't leave my laptop behind. I don't live without it. It's always with me, even at the gym. I'll show you what worked, what broke and the part that's still a little annoying.
 
 This works best if you run your business alone or with a tiny team, and you already use ChatGPT, Claude or Gemini a little.
 
@@ -46,6 +46,8 @@ I see it the other way. If AI keeps working while you're gone, you finally get t
 
 Start by deciding what doesn't need you. Do this about a week before your trip, so you have time to set things up.
 
+If you can, pick a quiet week too. I was lucky. It was the holidays, so everyone else was off, and my inbox got a break when I did.
+
 Paste this into the AI you already use:
 
 ```prompt
@@ -63,9 +65,19 @@ Here's what a filled-in line can look like: "I answer about 10 customer emails a
 
 A good answer puts the emails and posts on list 1, the payments on list 2 and the website on list 3. If everything lands on list 2, push back. Ask, "What would you move if I could only work 20 minutes a day?"
 
-## Step 2: Let AI draft your email, but never send it
+## Step 2: Let AI tell everyone you're away, then draft your email
 
-Your inbox is the first thing to hand over, because it's what pulls you back to work. The rule is simple: AI drafts, you approve.
+Tell people before you go, and your inbox gets quieter. This is the step most of us skip, because who wants to write the same message 20 times?
+
+Before our trip, I had Alma, my AI assistant, message everyone in every business and tell them I'd be out of town. I said yes, and everybody knew. Imagine doing that 1 person at a time.
+
+```prompt
+I'm away from [date] to [date] and I'll check messages once a day. Here are the people who should know: [names and how you know each one].
+
+Write 1 short, warm message for each group: clients, contractors and partners. Say when I'm back and what to do if it's urgent. Show me every message first. Don't send anything until I say yes.
+```
+
+Now hand over the inbox itself. The rule is simple: AI drafts, you approve.
 
 My AI reads my inbox and leaves a reply waiting for me. I read it, fix anything that doesn't sound like me, and press send. I used the same rule for pitches on day 1 of our trip. AI drafted, I approved, and 10 went out to shows and blogs. 1 said yes the very next day.
 
@@ -104,11 +116,15 @@ That "Ask me first" section matters most. It's what keeps a small mistake from t
 
 1 check-in a day is enough for most small businesses. Choose a time that's already dead time: the ride to breakfast, the line for coffee, the hour when everyone's getting ready.
 
-This was mine. Monday, 11 AM, in the back of an Uber in New York.
+This was mine. We had just landed at LaGuardia and were on our way to our hotel by Central Park. The ride was about 40 minutes. My girls were on their phones, because teens. So I opened my laptop. It was perfect.
 
 <figure style="margin:30px 0;"><img src="/images/uploads/run-your-business-on-vacation-with-ai-uber.jpg" alt="Laptop open in the back seat of an Uber in New York City, checking in on a business during vacation with AI" loading="lazy" style="width:100%;border-radius:22px;display:block;"><figcaption style="font-size:14px;color:#6B5B5E;margin-top:10px;text-align:center;">My office for the morning. I blurred my screen, and you should too before you post yours.</figcaption></figure>
 
-I asked AI to check my email for anything important, looked at what it found, and closed the laptop. Use this for your check-in:
+In that 1 ride, I checked on my creators, went through my emails and updated a blog post. With AI, it was so much faster.
+
+My CEO dashboard helps too. AI sorts all my to-dos and puts the top priorities first, so I never sit there wondering where to start. I do the top few things and close it. (Want something like it? You can keep your top 3 on your phone with [a Claude widget](/blog/how-to-make-a-claude-widget/).)
+
+No dashboard yet? This prompt does the same job:
 
 ```prompt
 I have 15 minutes. Give me my vacation check-in:
@@ -127,9 +143,7 @@ And if you'd rather talk than type, [Claude voice mode](/blog/how-to-use-claude-
 
 A practice day shows you what breaks while you can still fix it. Pick 1 normal day at home, use only your 1 check-in, and see what goes wrong.
 
-I wish I'd done this better. I have a little robot that pulls my blog numbers every morning. It started failing the day before our trip, and it failed every morning we were gone. I kept getting the same "run failed" email, day after day.
-
-It didn't hurt anything, because it was only a report. But it could've been something that mattered.
+I have a little robot that pulls my blog numbers every morning. It started failing the day before our trip, and it failed every morning we were gone. It didn't hurt anything, because it was only a report. But it could've been something that mattered.
 
 So write down 3 things for anything you leave running:
 
@@ -137,15 +151,28 @@ So write down 3 things for anything you leave running:
 2. **What happens if it stays broken for 4 days?** If the answer is "not much," let it go.
 3. **How do I turn it off from my phone?** Test this 1 before you pack.
 
+### The annoying part: AI needs your permission
+
+AI asks for a lot of permissions, and it can't finish until you answer. Here's my real life: my kids start talking to me, I get distracted, I close my laptop, and the job just sits there waiting for my yes. I'm constantly closing my laptop.
+
+AI didn't get it wrong. I walked away. But some things got done late, and I had to come back to them.
+
+What helps:
+
+- **Stay for the first few minutes.** Start the job, answer its questions, then close the laptop.
+- **Set up daily jobs at home,** so they don't need your laptop open.
+- **Read before you say yes,** every time it's about money or sending something.
+
 ## What worked for me, and what didn't
 
-Email and questions worked. Posting didn't. Here's the honest list from my 4 days:
+Email, questions and planning worked. Posting didn't. Here's the honest list from my 4 days:
 
-- **Worked:** email drafts, creator questions, and fixing our plans. When 2 lunches had to trade days, AI helped me move them. ([Here's how we planned the whole trip](/blog/how-to-plan-a-trip-with-ai/).)
+- **Worked:** telling everyone I was away, email drafts, creator questions and changing our plans. When 2 lunches had to trade days, AI helped me move them. ([Here's how we planned the whole trip](/blog/how-to-plan-a-trip-with-ai/).)
 - **Broke:** my numbers robot, every morning.
-- **Didn't happen:** I didn't publish a single new blog post after our first day. I'd planned to post daily, and I chose my girls.
+- **Got done late:** anything that was waiting for my yes while my laptop was closed.
+- **Didn't happen:** new blog posts after our first day, and the gym. Not once.
 
-I don't feel bad about it. But next time I'll write and schedule the posts before I pack, because new ideas are the 1 thing AI can't do for me from a hotel room.
+The holidays are hard for everyone. There are gifts to buy and 100 things you have to do in person. AI can't do those for you, but it can take the rest off your plate.
 
 ## 3 things to never leave AI alone with
 
@@ -167,6 +194,18 @@ Before you zip the suitcase, check these off:
 - 💲 My out of office message says when I'm back
 
 Need that last one? Try this: "Hi! I'm away with my family until [date] and I check messages once a day. If it's urgent, put URGENT in the subject line. Everything else gets a real answer when I'm back."
+
+## What to do with the mom guilt
+
+Let your kids see you love what you do. That's what I'd tell any mom who feels guilty for working on vacation, or guilty for not working.
+
+I felt a little guilty the whole time, to be honest. I love what I do. I was so tired, my girls wanted to go shopping and do everything, and I had to be fast with everything else. But when you really love something, you find the time.
+
+I also want my girls to see that I have a passion, because 1 day I want them to have their own. I love my time with them. I also need work that's mine. It makes me whole.
+
+I tell them about my wins, and they root for me every time. My teens are my rock and my biggest supporters.
+
+And my favorite part of the trip? Just being with them. Doing everything together, and being able to be present. That's what AI is really for.
 
 <div class="mp-poll" style="background:#0A0A0A;border-radius:22px;padding:26px 20px;margin:34px 0;color:#fff;"><div class="eye">✦ QUICK VOTE</div><h3>What would you hand to AI <em>first?</em></h3><p>Tap 1 and see what everyone else picked.</p><div class="mp-opts"><button type="button" class="mp-opt" data-c="inbox" onclick="var c=this.closest('.mp-poll'),k=this.getAttribute('data-c'),f=c.querySelector('.mp-foot'),b=[].slice.call(c.querySelectorAll('.mp-opt'));if(c.dataset.done)return;b.forEach(function(x){x.disabled=true});f.textContent='Counting your vote...';fetch('/api/poll',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:'vacation-handoff',choice:k})}).then(function(r){return r.json()}).then(function(d){if(!d.counts)throw 0;c.dataset.done=1;var t=d.total||0;b.forEach(function(x){var n=d.counts[x.getAttribute('data-c')]||0,p=t?Math.round(n*100/t):0;x.querySelector('.pct').textContent=p+'%';x.querySelector('.fill').style.width=p+'%';x.classList.toggle('mine',x.getAttribute('data-c')===k)});f.textContent=t.toLocaleString('en-US')+(t===1?' vote':' votes')+' so far. Thank you for telling me!';if(typeof gtag==='function')gtag('event','poll_vote',{poll:'vacation-handoff',choice:k})}).catch(function(){b.forEach(function(x){x.disabled=false});f.textContent='That did not go through. Please tap again.'})"><span class="fill"></span><b>My inbox</b><small>Drafts waiting, nothing sent</small><span class="pct"></span></button><button type="button" class="mp-opt" data-c="questions" onclick="this.parentNode.firstChild.onclick.call(this)"><span class="fill"></span><b>Customer questions</b><small>The same 10, answered from my rules</small><span class="pct"></span></button><button type="button" class="mp-opt" data-c="social" onclick="this.parentNode.firstChild.onclick.call(this)"><span class="fill"></span><b>Captions and posts</b><small>Written before I pack</small><span class="pct"></span></button><button type="button" class="mp-opt" data-c="nothing" onclick="this.parentNode.firstChild.onclick.call(this)"><span class="fill"></span><b>Nothing yet</b><small>I still take my laptop to the pool</small><span class="pct"></span></button></div><div class="mp-foot">1 tap. I read every vote.</div></div>
 
