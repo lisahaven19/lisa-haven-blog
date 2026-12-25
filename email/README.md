@@ -1,5 +1,9 @@
 # The Haven: new post email
 
+**MAGAZINE LOOK (Lisa said "that looks good", Dec 25, 2026; use from issue 6 on, replaces the Dec 13 look).** Picture: `approved-magazine-dec25.jpg`. Source: `haven-magazine.js` (makes the 6 pictures).
+Order: magazine cover (her photo, name big at the top right above her hair, "Take the trip." style headline, black fade) · "Hi friend," + serif opening line · short story · story photo + post title · 01 to 04 with thin lines · black pill button · quote on black · Your turn (no box) · sign-off · footer.
+Use a real, polished photo of her (never a close-up selfie frame; her favorite is the white ruffles). All text inside pictures is at least 24px on a 600px-wide design, because phones shrink pictures. No pastel boxes.
+
 **TEXT SIZE RULE (Lisa, Dec 20, 2026): no text in the email is ever smaller than the body text (17px, the size of the paragraphs under "Hi friend,"). That includes the masthead line under "Lisa Haven", eyebrows, the read-time line, captions, the sign-off titles and footer links. In the rendered images, size small text so it shows at least 17px on a 600px-wide email. People can't read tiny text. Keep it cohesive.**
 
 Every lisahaven.co post goes to The Haven subscribers (Beehiiv publication "The Haven",

@@ -9,6 +9,8 @@
      the video falls back to the copy on lisahaven.co automatically. */
   var BUNNY = 'https://vz-53ab6b5d-ca8.b-cdn.net/';
   var MAP = {
+    'run-your-business-on-vacation-with-ai': 'd6bf9722-2e3f-4374-83d3-ed4a985431ad',
+    'run-your-business-on-vacation-with-ai-card-top': '8742cd6a-1c86-4264-8a9d-9ae5984ef5a8',
     'how-to-build-mental-toughness-as-a-woman-v2': '1f047386-371a-4553-ba9d-59005489c987',
     'how-to-stop-chatgpt-from-agreeing-with-you-centered': '6e68e910-9079-40de-8da2-bc894d4a27a2',
     'how-you-do-one-thing-is-how-you-do-everything-centered': '4f41d3f9-589e-40f5-b938-25b6a203a295',
