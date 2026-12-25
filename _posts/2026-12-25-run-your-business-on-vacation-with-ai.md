@@ -2,7 +2,7 @@
 title: "How to Run Your Business on Vacation With AI (5 Steps + Prompts)"
 category: AI & Tech
 emoji: 🧳
-date: 2026-12-25T12:00:00.000-05:00
+date: 2026-12-25T04:00:00.000-05:00
 readTime: 10 min read
 excerpt: "How to run your business on vacation with AI: what to hand over, what to keep, and the 5 step setup to finish before you pack. Every prompt is ready to copy."
 image: /images/uploads/run-your-business-on-vacation-with-ai-card.jpg
