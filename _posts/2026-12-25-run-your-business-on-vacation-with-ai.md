@@ -21,6 +21,8 @@ Here is how to run your business on vacation with AI: **let AI sort your inbox, 
 
 I just did this. I took my 2 teens to New York for 4 days the week of Christmas, with 3 businesses still running back home. And no, I didn't leave my laptop behind. I don't live without it. It's always with me, even at the gym. I'll show you what worked, what broke and the part that's still a little annoying.
 
+<figure style="margin:30px 0;"><img src="/images/uploads/run-your-business-on-vacation-with-ai-new-york.jpg" alt="Lisa Haven on a grand staircase in New York City the week of Christmas, on vacation while AI helps run her businesses" loading="lazy" width="1449" height="1785" style="width:100%;height:auto;border-radius:22px;display:block;"><figcaption style="font-size:14px;color:#6B5B5E;margin-top:10px;text-align:center;">New York, the week of Christmas.</figcaption></figure>
+
 This works best if you run your business alone or with a tiny team, and you already use ChatGPT, Claude or Gemini a little.
 
 While you read, think about this: what's the 1 thing you'd hand over first? There's a quick vote at the end.
