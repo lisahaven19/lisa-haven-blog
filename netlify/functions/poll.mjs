@@ -10,6 +10,7 @@ const POLLS = {
   'mini-series-format': ['short-clips', 'episodes', 'both'],
   'first-widget': ['todo', 'countdown', 'numbers', 'verse'],
   'mom-ai-first': ['meals', 'trips', 'email', 'learn'],
+  'vacation-handoff': ['inbox', 'questions', 'social', 'nothing'],
 };
 
 const json = (status, body) => new Response(JSON.stringify(body), {
