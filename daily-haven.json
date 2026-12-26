@@ -1,1 +1,111 @@
-{"days":[]}
+{
+ "days": [
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "label": "DUMBO with my girls",
+     "src": "/images/daily/ny-dumbo-wide.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Cobblestones and hugs",
+     "src": "/images/daily/ny-dumbo-lisa-mili-hug.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Prosecco at Cecconi's",
+     "src": "/images/daily/ny-cecconis-prosecco.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Last night out",
+     "src": "/images/daily/ny-lastnight-mirror.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Dinner at Carne Mare",
+     "src": "/images/daily/ny-carne-mare-table.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Seaport lights",
+     "src": "/images/daily/ny-seaport-tree.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "label": "Lunch at Cipriani",
+     "src": "/images/daily/ny-cipriani-room.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Vivi's first Chanel",
+     "src": "/images/daily/ny-chanel-vivi.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Fifth Avenue",
+     "src": "/images/daily/ny-girls-fifth.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Christmas windows",
+     "src": "/images/daily/ny-girls-window.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "label": "Wheels up",
+     "src": "/images/daily/ny-airport.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Drybar blowouts",
+     "src": "/images/daily/ny-drybar-mirror.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Joe's Pizza for lunch",
+     "src": "/images/daily/ny-joes-boxes.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Dinner at COTE",
+     "src": "/images/daily/ny-cote-wagyu-sandwich.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Cheers at COTE",
+     "src": "/images/daily/ny-cote-drinks.jpg",
+     "type": "image"
+    },
+    {
+     "label": "Spot Dessert Bar",
+     "src": "/images/daily/ny.mp4",
+     "type": "video",
+     "poster": "/images/daily/ny-card.jpg"
+    },
+    {
+     "label": "Best hot chocolate",
+     "src": "/images/daily/ny-spot-hot-chocolate.jpg",
+     "type": "image"
+    },
+    {
+     "label": "The cookie skillet",
+     "src": "/images/daily/ny-spot-skillet.mp4",
+     "type": "video",
+     "poster": "/images/daily/ny-spot-skillet-poster.jpg"
+    }
+   ]
+  }
+ ]
+}

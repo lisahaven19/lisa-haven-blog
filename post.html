@@ -1531,6 +1531,6 @@ var btns=[].slice.call(card.querySelectorAll('.jr-popt'));
     fetch('/api/poll',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,choice:c})}).then(function(r){return r.json()}).then(function(d){if(!d.counts)throw 0;try{localStorage.setItem('poll-'+id,c)}catch(e){}show(card,d,d.already?null:c);if(d.already)foot.textContent=d.total.toLocaleString('en-US')+' votes so far. You already voted, thank you!';if(typeof gtag==='function')gtag('event','poll_vote',{poll:id,choice:c,post:slug})}).catch(function(){[].forEach.call(btns,function(x){x.disabled=false});foot.textContent='That did not go through. Please tap again.'})});
 })();
 </script>
-<script src="/daily-haven.js?v=1" defer></script>
+<script src="/daily-haven.js?v=2" defer></script>
 </body>
 </html>
