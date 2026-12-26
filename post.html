@@ -599,6 +599,46 @@
     }
       h1 em{font-style:italic;font-weight:500}
 </style>
+<style>/* reader poll on every post (Dec 26, 2026) */
+.jr-poll{max-width:860px;margin:6px auto 46px;background:#0A0A0A;color:#fff;border-radius:22px;padding:28px 30px;position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(10,10,10,.5)}
+.jr-poll::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,235,238,.09),transparent);animation:jrPollSheen 7s ease-in-out infinite;pointer-events:none}
+@keyframes jrPollSheen{0%,55%{left:-60%}100%{left:130%}}
+.jr-poll .jr-eye{color:#e8c4cb;font:600 11px Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.jr-poll h2{font:700 clamp(24px,3vw,32px)/1.15 "Playfair Display",serif;margin:8px 0 18px}
+.jr-poll h2 em{font-style:italic;font-weight:500;color:#C47E8A}
+.jr-popts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.jr-popt{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:4px;text-align:left;cursor:pointer;border:1px solid rgba(232,196,203,.35);background:rgba(255,255,255,.05);color:#fff;border-radius:16px;padding:16px 16px 14px;font:inherit;min-height:44px;transition:border-color .25s,transform .25s,background .25s}
+.jr-popt:hover:not([disabled]){border-color:#C47E8A;transform:translateY(-3px);background:rgba(255,255,255,.08)}
+.jr-popt:focus-visible{outline:2px solid #C47E8A;outline-offset:2px}
+.jr-popt b{position:relative;font:600 18px/1.2 "Playfair Display",serif}
+.jr-popt small{position:relative;font-size:13px;line-height:1.45;color:rgba(255,255,255,.68)}
+.jr-popt .pct{position:relative;font:700 15px Inter,sans-serif;color:#e8c4cb;opacity:0;transition:opacity .3s}
+.jr-popt .fill{position:absolute;inset:auto 0 0 0;height:0;background:linear-gradient(0deg,rgba(196,126,138,.55),rgba(196,126,138,.08));transition:height .8s cubic-bezier(.22,1,.36,1)}
+.jr-popt.mine{border-color:#C47E8A}
+.jr-poll.done .jr-popt{cursor:default}.jr-poll.done .pct{opacity:1}
+.jr-pfoot{margin-top:14px;font-size:12.5px;color:rgba(255,255,255,.55);min-height:18px}
+@media(max-width:700px){.jr-poll{margin:0 14px 36px;padding:24px 18px}.jr-popts{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.jr-poll::after{animation:none}}
+.jr-poll{border:1px solid rgba(232,196,203,.25)}
+.jr-poll::before{content:"";position:absolute;inset:0;border-radius:22px;padding:2px;background:conic-gradient(from var(--pa,0deg),#3D1E25,#C47E8A,#F6E9EB,#C47E8A,#3D1E25);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:pollRing 6s linear infinite;pointer-events:none}
+@property --pa{syntax:'<angle>';initial-value:0deg;inherits:false}
+@keyframes pollRing{to{--pa:360deg}}
+.jr-phint{display:inline-flex;align-items:center;gap:8px;margin:-8px 0 16px;font:500 13.5px Inter,sans-serif;color:#F6E9EB;background:rgba(196,126,138,.18);border:1px solid rgba(232,196,203,.4);padding:7px 14px;border-radius:100px}
+.jr-phint i{font-style:normal;display:inline-block;animation:pollTap 1.4s ease-in-out infinite}
+@keyframes pollTap{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
+.jr-popt{border:1.5px solid rgba(232,196,203,.55);background:rgba(255,255,255,.07);padding:16px 16px 58px;animation:pollGlow 3s ease-in-out infinite}
+.jr-popt:nth-child(2){animation-delay:1s}.jr-popt:nth-child(3){animation-delay:2s}
+@keyframes pollGlow{0%,100%{box-shadow:0 0 0 0 rgba(196,126,138,0)}50%{box-shadow:0 0 0 4px rgba(196,126,138,.28)}}
+.jr-popt .vote{position:absolute;left:16px;right:16px;bottom:14px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:100px;background:linear-gradient(90deg,#8A4A57,#C47E8A);color:#fff;font:600 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;transition:transform .25s,box-shadow .25s}
+.jr-popt .vote::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-sizing:border-box}
+.jr-popt:hover:not([disabled]) .vote{transform:scale(1.04);box-shadow:0 8px 22px rgba(196,126,138,.45)}
+.jr-popt:hover:not([disabled]){border-color:#E8C4CB;background:rgba(196,126,138,.16)}
+.jr-poll.done .jr-popt{animation:none;padding-bottom:16px}.jr-poll.done .vote{display:none}.jr-poll.done .jr-phint{display:none}
+.jr-popt.mine b::after{content:"  ✓ your vote";font:600 12px Inter,sans-serif;color:#E8C4CB;letter-spacing:.04em}
+var btns=[].slice.call(card.querySelectorAll('.jr-popt'));
+.jr-poll{margin:44px 0 40px}
+@media(max-width:700px){.jr-poll{margin:36px 0 32px}}
+</style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FBEC5V5BW"></script>
   <script>
     window.dataLayer=window.dataLayer||[];
@@ -1209,6 +1249,18 @@
             </div>
           </div>
 
+          <div class="jr-poll" data-poll="more-of-2027">
+            <span class="jr-eye">✦ Quick vote</span>
+            <h2>What do you want to see <em>more of?</em></h2>
+            <div class="jr-phint"><i>↓</i> Tap 1 to vote and see the results</div>
+            <div class="jr-popts">
+              <button type="button" class="jr-popt" data-choice="ai-howtos"><span class="fill"></span><b>More AI how-to posts</b><small>Step by step, so you can copy exactly what I do</small><span class="pct"></span><span class="vote">Vote</span></button>
+              <button type="button" class="jr-popt" data-choice="behind-scenes"><span class="fill"></span><b>Behind the scenes</b><small>How I build my 3 businesses, wins and mistakes</small><span class="pct"></span><span class="vote">Vote</span></button>
+              <button type="button" class="jr-popt" data-choice="mini-series"><span class="fill"></span><b>A mini series of my life</b><small>Short videos of my real days: 3 businesses, 3 daughters, faith and the gym</small><span class="pct"></span><span class="vote">Vote</span></button>
+            </div>
+            <div class="jr-pfoot">1 tap. I read every vote.</div>
+          </div>
+
           <div class="lh-consult sr sr-up">
             <div class="lh-consult-eye">✦ Coming soon</div>
             <h3 class="lh-consult-title">AI consulting, <em>done for you.</em></h3>
@@ -1464,6 +1516,18 @@
     mo.observe(document.documentElement,{childList:true,subtree:true});
     setTimeout(function(){ try{ mo.disconnect(); }catch(e){} }, 20000);
   }
+})();
+</script>
+<script>
+/* reader poll on every post: works after the post is drawn */
+(function(){
+  var slug=(location.pathname.match(/\/blog\/([^\/]+)/)||[])[1]||'';
+  function mine(id){try{return localStorage.getItem('poll-'+id)}catch(e){return null}}
+  function show(card,d,pick){var t=d.total||0;[].forEach.call(card.querySelectorAll('.jr-popt'),function(b){var c=b.getAttribute('data-choice'),n=(d.counts&&d.counts[c])||0,p=t?Math.round(n*100/t):0;b.querySelector('.pct').textContent=p+'%';b.querySelector('.fill').style.height=p+'%';b.disabled=true;b.classList.toggle('mine',c===pick)});card.classList.add('done');card.querySelector('.jr-pfoot').textContent=t.toLocaleString('en-US')+(t===1?' vote':' votes')+' so far. Thank you for telling me!'}
+  function init(card){if(card.dataset.ready)return;card.dataset.ready=1;var id=card.getAttribute('data-poll'),p=mine(id);if(p)fetch('/api/poll?id='+id).then(function(r){return r.json()}).then(function(d){show(card,d,p)}).catch(function(){})}
+  new MutationObserver(function(){[].forEach.call(document.querySelectorAll('.jr-poll[data-poll]'),init)}).observe(document.documentElement,{childList:true,subtree:true});
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.jr-popt');if(!b)return;var card=b.closest('.jr-poll');if(!card||card.classList.contains('done'))return;var id=card.getAttribute('data-poll'),c=b.getAttribute('data-choice'),foot=card.querySelector('.jr-pfoot'),btns=card.querySelectorAll('.jr-popt');[].forEach.call(btns,function(x){x.disabled=true});foot.textContent='Counting your vote...';
+    fetch('/api/poll',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,choice:c})}).then(function(r){return r.json()}).then(function(d){if(!d.counts)throw 0;try{localStorage.setItem('poll-'+id,c)}catch(e){}show(card,d,d.already?null:c);if(d.already)foot.textContent=d.total.toLocaleString('en-US')+' votes so far. You already voted, thank you!';if(typeof gtag==='function')gtag('event','poll_vote',{poll:id,choice:c,post:slug})}).catch(function(){[].forEach.call(btns,function(x){x.disabled=false});foot.textContent='That did not go through. Please tap again.'})});
 })();
 </script>
 </body>
