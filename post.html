@@ -1249,7 +1249,8 @@ var btns=[].slice.call(card.querySelectorAll('.jr-popt'));
             </div>
           </div>
 
-          <div class="jr-poll" data-poll="more-of-2027">
+          <section data-daily-haven="post" hidden></section>
+<div class="jr-poll" data-poll="more-of-2027">
             <span class="jr-eye">✦ Quick vote</span>
             <h2>What do you want to see <em>more of?</em></h2>
             <div class="jr-phint"><i>↓</i> Tap 1 to vote and see the results</div>
@@ -1530,5 +1531,6 @@ var btns=[].slice.call(card.querySelectorAll('.jr-popt'));
     fetch('/api/poll',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,choice:c})}).then(function(r){return r.json()}).then(function(d){if(!d.counts)throw 0;try{localStorage.setItem('poll-'+id,c)}catch(e){}show(card,d,d.already?null:c);if(d.already)foot.textContent=d.total.toLocaleString('en-US')+' votes so far. You already voted, thank you!';if(typeof gtag==='function')gtag('event','poll_vote',{poll:id,choice:c,post:slug})}).catch(function(){[].forEach.call(btns,function(x){x.disabled=false});foot.textContent='That did not go through. Please tap again.'})});
 })();
 </script>
+<script src="/daily-haven.js?v=1" defer></script>
 </body>
 </html>

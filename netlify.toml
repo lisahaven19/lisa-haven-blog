@@ -120,6 +120,11 @@
   to = "/privacy-policy.html"
   status = 200
 
+[[redirects]]
+  from = "/daily-haven"
+  to = "/daily-haven.html"
+  status = 200
+
 # Old post links (/post?slug=...) move permanently to each post's own page
 [[redirects]]
   from = "/post"
