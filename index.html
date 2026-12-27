@@ -2576,27 +2576,39 @@
     .shut .lbl b{font-size:40px}
   }
   .grid-wrap{padding:110px 6vw 140px}
-  /* Most read spotlight (homepage) */
-  .spot{max-width:1200px;margin:0 auto 64px;display:grid;grid-template-columns:1.05fr 1fr;background:#fff;text-decoration:none;color:#111;box-shadow:0 2px 4px rgba(0,0,0,.05),0 26px 60px rgba(40,30,20,.14);position:relative;overflow:hidden}
+  /* Most read spotlight (homepage): black feature panel */
+  .spot{position:relative;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:40px;max-width:1200px;margin:0 auto 70px;padding:64px 70px;background:#0A0A0A;color:#fff;text-decoration:none;overflow:hidden;isolation:isolate;box-shadow:0 30px 80px rgba(10,10,10,.28)}
   .spot[hidden]{display:none}
-  .spot .sp-ph{position:relative;min-height:420px;overflow:hidden;background:#e7e0d7}
-  .spot .sp-ph img,.spot .sp-ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
-  .spot:hover .sp-ph img,.spot:hover .sp-ph video{transform:scale(1.04)}
-  .spot .sp-tag{position:absolute;left:22px;top:22px;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:100px;background:rgba(10,10,10,.7);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:600 10.5px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;border:1px solid rgba(255,255,255,.2)}
-  .spot .sp-tag i{font-style:normal;color:#f0b9c3}
-  .spot .sp-b{display:flex;flex-direction:column;justify-content:center;padding:52px 56px}
-  .spot .sp-ey .m{display:none}
-  .spot .sp-ey{font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--rose-text)}
-  .spot h3{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(30px,3.2vw,46px);line-height:1.08;margin:14px 0 16px}
-  .spot h3 em{font-style:italic;font-weight:400;color:#C47E8A}
-  .spot p{font-size:17px;line-height:1.65;color:#4a4446;margin:0 0 22px}
-  .spot .sp-meta{display:flex;gap:18px;flex-wrap:wrap;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#7b7276;margin-bottom:26px}
-  .spot .sp-btn{align-self:flex-start;display:inline-block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--grad-h,#0A0A0A);padding:16px 34px;transition:transform .2s,box-shadow .2s}
-  .spot:hover .sp-btn{transform:translateY(-2px);box-shadow:0 8px 24px rgba(196,126,138,.35)}
+  .spot:before{content:"";position:absolute;right:-12%;top:-30%;width:70%;height:160%;background:radial-gradient(closest-side,rgba(196,126,138,.42),rgba(196,126,138,0));z-index:-1;animation:spGlow 7s ease-in-out infinite}
+  .spot:after{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.12);pointer-events:none}
+  @keyframes spGlow{50%{transform:translate(-6%,4%) scale(1.08);opacity:.8}}
+  .spot .sp-no{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+  .spot .sp-no b{white-space:nowrap;font-family:"Playfair Display",serif;font-weight:900;font-style:italic;font-size:64px;line-height:.8;background:linear-gradient(90deg,#C47E8A,#f3d2d8,#a35f6d,#f3d2d8,#C47E8A);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:logoShim 6s ease-in-out infinite}
+  .spot .sp-no span{font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:#e7b9c2}
+  .spot h3{font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(32px,3.6vw,52px);line-height:1.06;margin:0 0 18px;color:#fff}
+  .spot h3 em{font-style:italic;font-weight:400;color:#e7a3b0}
+  .spot p{font-size:17px;line-height:1.7;color:#cfc6c8;margin:0 0 22px;max-width:520px}
+  .spot .sp-meta{display:flex;gap:18px;flex-wrap:wrap;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#a89fa2;margin-bottom:30px}
+  .spot .sp-btn{position:relative;align-self:flex-start;display:inline-block;overflow:hidden;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#0A0A0A;background:#fff;padding:17px 36px;transition:transform .25s,box-shadow .25s}
+  .spot .sp-btn:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(196,126,138,.5) 50%,transparent 70%);transform:translateX(-120%);animation:spGlint 3.2s ease-in-out infinite}
+  @keyframes spGlint{60%,100%{transform:translateX(120%)}}
+  .spot:hover .sp-btn{transform:translateY(-2px);box-shadow:0 10px 30px rgba(196,126,138,.45)}
+  .spot .sp-b{display:flex;flex-direction:column}
+  .spot .sp-art{position:relative;display:flex;justify-content:center}
+  .spot .sp-pol{width:min(360px,100%);background:#fff;padding:12px 12px 0;transform:rotate(3deg);box-shadow:0 30px 60px rgba(0,0,0,.5);animation:spFloat 6s ease-in-out infinite;transition:transform .6s cubic-bezier(.2,1.2,.3,1)}
+  .spot:hover .sp-pol{animation-play-state:paused;transform:rotate(0) scale(1.04)}
+  @keyframes spFloat{50%{transform:rotate(1.5deg) translateY(-12px)}}
+  .spot .sp-pol .ph{aspect-ratio:auto;background:#efe8df;overflow:hidden}
+  .spot .sp-pol img,.spot .sp-pol video{display:block;width:100%;height:auto}
+  .spot .sp-pol .cp{display:flex;justify-content:space-between;align-items:center;padding:13px 4px 16px;color:#0A0A0A}
+  .spot .sp-pol .cp b{font-family:"Playfair Display",serif;font-weight:900;font-size:14px;white-space:nowrap}
+  .spot .sp-pol .cp>span{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--rose-text)}
+  .spot .sp-spark{position:absolute;color:#f3d2d8;font-size:18px;animation:spTw 2.6s ease-in-out infinite;pointer-events:none}
+  @keyframes spTw{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
+  @media (max-width:860px){.spot{grid-template-columns:1fr;gap:30px;padding:44px 26px 40px;margin:0 auto 46px}.spot .sp-art{order:-1}.spot .sp-pol{width:72%}.spot .sp-no{flex-direction:column;gap:8px}.spot .sp-no b{font-size:46px}.spot .sp-pol .cp>span{display:none}.spot p{font-size:15.5px}}
   .grid-more{display:flex;flex-direction:column;align-items:center;gap:14px;margin:64px auto 0;text-align:center}
   .grid-more .btn-primary{margin-top:0;padding:18px 44px}
   .grid-more span{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#7b7276}
-  @media (max-width:860px){.spot .sp-tag{display:none}.spot .sp-ey .m{display:inline}.spot .sp-ey .rf{display:none}.spot{grid-template-columns:1fr;margin-bottom:44px}.spot .sp-ph{min-height:0;aspect-ratio:4/3}.spot .sp-b{padding:30px 24px 32px}.spot p{font-size:15.5px}}
 
   .grid-head{text-align:center;margin:0 auto 64px;max-width:1240px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:18px 0 14px}
   .grid-head .nx-eyebrow{margin:0 0 10px}
@@ -4081,8 +4093,10 @@ const SPOT='how-to-ask-chatgpt-better-questions';
 function spotlight(list){
   const p=list.find(x=>x.slug===SPOT),box=document.getElementById('spotlight');if(!p||!box)return;
   const img=p.cardPhoto||p.image||p.cover;
-  box.outerHTML=`<a class="spot" id="spotlight" href="${link(p.slug)}"><div class="sp-ph">${p.video?media(p):`<img src="${esc(img)}" alt="${esc(p.title)}" loading="lazy" decoding="async">`}<span class="sp-tag"><i>✦</i> Most read</span></div>
-   <div class="sp-b"><div class="sp-ey"><span class="m">✦ Most read · </span>✦ Start here<span class="rf"> · Reader favorite</span></div><h3>${tSplit(p.title)}</h3>${p.excerpt?`<p>${esc(p.excerpt)}</p>`:''}<div class="sp-meta"><span>${esc(p.readTime||'')}</span></div><span class="sp-btn">Read the guide →</span></div></a>`;
+  box.outerHTML=`<a class="spot" id="spotlight" href="${link(p.slug)}">
+   <div class="sp-b"><div class="sp-no"><b>No. 1</b><span>Most read on the blog</span></div><h3>${tSplit(p.title)}</h3>${p.excerpt?`<p>${esc(p.excerpt)}</p>`:''}<div class="sp-meta"><span>${esc(p.readTime||'')}</span></div><span class="sp-btn">Read the guide →</span></div>
+   <div class="sp-art"><i class="sp-spark" style="left:6%;top:4%">✦</i><i class="sp-spark" style="right:4%;top:46%;animation-delay:-1s;font-size:13px">✦</i><i class="sp-spark" style="left:14%;bottom:6%;animation-delay:-1.8s;font-size:22px">✧</i>
+    <div class="sp-pol"><div class="ph">${p.video?media(p):`<img src="${esc(img)}" alt="${esc(p.title)}" loading="lazy" decoding="async">`}</div><div class="cp"><b>Lisa <span class="lhv">Haven</span> ♥</b><span>Reader favorite</span></div></div></div></a>`;
   const gm=document.getElementById('gmCount');if(gm)gm.textContent=list.length+' stories and counting';
 }
 fetch('/blog-posts.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(d=>{
