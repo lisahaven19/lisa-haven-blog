@@ -86,6 +86,11 @@ body{font-family:Inter,system-ui,sans-serif;background:#F2EDE6;color:#0A0A0A}
  .cap{font-size:13px;padding:8px 2px 11px}.dl span:first-child{font-size:10px}.dl{font-size:7.5px}.pol{padding:8px 8px 0}
 }
 
+.ph video{display:block;width:100%;height:auto}
+.dhv{position:absolute;left:10px;bottom:10px;display:inline-flex;align-items:center;gap:7px;padding:6px 11px 6px 9px;border-radius:100px;background:rgba(10,10,10,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:600 9.5px/1 Inter,system-ui,sans-serif;letter-spacing:.22em;border:1px solid rgba(255,255,255,.22)}
+.dhv i{width:0;height:0;border-left:7px solid #fff;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent;font-style:normal}
+.dhv:after{content:"";width:6px;height:6px;border-radius:50%;background:#e7a3b0;animation:dhvP 1.6s ease-in-out infinite}
+@keyframes dhvP{50%{opacity:.25;transform:scale(.7)}}
 .bd[hidden]{display:none}
 .topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 32px 0;max-width:1240px;margin:0 auto}
 .topbar a.logo{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:22px;color:#0A0A0A;text-decoration:none}
@@ -138,12 +143,15 @@ IT.forEach(function(it,i){
  var p=document.createElement('div');p.className='pol';p.dataset.i=i;
  p.style.width=w+'px';p.style.left=x+'px';p.style.top=Math.max(8,y)+'px';
  p.style.setProperty('--r',(((i*37)%9)-4)*.7+'deg');p.style.setProperty('--d',(6+(i%4))+'s');p.style.animationDelay=(-i*.8)+'s';
- p.innerHTML='<div class="in"><div class="dl"><span>Lisa <span class="lhv">Haven</span> \u2665</span><span>'+it.d+'</span></div><div class="ph"><img src="'+it.t+'" data-o="'+it.o+'" alt="'+it.l+'" draggable="false" decoding="async" '+(i<4?'fetchpriority="high"':'loading="lazy"')+' width="'+it.w+'" height="'+it.h+'" onerror="if(this.dataset.o&&this.src!==location.origin+this.dataset.o){this.src=this.dataset.o}">'+(it.v?'<span class="play">\u25b6</span>':'')+'</div><div class="cap">'+it.l+'</div></div>';
+ p.innerHTML='<div class="in"><div class="dl"><span>Lisa <span class="lhv">Haven</span> \u2665</span><span>'+it.d+'</span></div><div class="ph">'+(it.v?'<video data-v="'+it.v+'" data-o="'+it.vo+'" poster="'+it.t+'" muted loop playsinline preload="none" width="'+it.w+'" height="'+it.h+'"></video><span class="dhv"><i></i>VIDEO</span>':'<img src="'+it.t+'" data-o="'+it.o+'" alt="'+it.l+'" draggable="false" decoding="async" '+(i<4?'fetchpriority="high"':'loading="lazy"')+' width="'+it.w+'" height="'+it.h+'" onerror="if(this.dataset.o&&this.src!==location.origin+this.dataset.o){this.src=this.dataset.o}">')+'</div><div class="cap">'+it.l+'</div></div>';
  L[ly].appendChild(p);
 });
 /* how far each row slides so its last photo ends up on screen */
 var TRAVEL=[-minB+VW*.1,0,-minF+(mob?12:40)];
-document.getElementById('dh').style.height=(100+TRAVEL[2]/H*100*.5)+'vh';window.__TRAVEL=TRAVEL;}
+document.getElementById('dh').style.height=(100+TRAVEL[2]/H*100*.5)+'vh';window.__TRAVEL=TRAVEL;
+var vio=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!v.src){v.src=v.dataset.v;v.addEventListener('error',function f(){v.removeEventListener('error',f);v.src=v.dataset.o;v.play().catch(function(){})})}var pl=v.play();if(pl&&pl.catch)pl.catch(function(){})}else v.pause()})},{rootMargin:'300px'}):null;
+document.querySelectorAll('.pol video[data-v]').forEach(function(v){v.muted=true;if(vio)vio.observe(v);else{v.src=v.dataset.v;v.autoplay=true}});
+}
 var CDN='https://lisahavenphotos.b-cdn.net',STREAM='https://vz-53ab6b5d-ca8.b-cdn.net/';
 var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 function today(){var t=new Date();return t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2)}

@@ -1,4 +1,4 @@
-/* The Daily Haven (Dec 26, 2026): today's photos and short videos, "My life in frames."
+/* The Daily Haven (Dec 26, 2026). Homepage: "Real life. Uncut." Polaroid row that slides left to right as you scroll. Posts: small sneak peek strip.
    Data: /daily-haven.json  {"days":[{"date":"YYYY-MM-DD","items":[{"time":"7:02 AM","label":"Gym","src":"/images/daily/x.jpg","type":"image|video","poster":"optional.jpg"}]}]}
    Newest day first. Any element with [data-daily-haven] gets the strip. It stays hidden until there is at least 1 day. */
 (function(){
@@ -25,6 +25,34 @@
 .dh-lb figcaption{color:#fff;font-size:19px;margin-top:12px}\
 .dh-lb button{position:absolute;background:none;border:0;color:#fff;font-size:34px;cursor:pointer;padding:12px}\
 .dh-x{top:10px;right:14px}.dh-prev{left:6px;top:50%;transform:translateY(-50%)}.dh-next{right:6px;top:50%;transform:translateY(-50%)}\
+\
+/* homepage: compact "Real life. Uncut." row of Polaroids inside the About section */\
+.dhh{padding:10px 0 70px;font-family:Inter,system-ui,sans-serif;color:#0A0A0A;overflow:hidden}\
+.dhh-in{max-width:1240px;margin:0 auto;padding:0 32px}\
+.dhh-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;border-top:1px solid #0A0A0A;padding-top:26px}\
+.dhh-ey{font-size:12px;letter-spacing:.3em;font-weight:600;color:#8A4A57;text-transform:uppercase}\
+.dhh h2{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(40px,5.6vw,78px);line-height:.95;letter-spacing:-.02em;margin:10px 0 0}\
+.dhh h2 .lhv{font-weight:400}\
+.dhh-r{max-width:420px}\
+.dhh-r p{font-size:16px;line-height:1.6;color:#3d3436;margin:0 0 10px}\
+.dhh-r a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#0A0A0A;text-decoration:none;border-bottom:1px solid #C47E8A;padding-bottom:3px}\
+.dhh-row{margin-top:34px;padding:16px 0 26px}\
+.dhh-track{display:flex;align-items:flex-start;gap:30px;width:max-content;will-change:transform;padding:0 32px}\
+.dhp{flex:0 0 auto;width:250px;background:#fff;padding:11px 11px 0;border-radius:3px;box-shadow:0 2px 4px rgba(0,0,0,.06),0 16px 36px rgba(40,30,20,.17);cursor:zoom-in;border:0;text-align:left;font:inherit;color:inherit;transform:rotate(var(--r));transition:transform .45s cubic-bezier(.2,1.2,.3,1),box-shadow .4s}\
+.dhp:hover{transform:rotate(0) scale(1.05);box-shadow:0 4px 8px rgba(0,0,0,.08),0 28px 60px rgba(40,30,20,.26)}\
+.dhp-dl{display:flex;justify-content:space-between;align-items:center;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:2px 2px 8px;white-space:nowrap}\
+.dhp-dl b{font-family:"Playfair Display",serif;letter-spacing:.06em;font-size:12.5px;font-weight:900;text-transform:none}\
+.dhp-dl span{color:#8A4A57}\
+.dhp-ph{position:relative;background:#efe8df;overflow:hidden}\
+.dhp-ph img,.dhp-ph video{display:block;width:100%;height:auto}\
+.dhp-cap{padding:11px 4px 16px;font-family:"Playfair Display",serif;font-style:italic;font-size:17px;line-height:1.3}\
+/* classy video tag: black glass pill, white letters, a soft pulsing dot */\
+.dhv{position:absolute;left:10px;bottom:10px;display:inline-flex;align-items:center;gap:7px;padding:6px 11px 6px 9px;border-radius:100px;background:rgba(10,10,10,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:600 9.5px/1 Inter,system-ui,sans-serif;letter-spacing:.22em;border:1px solid rgba(255,255,255,.22)}\
+.dhv i{width:0;height:0;border-left:7px solid #fff;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent;font-style:normal}\
+.dhv:after{content:"";width:6px;height:6px;border-radius:50%;background:#e7a3b0;animation:dhvP 1.6s ease-in-out infinite}\
+@keyframes dhvP{50%{opacity:.25;transform:scale(.7)}}\
+@media(max-width:760px){.dhh{padding:6px 0 50px}.dhh-in{padding:0 18px}.dhp{width:46vw}.dhp-cap{font-size:13px;padding:8px 2px 11px}.dhp-dl b{font-size:10px}.dhp-dl{font-size:7.5px}.dhh-track{gap:18px;padding:0 18px}}\
+@media(prefers-reduced-motion:reduce){.dhh-track{transform:none!important}}\
 @media(max-width:600px){.dh{padding:40px 16px 44px}.dh-h{font-size:30px}.dh-card{flex-basis:72%;height:300px}.dh-past{margin-left:0}}';
   function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function fmt(d){var p=d.split('-');var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return m[+p[1]-1]+' '+(+p[2])}
@@ -46,6 +74,48 @@
     document.addEventListener('keydown',key);
   }
   function wire(root,items){root.addEventListener('click',function(e){var c=e.target.closest('.dh-card');if(c)lightbox(items,+c.getAttribute('data-i'))})}
+
+  var CDN='https://lisahavenphotos.b-cdn.net',STREAM='https://vz-53ab6b5d-ca8.b-cdn.net/';
+  function px(u){return u&&u.charAt(0)==='/'?CDN+u:u}
+  function vsrc(it){return it.bunny?STREAM+it.bunny+'/original':it.src}
+  function pmedia(it,lb){
+    var img=it.type==='video'?(it.poster||''):it.src,w=it.w||900,h=it.h||1600;
+    if(it.type==='video'){
+      if(lb)return '<video src="'+esc(vsrc(it))+'" poster="'+esc(px(img))+'" controls autoplay playsinline onerror="if(this.src.indexOf(\''+esc(it.src)+'\')<0)this.src=\''+esc(it.src)+'\'"></video>';
+      return '<video data-v="'+esc(vsrc(it))+'" data-o="'+esc(it.src)+'" poster="'+esc(px(img))+'" muted loop playsinline preload="none" width="'+w+'" height="'+h+'"></video><span class="dhv"><i></i>VIDEO</span>';
+    }
+    return '<img src="'+esc(px(img))+'" alt="'+esc(it.label||'Lisa Haven, The Daily Haven')+'" loading="lazy" decoding="async" width="'+w+'" height="'+h+'" onerror="this.onerror=null;this.src=\''+esc(img)+'\'">';
+  }
+  /* videos play silently while on screen, so people see they move */
+  var vio=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
+    if(e.isIntersecting){if(!v.src){v.src=v.dataset.v;v.addEventListener('error',function f(){v.removeEventListener('error',f);v.src=v.dataset.o;v.play().catch(function(){})})}var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{rootMargin:'200px'}):null;
+  function wireVideos(root){root.querySelectorAll('video[data-v]').forEach(function(v){v.muted=true;if(vio)vio.observe(v);else{v.src=v.dataset.v;v.autoplay=true}})}
+  function homeLightbox(items,i){
+    var lb=document.createElement('div');lb.className='dh-lb';
+    function show(){var it=items[i];lb.innerHTML='<button class="dh-x" aria-label="Close">×</button>'+(items.length>1?'<button class="dh-prev" aria-label="Previous">‹</button><button class="dh-next" aria-label="Next">›</button>':'')+'<figure>'+pmedia(it,true)+'<figcaption>'+esc(it.label||'')+'</figcaption></figure>';
+      var im=lb.querySelector('figure img');if(im)im.removeAttribute('loading')}
+    show();document.body.appendChild(lb);
+    function close(){lb.remove();document.removeEventListener('keydown',key)}
+    function go(d){i=(i+d+items.length)%items.length;show()}
+    function key(e){if(e.key==='Escape')close();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)}
+    lb.addEventListener('click',function(e){var t=e.target;if(t.classList.contains('dh-x')||t===lb)close();else if(t.classList.contains('dh-next'))go(1);else if(t.classList.contains('dh-prev'))go(-1)});
+    document.addEventListener('keydown',key);
+  }
+  function home(el,days){
+    var items=[];days.forEach(function(d){d.items.forEach(function(it){items.push(Object.assign({_d:fmt(d.date)},it))})});items=items.slice(0,20);
+    var order=items.slice().reverse(); /* oldest on the left, newest on the right, so it slides left to right */
+    el.className='dhh';
+    el.innerHTML='<div class="dhh-in"><div class="dhh-top"><div><div class="dhh-ey">✦ The Daily Haven · '+(days[0].date===todayStr()?'Today':fmt(days[0].date))+'</div><h2>Real life. <span class="lhv">Uncut.</span></h2></div><div class="dhh-r"><p>The days behind the 3 businesses. The wins, the dinners, the chaos and my girls. New stories drop every day.</p><a href="/daily-haven">See all of my day →</a></div></div></div>'
+      +'<div class="dhh-row"><div class="dhh-track">'+order.map(function(it,k){var r=((k*37)%9-4)*.6;return '<button class="dhp" style="--r:'+r+'deg" data-i="'+(items.length-1-k)+'" aria-label="Open '+esc(it.label||'')+'"><div class="dhp-dl"><b>Lisa <span class="lhv">Haven</span> ♥</b><span>'+esc(it._d)+'</span></div><div class="dhp-ph">'+pmedia(it)+'</div><div class="dhp-cap">'+esc(it.label||'')+'</div></button>'}).join('')+'</div></div>';
+    el.hidden=false;
+    var track=el.querySelector('.dhh-track'),row=el.querySelector('.dhh-row'),cur=null,raf=0;
+    function target(){var r=el.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));var over=Math.max(0,track.scrollWidth-row.clientWidth);return -over*(1-p)}
+    function tick(){var t=target();cur=cur===null?t:cur+(t-cur)*.12;track.style.transform='translateX('+cur.toFixed(1)+'px)';raf=Math.abs(t-cur)>.5?requestAnimationFrame(tick):0}
+    function kick(){if(!raf)raf=requestAnimationFrame(tick)}
+    addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);kick();
+    el.addEventListener('click',function(e){var c=e.target.closest('.dhp');if(c)homeLightbox(items,+c.getAttribute('data-i'))});
+    wireVideos(el);
+  }
   function strip(el,day,isPost){
     var label=day.date===todayStr()?'Today · '+fmt(day.date):fmt(day.date);
     el.className='dh'+(isPost?' dh-post':'');
@@ -63,7 +133,7 @@
   fetch('/daily-haven.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){
     var days=(j.days||[]).filter(function(d){return d.items&&d.items.length}).sort(function(a,b){return a.date<b.date?1:-1});
     if(!days.length)return;
-    document.querySelectorAll('[data-daily-haven]').forEach(function(el){strip(el,days[0],el.getAttribute('data-daily-haven')==='post')});
+    document.querySelectorAll('[data-daily-haven]').forEach(function(el){if(el.getAttribute('data-daily-haven')==='post')strip(el,days[0],true);else home(el,days)});
     var a=document.querySelector('[data-daily-haven-archive]');if(a)archive(a,days);
   }).catch(function(){});
 })();
