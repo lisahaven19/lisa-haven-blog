@@ -4082,8 +4082,7 @@ function spotlight(list){
   const p=list.find(x=>x.slug===SPOT),box=document.getElementById('spotlight');if(!p||!box)return;
   const img=p.cardPhoto||p.image||p.cover;
   box.outerHTML=`<a class="spot" id="spotlight" href="${link(p.slug)}"><div class="sp-ph">${p.video?media(p):`<img src="${esc(img)}" alt="${esc(p.title)}" loading="lazy" decoding="async">`}<span class="sp-tag"><i>✦</i> Most read</span></div>
-   <div class="sp-b"><div class="sp-ey"><span class="m">✦ Most read · </span>✦ Start here<span class="rf"> · Reader favorite</span></div><h3>${tSplit(p.title)}</h3>${p.excerpt?`<p>${esc(p.excerpt)}</p>`:''}<div class="sp-meta"><span>${esc(p.readTime||'')}</span><span id="spReads"></span></div><span class="sp-btn">Read the guide →</span></div></a>`;
-  fetch('/api/views?slug='+SPOT).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.value>=50){const s=document.getElementById('spReads');if(s)s.textContent='👁 '+Number(d.value).toLocaleString('en-US')+' reads'}}).catch(()=>{});
+   <div class="sp-b"><div class="sp-ey"><span class="m">✦ Most read · </span>✦ Start here<span class="rf"> · Reader favorite</span></div><h3>${tSplit(p.title)}</h3>${p.excerpt?`<p>${esc(p.excerpt)}</p>`:''}<div class="sp-meta"><span>${esc(p.readTime||'')}</span></div><span class="sp-btn">Read the guide →</span></div></a>`;
   const gm=document.getElementById('gmCount');if(gm)gm.textContent=list.length+' stories and counting';
 }
 fetch('/blog-posts.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(d=>{
