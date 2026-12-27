@@ -102,14 +102,17 @@
     document.addEventListener('keydown',key);
   }
   function home(el,days){
-    var items=[];days.forEach(function(d){d.items.forEach(function(it){items.push(Object.assign({_d:fmt(d.date)},it))})});items=items.slice(0,20);
+    var all=[];days.forEach(function(d){d.items.forEach(function(it){all.push(Object.assign({_d:fmt(d.date)},it))})});
+    /* homepage teaser: newest 10 photos, with the videos placed up front so people see them move */
+    var items=all.filter(function(x){return x.type!=='video'}).slice(0,10),vids=all.filter(function(x){return x.type==='video'}).slice(0,3);
+    vids.forEach(function(v,k){items.splice(Math.min(items.length,1+k*3),0,v)});
     var order=items.slice().reverse(); /* oldest on the left, newest on the right, so it slides left to right */
     el.className='dhh';
     el.innerHTML='<div class="dhh-in"><div class="dhh-top"><div><div class="dhh-ey">✦ The Daily Haven · '+(days[0].date===todayStr()?'Today':fmt(days[0].date))+'</div><h2>Real life. <span class="lhv">Uncut.</span></h2></div><div class="dhh-r"><p>The days behind the 3 businesses. The wins, the dinners, the chaos and my girls. New stories drop every day.</p><a href="/daily-haven">See all of my day →</a></div></div></div>'
       +'<div class="dhh-row"><div class="dhh-track">'+order.map(function(it,k){var r=((k*37)%9-4)*.6;return '<button class="dhp" style="--r:'+r+'deg" data-i="'+(items.length-1-k)+'" aria-label="Open '+esc(it.label||'')+'"><div class="dhp-dl"><b>Lisa <span class="lhv">Haven</span> ♥</b><span>'+esc(it._d)+'</span></div><div class="dhp-ph">'+pmedia(it)+'</div><div class="dhp-cap">'+esc(it.label||'')+'</div></button>'}).join('')+'</div></div>';
     el.hidden=false;
     var track=el.querySelector('.dhh-track'),row=el.querySelector('.dhh-row'),cur=null,raf=0;
-    function target(){var r=el.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));var over=Math.max(0,track.scrollWidth-row.clientWidth);return -over*(1-p)}
+    function target(){var r=el.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));p=Math.min(1,Math.max(0,(p-.12)/.7));var over=Math.max(0,track.scrollWidth-row.clientWidth);return -over*(1-p)}
     function tick(){var t=target();cur=cur===null?t:cur+(t-cur)*.12;track.style.transform='translateX('+cur.toFixed(1)+'px)';raf=Math.abs(t-cur)>.5?requestAnimationFrame(tick):0}
     function kick(){if(!raf)raf=requestAnimationFrame(tick)}
     addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);kick();
