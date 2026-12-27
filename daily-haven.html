@@ -160,10 +160,10 @@ fetch('/daily-haven.json',{cache:'no-cache'}).then(function(r){return r.json()})
  build();
 }).catch(function(){});
 /* real view counter: counts each visitor once, never Lisa's own visits */
-(function(){var slug='daily-haven',k='dh-seen',seen=false,el=document.getElementById('vw');
- try{if(new URLSearchParams(location.search).get('me')==='lisa')localStorage.setItem('lhOwner','1');seen=localStorage.getItem('lhOwner')==='1'||!!sessionStorage.getItem(k)}catch(e){}
+(function(){var slug='daily-haven',k='dh-seen',seen=false,me=false,el=document.getElementById('vw');
+ try{if(new URLSearchParams(location.search).get('me')==='lisa')localStorage.setItem('lhOwner','1');me=localStorage.getItem('lhOwner')==='1';seen=me||!!sessionStorage.getItem(k)}catch(e){}
  (seen?fetch('/api/views?slug='+slug):fetch('/api/views',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:slug})}))
- .then(function(r){return r.json()}).then(function(d){if(d&&d.value!=null){el.textContent=Number(d.value).toLocaleString('en-US');el.parentNode.hidden=false;try{sessionStorage.setItem(k,'1')}catch(e){}}}).catch(function(){})})();
+ .then(function(r){return r.json()}).then(function(d){if(d&&d.value!=null&&(me||d.value>=50)){el.textContent=Number(d.value).toLocaleString('en-US');el.parentNode.hidden=false;try{sessionStorage.setItem(k,'1')}catch(e){}}}).catch(function(){})})();
 var dh=document.getElementById('dh'),sc=document.getElementById('scroll'),y=0;
 function prog(){var r=dh.getBoundingClientRect(),h=r.height-innerHeight;return h>0?Math.min(1,Math.max(0,-r.top/h)):0}
 (function loop(){var p=prog();y+=(p-y)*.08;
