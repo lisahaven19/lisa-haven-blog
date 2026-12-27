@@ -70,3 +70,8 @@ For a new video: keep writing `video:` / `cardVideo:` as `/images/uploads/<name>
 
 ## Share card photo (Lisa's rule, Dec 16, 2026)
 - Every post thumbnail (share card) uses Lisa's white ruffles photo (`/images/uploads/hero-lisa-white.jpg`, the default `photo` in `tools/specs/share-cards.json`) unless she gives that post its own photo. New posts: leave `photo` off the card entry so the default is used.
+
+## The Daily Haven page (Dec 26, 2026)
+`/daily-haven` is the "Real life. Uncut." page: a header section, then Polaroids (homepage card style, photos never cropped) that slide left to right as you scroll. Data: `daily-haven.json` (newest day first). Each item needs `label`, `src`, `type`, and `w`/`h` (real photo size, so the frame matches the photo). Videos also get `poster` and `bunny` (Bunny Stream video id).
+Photos load from the Bunny pull zone `lisahavenphotos.b-cdn.net` (origin lisahaven.co, so any file in the repo is on Bunny by itself), with automatic fallback to lisahaven.co. New Daily Haven videos: import into Bunny Stream (library 835427) and add the id as `bunny`.
+Views: real counter at `/api/views` slug `daily-haven`, once per visitor session, never Lisa's own visits (`?me=lisa`).

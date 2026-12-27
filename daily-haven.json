@@ -6,32 +6,44 @@
     {
      "label": "DUMBO with my girls",
      "src": "/images/daily/ny-dumbo-wide.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 1080,
+     "h": 1440
     },
     {
      "label": "Cobblestones and hugs",
      "src": "/images/daily/ny-dumbo-lisa-mili-hug.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1350
     },
     {
      "label": "Prosecco at Cecconi's",
      "src": "/images/daily/ny-cecconis-prosecco.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Last night out",
      "src": "/images/daily/ny-lastnight-mirror.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Dinner at Carne Mare",
      "src": "/images/daily/ny-carne-mare-table.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Seaport lights",
      "src": "/images/daily/ny-seaport-tree.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     }
    ]
   },
@@ -41,22 +53,30 @@
     {
      "label": "Lunch at Cipriani",
      "src": "/images/daily/ny-cipriani-room.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Vivi's first Chanel",
      "src": "/images/daily/ny-chanel-vivi.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Fifth Avenue",
      "src": "/images/daily/ny-girls-fifth.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Christmas windows",
      "src": "/images/daily/ny-girls-window.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     }
    ]
   },
@@ -66,44 +86,62 @@
     {
      "label": "Wheels up",
      "src": "/images/daily/ny-airport.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Drybar blowouts",
      "src": "/images/daily/ny-drybar-mirror.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Joe's Pizza for lunch",
      "src": "/images/daily/ny-joes-boxes.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Dinner at COTE",
      "src": "/images/daily/ny-cote-wagyu-sandwich.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Cheers at COTE",
      "src": "/images/daily/ny-cote-drinks.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "Spot Dessert Bar",
      "src": "/images/daily/ny.mp4",
      "type": "video",
-     "poster": "/images/daily/ny-card.jpg"
+     "poster": "/images/daily/ny-card.jpg",
+     "w": 900,
+     "h": 1600,
+     "bunny": "23bfaae5-d1f1-48d0-b5b2-87ca9e76ee0e"
     },
     {
      "label": "Best hot chocolate",
      "src": "/images/daily/ny-spot-hot-chocolate.jpg",
-     "type": "image"
+     "type": "image",
+     "w": 900,
+     "h": 1600
     },
     {
      "label": "The cookie skillet",
      "src": "/images/daily/ny-spot-skillet.mp4",
      "type": "video",
-     "poster": "/images/daily/ny-spot-skillet-poster.jpg"
+     "poster": "/images/daily/ny-spot-skillet-poster.jpg",
+     "w": 900,
+     "h": 1600,
+     "bunny": "7863bfa3-6cdd-4d5d-9bdf-26a0178b87ff"
     }
    ]
   }
