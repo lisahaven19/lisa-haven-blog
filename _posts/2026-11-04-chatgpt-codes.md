@@ -154,6 +154,8 @@ Free ChatGPT accounts get up to 1,500 characters for custom instructions, so pic
 
 Pick 5 codes from this list tonight. Add them to your custom instructions, then try 1 on a real task tomorrow morning. You'll feel the difference by lunch.
 
+Ready for AI that does the work without you typing a code at all? Learn [how to create an AI agent with Claude](https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/) that briefs you every morning.
+
 **Want prompts that are already written for you?** [LUMAPROMPT.AI](https://www.lumaprompt.ai/?ref=blog-chatgpt-codes) is my library of prompts written by real human experts, for your business, your home and your family. They work in ChatGPT and Claude.
 
 ## FAQ

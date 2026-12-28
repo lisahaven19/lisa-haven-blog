@@ -378,8 +378,8 @@
   },
   {
    "slug": "how-to-lock-in-mentally",
-   "old": "how-to-lock-in-mentally-chart.jpg",
-   "out": "how-to-lock-in-mentally-chart-v2.jpg",
+   "old": "how-to-lock-in-mentally-chart-v2.jpg",
+   "out": "how-to-lock-in-mentally-chart-v3.jpg",
    "eyebrow": "How to lock in mentally",
    "title": "The 5 step <i>lock in</i> setup",
    "blocks": [
@@ -388,7 +388,7 @@
      "items": [
       {
        "t": "Pick 1 goal",
-       "d": "One measurable goal for the rest of the year."
+       "d": "One measurable goal for the next 10 weeks."
       },
       {
        "t": "If-then plan",
@@ -413,15 +413,15 @@
      "type": "bars",
      "items": [
       {
-       "label": "Days left in 2026 after Oct 19",
-       "value": "73",
+       "label": "Days in the first 10 weeks of 2027",
+       "value": "70",
        "pct": 100,
        "color": "ink"
       },
       {
        "label": "Average days to build a habit",
        "value": "66",
-       "pct": 90,
+       "pct": 94,
        "color": "rose"
       }
      ],

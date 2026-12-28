@@ -143,7 +143,7 @@ Want your prompts to work even better? My guide on [how to ask ChatGPT better qu
 ## FAQ
 
 **Can AI answer customer emails automatically?**
-Yes, some tools can send replies on their own. For a small business, I recommend letting AI draft and having a human send. You keep the speed and avoid the embarrassing mistakes.
+Yes, some tools can send replies on their own. For a small business, I recommend letting AI draft and having a human send. You keep the speed and avoid the embarrassing mistakes. If you want a bot that answers 24/7 inside an app like Discord or Slack, it needs a home online, like the [Railway app](https://lisahaven.co/blog/what-is-railway-app/).
 
 **Is it safe to paste customer emails into ChatGPT or Claude?**
 Remove personal details first, like phone numbers, addresses and order numbers. Then check your AI tool's privacy and data settings so you know how your chats are stored and used.

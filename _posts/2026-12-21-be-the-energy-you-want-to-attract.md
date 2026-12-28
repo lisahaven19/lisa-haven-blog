@@ -109,7 +109,7 @@ That's what it means to be your best self. Not perfect. Just healthy, at peace, 
 
 ## Be the energy you want to attract
 
-2027 is almost here. Walk into it protecting your energy. Stay away from bad energy, focus on your goals, and always, always be the example you want to see in the world.
+2027 is almost here. Walk into it protecting your energy. Stay away from bad energy, focus on your goals, and always, always be the example you want to see in the world. When you're ready to turn your goals into a plan, here is [how to lock in mentally](https://lisahaven.co/blog/how-to-lock-in-mentally/), 1 goal and 1 focus block at a time.
 
 You don't have to fight anyone. You just have to keep growing.
 

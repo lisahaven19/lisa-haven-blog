@@ -244,7 +244,7 @@ Do not try all 10 tonight. Pick the 1 that would help you most this week. For mo
 Yes. Every prompt in this post works on the free version of ChatGPT. Paid plans add extras like saved projects and longer chats, which make it easier to reuse your favorite prompts.
 
 **What is the best ChatGPT prompt for moms who feel overwhelmed?**
-Start with the brain dump prompt. Type everything on your mind, and ask ChatGPT to sort it into today, this week, and let go. It turns a messy head into a short list in about 5 minutes.
+Start with the brain dump prompt. Type everything on your mind, and ask ChatGPT to sort it into today, this week, and let go. It turns a messy head into a short list in about 5 minutes. Then, to actually get through that list, use my 5 step plan for [how to lock in mentally](https://lisahaven.co/blog/how-to-lock-in-mentally/) as a busy mom.
 
 **Is it safe to use ChatGPT for family planning?**
 Yes, if you keep personal details out. Use first names, skip addresses and school names, and never share private health or financial details. Treat it like a smart helper, not a vault.

@@ -136,6 +136,8 @@ For each item, give the guideline number, why it's a risk, and a safer rewrite. 
 
 AI doesn't replace an expert, and it doesn't replace you reading the rules. But it catches a lot before a human ever has to.
 
+One more thing to know before launch: your app's backend and any helper bots need a place to run online. If you are new to that, here is [what the Railway app is](https://lisahaven.co/blog/what-is-railway-app/), what it costs and how it compares to Heroku.
+
 ## Tools I use for this
 
 *Some links in this post may be affiliate links, which means I may earn a small commission at no extra cost to you. I only share tools I really use.*
