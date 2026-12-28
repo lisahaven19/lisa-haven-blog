@@ -36,8 +36,17 @@
 .dhh-r{max-width:420px}\
 .dhh-r p{font-size:16px;line-height:1.6;color:#3d3436;margin:0 0 10px}\
 .dhh-r a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#0A0A0A;text-decoration:none;border-bottom:1px solid #C47E8A;padding-bottom:3px}\
-.dhh-row{margin-top:34px;padding:16px 0 26px}\
-.dhh-track{display:flex;align-items:flex-start;gap:30px;width:max-content;will-change:transform;padding:0 32px}\
+.dhh-nav{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:24px}\
+.dhh-nav span{font-size:17px;color:#3d3436;margin-right:4px}\
+.dhh-nav button{width:50px;height:50px;border-radius:50%;border:1px solid #0A0A0A;background:#0A0A0A;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;transition:opacity .25s,background .25s}\
+.dhh-nav button:hover{background:#8A4A57;border-color:#8A4A57}\
+.dhh-nav button:focus-visible{outline:2px solid #C47E8A;outline-offset:3px}\
+.dhh-nav button[disabled]{opacity:.25;cursor:default;background:#0A0A0A;border-color:#0A0A0A}\
+/* a real sideways scroller: swipe, trackpad, mouse drag or arrows */\
+.dhh-row{padding:30px 0 60px;margin-bottom:-34px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;cursor:grab}\
+.dhh-row::-webkit-scrollbar{display:none}\
+.dhh-row.drag{cursor:grabbing;user-select:none;-webkit-user-select:none}.dhh-row.drag .dhp{pointer-events:none}\
+.dhh-track{display:flex;align-items:flex-start;gap:30px;width:max-content;padding:0 32px}\
 .dhp{flex:0 0 auto;width:250px;background:#fff;padding:11px 11px 0;border-radius:3px;box-shadow:0 2px 4px rgba(0,0,0,.06),0 16px 36px rgba(40,30,20,.17);cursor:zoom-in;border:0;text-align:left;font:inherit;color:inherit;transform:rotate(var(--r));transition:transform .45s cubic-bezier(.2,1.2,.3,1),box-shadow .4s}\
 .dhp:hover{transform:rotate(0) scale(1.05);box-shadow:0 4px 8px rgba(0,0,0,.08),0 28px 60px rgba(40,30,20,.26)}\
 .dhp-dl{display:flex;justify-content:space-between;align-items:center;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;padding:2px 2px 8px;white-space:nowrap}\
@@ -52,7 +61,6 @@
 .dhv:after{content:"";width:6px;height:6px;border-radius:50%;background:#e7a3b0;animation:dhvP 1.6s ease-in-out infinite}\
 @keyframes dhvP{50%{opacity:.25;transform:scale(.7)}}\
 @media(max-width:760px){.dhh{padding:6px 0 50px}.dhh-in{padding:0 18px}.dhp{width:46vw}.dhp-cap{font-size:13px;padding:8px 2px 11px}.dhp-dl b{font-size:10px}.dhp-dl{font-size:7.5px}.dhh-track{gap:18px;padding:0 18px}}\
-@media(prefers-reduced-motion:reduce){.dhh-track{transform:none!important}}\
 @media(max-width:600px){.dh{padding:40px 16px 44px}.dh-h{font-size:30px}.dh-card{flex-basis:72%;height:300px}.dh-past{margin-left:0}}';
   function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function fmt(d){var p=d.split('-');var m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return m[+p[1]-1]+' '+(+p[2])}
@@ -99,6 +107,9 @@
     function go(d){i=(i+d+items.length)%items.length;show()}
     function key(e){if(e.key==='Escape')close();if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)}
     lb.addEventListener('click',function(e){var t=e.target;if(t.classList.contains('dh-x')||t===lb)close();else if(t.classList.contains('dh-next'))go(1);else if(t.classList.contains('dh-prev'))go(-1)});
+    var sx=null,sy=0;
+    lb.addEventListener('touchstart',function(e){sx=e.touches.length===1&&!e.target.closest('video')?e.touches[0].clientX:null;sy=e.touches[0].clientY},{passive:true});
+    lb.addEventListener('touchend',function(e){if(sx===null)return;var t=e.changedTouches[0],dx=t.clientX-sx;if(items.length>1&&Math.abs(dx)>45&&Math.abs(dx)>Math.abs(t.clientY-sy))go(dx<0?1:-1);sx=null});
     document.addEventListener('keydown',key);
   }
   function home(el,days){
@@ -109,14 +120,35 @@
     var order=items.slice().reverse(); /* oldest on the left, newest on the right, so it slides left to right */
     el.className='dhh';
     el.innerHTML='<div class="dhh-in"><div class="dhh-top"><div><div class="dhh-ey">✦ The Daily Haven · '+(days[0].date===todayStr()?'Today':fmt(days[0].date))+'</div><h2>Real life. <span class="lhv">Uncut.</span></h2></div><div class="dhh-r"><p>The days behind the 3 businesses. The wins, the dinners, the chaos and my girls. New stories drop every day.</p><a href="/daily-haven">See all of my day →</a></div></div></div>'
+      +'<div class="dhh-in"><div class="dhh-nav"><span>Slide to see more</span><button type="button" class="dhh-l" aria-label="Slide photos left"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button type="button" class="dhh-n" aria-label="Slide photos right"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button></div></div>'
       +'<div class="dhh-row"><div class="dhh-track">'+order.map(function(it,k){var r=((k*37)%9-4)*.6;return '<button class="dhp" style="--r:'+r+'deg" data-i="'+(items.length-1-k)+'" aria-label="Open '+esc(it.label||'')+'"><div class="dhp-dl"><b>Lisa <span class="lhv">Haven</span> ♥</b><span>'+esc(it._d)+'</span></div><div class="dhp-ph">'+pmedia(it)+'</div><div class="dhp-cap">'+esc(it.label||'')+'</div></button>'}).join('')+'</div></div>';
     el.hidden=false;
-    var track=el.querySelector('.dhh-track'),row=el.querySelector('.dhh-row'),cur=null,raf=0;
-    function target(){var r=el.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));p=Math.min(1,Math.max(0,(p-.12)/.7));var over=Math.max(0,track.scrollWidth-row.clientWidth);return -over*(1-p)}
-    function tick(){var t=target();cur=cur===null?t:cur+(t-cur)*.12;track.style.transform='translateX('+cur.toFixed(1)+'px)';raf=Math.abs(t-cur)>.5?requestAnimationFrame(tick):0}
-    function kick(){if(!raf)raf=requestAnimationFrame(tick)}
-    addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);kick();
-    el.addEventListener('click',function(e){var c=e.target.closest('.dhp');if(c)homeLightbox(items,+c.getAttribute('data-i'))});
+    var row=el.querySelector('.dhh-row'),L=el.querySelector('.dhh-l'),N=el.querySelector('.dhh-n'),cur=null,raf=0,mine=false;
+    var still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+    function over(){return Math.max(0,row.scrollWidth-row.clientWidth)}
+    /* glides by itself as the page scrolls, until the reader slides it. Then it is all theirs. */
+    function take(){mine=true;if(raf){cancelAnimationFrame(raf);raf=0}}
+    function target(){if(still)return over();var r=el.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));p=Math.min(1,Math.max(0,(p-.12)/.7));return over()*(1-p)}
+    function tick(){raf=0;if(mine)return;var t=target();cur=cur===null?t:cur+(t-cur)*.12;row.scrollLeft=cur;if(Math.abs(t-cur)>.5)raf=requestAnimationFrame(tick)}
+    function kick(){if(!raf&&!mine)raf=requestAnimationFrame(tick)}
+    function ends(){L.disabled=row.scrollLeft<4;N.disabled=row.scrollLeft>over()-4}
+    addEventListener('scroll',kick,{passive:true});addEventListener('resize',function(){kick();ends()});kick();
+    row.addEventListener('scroll',function(){ends()},{passive:true});ends();
+    row.addEventListener('wheel',function(e){if(Math.abs(e.deltaX)>Math.abs(e.deltaY)||e.shiftKey)take()},{passive:true});
+    row.addEventListener('focusin',function(e){if(e.target.matches(':focus-visible'))take()});
+    var tx=0,ty=0;
+    row.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
+    row.addEventListener('touchmove',function(e){var dx=Math.abs(e.touches[0].clientX-tx),dy=Math.abs(e.touches[0].clientY-ty);if(dx>4&&dx>dy)take()},{passive:true});
+    function by(d){take();row.scrollBy({left:d*Math.max(220,row.clientWidth*.7),behavior:still?'auto':'smooth'})}
+    L.addEventListener('click',function(){by(-1)});N.addEventListener('click',function(){by(1)});
+    /* mouse: grab and drag; a drag never opens a photo */
+    var down=null,moved=false;
+    row.addEventListener('dragstart',function(e){e.preventDefault()});
+    row.addEventListener('pointerdown',function(e){moved=false;if(e.pointerType==='mouse'&&e.button===0)down={x:e.clientX,s:row.scrollLeft}});
+    addEventListener('pointermove',function(e){if(!down)return;var d=e.clientX-down.x;if(!moved&&Math.abs(d)>6){moved=true;take();down.s=row.scrollLeft;down.x=e.clientX;d=0;row.classList.add('drag')}if(moved)row.scrollLeft=down.s-d});
+    function up(){if(!down)return;down=null;row.classList.remove('drag');setTimeout(function(){moved=false},0)}
+    addEventListener('pointerup',up);addEventListener('pointercancel',up);
+    el.addEventListener('click',function(e){if(moved)return;var c=e.target.closest('.dhp');if(c)homeLightbox(items,+c.getAttribute('data-i'))});
     wireVideos(el);
   }
   function strip(el,day,isPost){
