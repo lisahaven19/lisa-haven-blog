@@ -71,7 +71,7 @@ h1 i{{font-weight:400;color:#C47E8A}}
 .fill{{height:100%;border-radius:22px}}
 .rose{{background:linear-gradient(90deg,#3D1E25,#C47E8A)}}
 .ink{{background:#0A0A0A}}
-.src{{font-size:26px;color:#555;line-height:1.4}}
+.src{{font-size:36px;color:#555;line-height:1.4}}
 .tl{{background:#F9F6F1;border:3px solid #E8E1D8;border-radius:30px;padding:24px 52px}}
 .tr{{display:flex;gap:40px;align-items:center;padding:24px 0;border-bottom:2px solid #E8E1D8}}
 .tr:last-child{{border-bottom:0}}
@@ -90,7 +90,7 @@ h1 i{{font-weight:400;color:#C47E8A}}
 .row .t{{margin:0 0 8px;font-family:Playfair;font-weight:800;font-size:50px}}
 .row.hl .t{{color:#E8B4BE}}
 .row.hl .d{{color:#eee}}
-.ft{{position:absolute;bottom:52px;left:90px;right:90px;display:flex;justify-content:space-between;font-size:26px;letter-spacing:.3em;color:#555}}
+.ft{{position:absolute;bottom:52px;left:90px;right:90px;display:flex;justify-content:space-between;font-size:32px;letter-spacing:.2em;color:#555}}
 """
 
 # Phone version: narrower canvas, 1 column, so the same text reads about 2 times bigger on a phone.

@@ -11,6 +11,7 @@ const POLLS = {
   'first-widget': ['todo', 'countdown', 'numbers', 'verse'],
   'mom-ai-first': ['meals', 'trips', 'email', 'learn'],
   'vacation-handoff': ['inbox', 'questions', 'social', 'nothing'],
+  'one-percent-first': ['body', 'business', 'home', 'faith'],
 };
 
 const json = (status, body) => new Response(JSON.stringify(body), {
