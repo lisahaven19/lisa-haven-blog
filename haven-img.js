@@ -14,7 +14,7 @@
       if(!m||!OK.test(m[1])||/\ssrcset=|\sonerror=/i.test(t))return t;
       var p=m[1],set=W.map(function(w){return at(p,w)+' '+w+'w'}).join(', ');
       return t.replace(m[0],' src="'+at(p,1080)+'" srcset="'+set+'" sizes="'+(SIZES[kind]||SIZES.post)+'" data-o="'+p+'" onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=this.dataset.o"');
-    }).replace(/\sposter="([^"]+)"/gi,function(t,p){return OK.test(p)?' poster="'+at(p,1080)+'"':t});
+    }).replace(/\sposter="([^"]+)"/gi,function(t,p){return OK.test(p)?(kind==='card'?' data-poster="':' poster="')+at(p,1080)+'"':t});
   }
   var api={tag:tag,url:url,on:ON};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HImg=api;

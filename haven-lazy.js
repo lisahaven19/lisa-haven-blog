@@ -82,6 +82,7 @@
     es.forEach(function(e){
       var v = e.target;
       if (e.isIntersecting) {
+        if (v.dataset.poster) { v.poster = v.dataset.poster; v.removeAttribute('data-poster'); }
         if (!v.getAttribute('src') && v.dataset.lsrc) enqueue(v);
         else { var p = v.play(); if (p && p.catch) p.catch(function(){}); }
       } else if (v.getAttribute('src') && !v.paused) {
@@ -91,7 +92,7 @@
   }, { rootMargin: '300px 0px' }) : null;
   function watch(v){
     if (seen.has(v)) return; seen.add(v);
-    if (!io) { setSrc(v); return; }
+    if (!io) { if (v.dataset.poster) v.poster = v.dataset.poster; setSrc(v); return; }
     v.preload = 'none';
     io.observe(v);
   }
