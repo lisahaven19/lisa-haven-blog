@@ -5,8 +5,8 @@ emoji: 💌
 date: 2026-10-22T19:30:00.000-04:00
 readTime: 8 min read
 excerpt: "How to use AI to answer customer emails: build an answer bank once, let AI draft every reply in your voice, then check and send. My 5 step system, plus prompts."
-seoTitle: "How to Use AI to Answer Customer Emails (Free Prompts)"
-metaDescription: "How to use AI to answer customer emails: build 1 answer bank, let AI draft replies in your voice, then check and send. My 5 step system and copy-ready prompts."
+seoTitle: "How to Answer Customer Emails With AI (Free Prompts)"
+metaDescription: "Answer customer emails in minutes: write your real answers once, let AI draft every reply in your voice, then check and send. Free prompts inside."
 image: /images/uploads/how-to-use-ai-to-answer-customer-emails-cover.png
 draft: false
 ---

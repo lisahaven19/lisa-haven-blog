@@ -8,7 +8,7 @@ updated: 2026-12-28T07:00:00.000-05:00
 excerpt: "How to lock in mentally, even with a full life: 1 goal, an if-then plan, short focus blocks and AI that keeps you on track. Start today and start 2027 strong."
 image: /images/uploads/how-to-lock-in-mentally-cover.png
 seoTitle: "How to Lock In Mentally: 5 Steps to Start 2027 Strong"
-metaDescription: "How to lock in mentally, even with a full life: 1 goal, an if-then plan, short focus blocks and AI that keeps you on track. Start today and start 2027 strong."
+metaDescription: "Can't focus? Pick 1 goal, make an if-then plan, work in short blocks, and let AI keep you on track. 5 steps to lock in mentally and start 2027 strong."
 draft: false
 ---
 Here is how to lock in mentally, in short: **pick 1 goal, decide exactly when and where you will work on it, remove the 1 thing that pulls you away, and protect short focus blocks until they become a habit.** Locking in is a setup you build, and you can build it today.

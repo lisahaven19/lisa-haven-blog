@@ -8,7 +8,7 @@ excerpt: "How to be the energy you want to attract: 10 things happy people do di
 image: /images/uploads/hero-lisa-white.jpg
 cover: /images/uploads/be-the-energy-you-want-to-attract-cover.png
 seoTitle: "How to Be the Energy You Want to Attract (10 Habits)"
-metaDescription: "How to be the energy you want to attract: 10 things happy people do differently, from celebrating others to skipping drama and growing 1% better daily."
+metaDescription: "Want better people around you? Be the energy you want to attract. 10 things happy people do differently, and how to start with just 1 today."
 draft: false
 ---
 You can feel someone's energy from a mile away.

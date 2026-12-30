@@ -7,8 +7,8 @@ readTime: 7 min read
 excerpt: I am building a UGC creator program for my app before it even launches.
   Here are 7 lessons, plus how AI helps me run it, for any founder who wants to
   do the same.
-seoTitle: How to Build a UGC Creator Program Before Launch
-metaDescription: "How to build a UGC creator program before launch: 7 lessons from lining up creators for my app early, plus how I use AI to run the program day to day."
+seoTitle: "How to Build a UGC Creator Program Before You Launch"
+metaDescription: "Have creators ready to post on day 1. The 7 lessons I learned building a UGC creator program before launch, and how AI helps me run it every day."
 image: /images/uploads/ugc-creator-program-cover-v3.png
 ---
 My app isn't live yet, and I already have about 20 user generated content (UGC) creators ready to post about it.
@@ -17,7 +17,7 @@ That didn't happen by luck. It happened because I had a plan. Today I'm going to
 
 ## First, where have I been?
 
-You may have noticed it's been quiet around here. I had surgery, and I needed time to heal.
+You may have noticed it's been quiet around here. I had surgery ([my honest review is here](/blog/midface-lift-in-turkey-review/)), and I needed time to heal.
 
 I'm back now. I feel strong, and I thank God for that. Thank you for waiting for me. Let's get to work.
 

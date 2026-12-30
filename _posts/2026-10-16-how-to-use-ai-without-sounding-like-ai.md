@@ -6,15 +6,16 @@ date: 2026-10-16T12:00:00.000-04:00
 readTime: 14 min read
 excerpt: "How to use AI without sounding like AI: the 7 step system I use to run 3 businesses with AI while every post, email and caption still sounds like me."
 image: /images/uploads/how-to-use-ai-without-sounding-like-ai-cover.png
-seoTitle: "How to Use AI Without Sounding Like AI: 7 Steps"
-metaDescription: "How to use AI without sounding like AI: my 7 step system to keep your real voice in every post, email and caption, plus a robot word list and my prompts."
+seoTitle: "How to Use AI Without Sounding Like AI (7 Steps)"
+metaDescription: "People can spot AI writing fast. Here are my 7 steps to keep your real voice in every post, email and caption, plus the robot words to cut."
 draft: false
+updated: 2026-12-30T10:30:00.000-05:00
 ---
+To use AI without sounding like AI, **give it your real voice, your real stories and your real opinions, then cut every robot word and edit the final 20% yourself.** AI writes the draft. You write the truth.
+
 This week I wrote a rulebook for this blog. 46 rules. 1 of them is a list of banned words: "delve," "tapestry," "in today's fast-paced world." I write my own posts, and I use AI to edit and polish them. If AI ever suggests one of those words, it gets cut. No discussion.
 
 A few days before that, I gave my AI assistant another rule: no more hearts and emojis in the messages it drafts for my team and my creators. Keep it direct. Keep it professional. Keep it me.
-
-So here's the short answer on how to use AI without sounding like AI: give AI your real voice, your real stories and your real opinions, let it do the heavy lifting on structure and speed, then cut every robot word and edit the final 20% yourself. AI writes the draft. You write the truth.
 
 I run 3 businesses with AI as a mom of 3. AI is in almost everything I do. And I still want every word you read from me to sound like me. This is exactly how I do it.
 

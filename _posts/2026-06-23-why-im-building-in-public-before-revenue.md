@@ -7,8 +7,8 @@ readTime: 6 min read
 excerpt: Most founders wait until they're making money to talk about their
   business. I'm building in public before revenue, on purpose. Here's why.
 image: /images/uploads/ambition.jpg.jpeg
-seoTitle: "Building in Public Before Revenue: Why I Started Early"
-metaDescription: "Most founders wait until they make money to talk about their business. I am building in public before revenue, on purpose. Here is why it works."
+seoTitle: "Building in Public Before Revenue: Why I Did It Anyway"
+metaDescription: "Most founders stay quiet until the money comes. I started building in public before revenue, on purpose. Here is what it does for me and how to start."
 ---
 I built 3 businesses before a single one made me a dollar. And instead of hiding until the money shows up, I'm building in public before revenue, and I'm doing it on purpose.
 

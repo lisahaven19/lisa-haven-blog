@@ -6,8 +6,8 @@ date: 2026-11-13T01:00:00.000-05:00
 readTime: 8 min read
 excerpt: "I opened Claude in Chrome, talked to it like a travel agent and it found my dream all inclusive in Cancun, on budget. Here is the exact prompt."
 image: /images/uploads/claude-chrome-extension-cover-v5.jpg
-seoTitle: "Claude Chrome Extension: How It Booked My Trip"
-metaDescription: "How the Claude Chrome extension found and booked my Cancun all inclusive on Expedia, under $1,000 a night. My exact prompt, the spa review and every photo."
+seoTitle: "Claude Chrome Extension: How I Used It to Book a Trip"
+metaDescription: "I told the Claude Chrome extension what I wanted and it found my Cancun all inclusive on Expedia. My exact prompt, how it works and every photo."
 draft: false
 ---
 Miami had rained on me every single weekend. I was tired, I was working nonstop and I needed a beach that actually had sun. So one night, I opened the Claude extension in Chrome, turned on my microphone and started talking to it like it was my travel agent.

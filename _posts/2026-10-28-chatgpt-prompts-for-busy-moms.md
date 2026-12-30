@@ -222,7 +222,7 @@ AI is a great helper, but it is still a website. Keep your family safe:
 
 If you want to lock down your family's privacy even more, read my guide on [how to remove your address from the internet with AI](https://lisahaven.co/blog/remove-your-address-from-the-internet/).
 
-Selling clothes you no longer wear? Here is how I use [ChatGPT for Poshmark photos](/blog/chatgpt-poshmark-photos/), so I never have to try anything on.
+Selling clothes you no longer wear? Here is how I use [ChatGPT for Poshmark photos](/blog/chatgpt-poshmark-photos/), so I never have to try anything on. For everything else, copy my [15 ChatGPT image prompts for your business](/blog/chatgpt-image-prompts/).
 
 ## Tools I use for this
 

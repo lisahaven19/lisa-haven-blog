@@ -7,8 +7,8 @@ readTime: 15 min read
 excerpt: "Everyone is talking about OpenClaw, the AI agent that runs your whole computer. Here is what the security reports really found, and why I trust Claude with my 3 businesses instead."
 image: /images/uploads/is-openclaw-safe-cover.png
 cover: /images/uploads/is-openclaw-safe-cover.png
-seoTitle: "Is OpenClaw Safe? Why I Chose Claude Instead"
-metaDescription: "Is OpenClaw safe? What the 2026 security reports found, the fixes since, a free safety checklist, and why I run my 3 businesses on Claude instead."
+seoTitle: "Is OpenClaw Safe? The Risks, the Fixes and My Choice"
+metaDescription: "Is OpenClaw safe? What the 2026 security reports found, what got fixed, a free safety checklist, and why I run my 3 businesses on Claude instead."
 draft: false
 ---
 It was almost midnight. My girls were asleep, I was ironing their school clothes for Monday, and I was talking to Claude out loud, planning my whole week while my hands stayed busy. Somewhere between a tiny pair of leggings and a school uniform, I asked myself the question half the internet is asking right now: should I be using OpenClaw instead?

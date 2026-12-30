@@ -1,5 +1,5 @@
 ---
-title: From 0 to 3 Businesses: What Nobody Tells You About Building While Raising Kids
+title: "How to Build a Business While Raising Kids: What Nobody Tells You"
 category: The Journey
 emoji: 🚀
 date: 2026-06-08
@@ -7,8 +7,8 @@ readTime: 6 min read
 excerpt: Building three businesses as a mom of three daughters taught me
   things no business book ever could. Here's the unfiltered truth.
 image: /images/uploads/family-photo.jpg
-seoTitle: "How to Build a Business While Raising Kids: 0 to 3"
-metaDescription: "Building 3 businesses as a mom of 3 daughters taught me what no business book could. The real lessons on time, focus and doing it anyway, unfiltered."
+seoTitle: "How to Build a Business While Raising Kids (I Built 3)"
+metaDescription: "The honest version. What building 3 businesses while raising 3 daughters really taught me about time, focus and doing it anyway."
 ---
 Everyone sees the [vision board](https://lisahaven.co/blog/i-manifested-three-companies-heres-the-part-the-law-of-attraction-crowd-wont-tell-you/). Nobody sees the 3am work while the baby sleeps and the rest of the house has finally gone quiet.
 

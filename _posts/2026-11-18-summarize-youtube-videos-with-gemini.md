@@ -6,15 +6,16 @@ date: 2026-11-18T08:30:00.000-05:00
 readTime: 9 min read
 excerpt: "How I use Gemini to summarize 1 and 2 hour founder videos, pull out every strategy with timestamps, and turn them into my own marketing playbook. With a live demo."
 image: /images/uploads/summarize-youtube-videos-with-gemini-cover.png
-seoTitle: "How to Summarize YouTube Videos With Gemini (Live Demo)"
-metaDescription: "How to summarize YouTube videos with Gemini: use the Ask button, get timestamps, and turn any long video into a step by step plan. My live demo and prompts."
+seoTitle: "How to Summarize a YouTube Video With Gemini (3 Steps)"
+metaDescription: "Skip the 2 hour video. Tap Ask, get the main points with timestamps, then turn it into a step by step plan with Gemini. My live demo and prompts."
 draft: false
+updated: 2026-12-30T10:30:00.000-05:00
 ---
+To summarize a YouTube video with Gemini, **open the video on YouTube, tap the Ask button under it (the little star icon), and tap "Summarize the video."** You get the main points with timestamps you can click. Want a full step by step plan? Paste the video link into Gemini and ask it to pull out every strategy.
+
 Some of the best business advice I have ever gotten came from a YouTube video. The problem? Most of those videos are 1 or 2 hours long, and I watch so many that I forget half of what I learned by Friday.
 
 So I built a system. Every week I watch the newest founder interviews from Starter Story and Superwall, and Gemini helps me turn the best ones into my own marketing playbook.
-
-So, how do you summarize YouTube videos with Gemini? **Open the video on YouTube, tap the Ask button under it (the little star icon), and tap "Summarize the video." Gemini gives you the main points with clickable timestamps. For a full step by step plan, paste the video link into Gemini and ask it to pull out every strategy.** That is the whole idea. The details below are what make it useful.
 
 Here is my exact system, a live demo of it working, and the prompts I use.
 

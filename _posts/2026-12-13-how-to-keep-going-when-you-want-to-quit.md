@@ -11,7 +11,7 @@ cardVideo: /images/uploads/how-to-keep-going-when-you-want-to-quit-card-top.mp4
 cardPhoto: /images/uploads/how-to-keep-going-when-you-want-to-quit-lisa.jpg
 cover: /images/uploads/how-to-keep-going-when-you-want-to-quit-cover.png
 seoTitle: "How to Keep Going When You Want to Quit (7 Steps)"
-metaDescription: "Apple rejected my app 4 times and I didn't quit. Here are the 7 steps that keep me going, from faith to small daily wins, so you can keep going too."
+metaDescription: "Apple rejected my app 4 times and I didn't quit. Here are the 7 steps that kept me going, from faith to tiny daily wins, so you can keep going too."
 draft: false
 ---
 Apple rejected my app 4 times.
@@ -96,7 +96,7 @@ Here is what that looks like for me. I built a simple CEO dashboard with AI that
 
 **Try this:** write your 1 big goal for the month, then 3 small goals for this week that move you toward it. Put them where you see them every morning.
 
-If you want to build your own, start with how I set up [an AI agent with Claude to run my business](https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude-to-run-your-business-step-by-step/).
+If you want to build your own, start with how I set up [an AI agent with Claude to run my business](https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/).
 
 ### 5. Protect your enthusiasm
 

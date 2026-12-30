@@ -7,7 +7,7 @@ readTime: 8 min read
 excerpt: "How to use AI to write blog posts that rank on Google: find what people search for free, answer it first, add your real experience and let AI edit, not write."
 image: /images/uploads/how-to-use-ai-to-write-blog-posts-that-rank-cover.png
 seoTitle: "How to Use AI to Write Blog Posts That Rank on Google"
-metaDescription: "How to use AI to write blog posts that rank on Google with free tools only: find real searches, answer first, add your story and let AI edit. My 6 step system."
+metaDescription: "Find what people really search, answer it first, add your story, and let AI edit. My 6 step system to write blog posts that rank, with free tools only."
 draft: false
 ---
 I run 3 businesses, and I do not have a marketing team or a big budget for ads. So I want my blog to bring in readers for free, every day, even while I am at the gym or picking up my girls. That means Google.

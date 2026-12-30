@@ -8,17 +8,18 @@ excerpt: "VIXA is finally live on the App Store. Here is what really happened in
 image: /images/uploads/what-to-do-after-your-app-launches-cover.png
 cover: /images/uploads/what-to-do-after-your-app-launches-cover.png
 seoTitle: "What to Do After Your App Launches (Real Week 1 Numbers)"
-metaDescription: "What to do after your app launches: my real first week with VIXA, the honest numbers, the 5 things I fixed fast, and how I use AI to run it all as a founder."
+metaDescription: "Your app is live. Now what? My real first week with VIXA, the honest numbers, the 5 things I fixed fast, and how I use AI to keep it all running."
 draft: false
+updated: 2026-12-30T10:30:00.000-05:00
 ---
+
+After your app launches, **watch your numbers every day, find the 1 thing that is broken in your funnel, fix it fast, and get real reviews.** Launch day is not the finish line. It is day 1 of a much harder job.
 
 Last night I sat on my couch and watched Claude test my own app. My iPhone sat locked on the table. On my Mac, Claude opened TestFlight, ran 3 analyses, bought a test subscription and tried to cancel it, just like a real user would. Then it handed me 11 things to fix before the next update.
 
 That is what life looks like 10 days after launch.
 
-If you are wondering **what to do after your app launches**, here is the short answer: watch your numbers every day, find the 1 thing that is broken in your funnel, fix it fast, and get real reviews. Launch day is not the finish line. It is day 1 of a much harder job.
-
-This is the honest story of how VIXA went live, the struggles nobody posts about, and exactly how I use AI to keep it all running.
+This is the honest story of how [VIXA, my AI dating clarity app](/blog/what-is-vixa/), went live, the struggles nobody posts about, and exactly how I use AI to keep it all running.
 
 ## How VIXA Finally Went Live
 

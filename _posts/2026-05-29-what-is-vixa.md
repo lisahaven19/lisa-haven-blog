@@ -1,5 +1,5 @@
 ---
-title: I Built a Dating Clarity App Because I Was Tired of Group Chat Guesswork
+title: "What Is VIXA? The AI Dating Clarity App I Built for Women"
 category: Founder Life
 emoji: 💬
 date: 2026-05-29
@@ -7,8 +7,8 @@ readTime: 7 min read
 excerpt: VIXA was born from one too many nights dissecting a 'lol' text with my
   girlfriends. Women deserve actual clarity, not just opinions.
 image: /images/uploads/0i4a7811-up.jpg
-seoTitle: "What Is VIXA? The AI Dating Clarity App for Women"
-metaDescription: "VIXA is an AI dating clarity app that reads tone, timing and effort in texts so women get real answers instead of group chat guesswork. Here is why I built it."
+seoTitle: "What Is VIXA? The AI Dating App That Reads His Texts"
+metaDescription: "VIXA is an AI dating clarity app for women. Upload his texts and see the tone, timing and effort behind them, so you stop guessing. Here is why I built it."
 ---
 You know how it goes. Your phone buzzes, you screenshot the text and send it to 4 group chats. Everyone has a different theory. 2 hours later you're more confused than when you started, and he's gone on with his evening, completely unbothered.
 

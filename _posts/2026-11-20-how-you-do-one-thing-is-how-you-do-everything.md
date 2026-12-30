@@ -10,8 +10,8 @@ video: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-centered.mp
 cardVideo: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-centered-card-hd.mp4
 cardPhoto: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-lisa-centered.jpg
 cover: /images/uploads/how-you-do-one-thing-is-how-you-do-everything-cover.png
-seoTitle: "How You Do One Thing Is How You Do Everything | Lisa Haven"
-metaDescription: "How you do one thing is how you do everything. A founder and mother of 3 on effort, gut feelings, signs, and why what is meant for you always finds you."
+seoTitle: "How You Do One Thing Is How You Do Everything: Meaning"
+metaDescription: "What \"how you do one thing is how you do everything\" really means, and how it changed the way I work, parent and trust my gut as a founder."
 draft: false
 ---
 

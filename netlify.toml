@@ -9,6 +9,12 @@
 [template.environment]
   NETLIFY_IDENTITY_ENABLED = "true"
 
+# Old address Google still remembers
+[[redirects]]
+  from = "/p/*"
+  to = "/blog/:splat"
+  status = 301
+
 # Send every www and http address straight to https://lisahaven.co in 1 single hop
 [[redirects]]
   from = "/blog/ai-tools-for-entrepreneurs/*"
@@ -57,6 +63,12 @@
   from = "/admin"
   to = "/admin/index.html"
   status = 200
+
+# Blank page template, not a real page
+[[headers]]
+  for = "/post.html"
+  [headers.values]
+    X-Robots-Tag = "noindex"
 
 # Cache images for performance
 [[headers]]

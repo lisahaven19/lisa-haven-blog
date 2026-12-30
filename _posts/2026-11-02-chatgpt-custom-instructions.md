@@ -5,8 +5,8 @@ emoji: ⚙️
 date: 2026-11-02T21:30:00.000-05:00
 readTime: 8 min read
 excerpt: "ChatGPT custom instructions tell the AI who you are and how to answer, in every chat. Here is how to set them up in 5 minutes, plus my fill in the blank template for founders."
-seoTitle: "Best ChatGPT Custom Instructions 2026 (Free Template)"
-metaDescription: "Copy my ChatGPT custom instructions template, plus examples by job and the 1,500 vs 5,000 character limit. Set it up in 5 minutes, no tech skills."
+seoTitle: "Best ChatGPT Custom Instructions to Copy (Free Template)"
+metaDescription: "Copy the best ChatGPT custom instructions for your job: a free fill in the blank template, real examples and the character limit. Set up in 5 minutes."
 image: /images/uploads/chatgpt-custom-instructions-cover.png
 draft: false
 ---
@@ -173,6 +173,8 @@ Quick poll for the comments: **do you already use custom instructions?** Reply w
 
 ## Keep reading
 
+- [ChatGPT Image Prompts: 15 to Copy for Your Business](/blog/chatgpt-image-prompts/)
+- [ChatGPT Memory: How to See, Edit and Delete What It Knows](/blog/chatgpt-memory/)
 - [30 ChatGPT Codes for Business (Copy and Paste)](/blog/chatgpt-codes/)
 - [How to Ask ChatGPT a Question: The Real Way to Get the Best Answers](/blog/how-to-ask-chatgpt-better-questions/)
 - [ChatGPT Prompts for Busy Moms: 10 That Actually Work](/blog/chatgpt-prompts-for-busy-moms/)

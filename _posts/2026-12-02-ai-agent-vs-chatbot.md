@@ -8,8 +8,8 @@ excerpt: "AI agent vs chatbot, explained like you are 12. The $5 bot and the AI 
 image: /images/uploads/ai-agent-vs-chatbot-lisa.jpg
 cardPhoto: /images/uploads/ai-agent-vs-chatbot-lisa.jpg
 cover: /images/uploads/ai-agent-vs-chatbot-cover.png
-seoTitle: "AI Agent vs Chatbot: Which One Should You Use?"
-metaDescription: "AI agent vs chatbot: what each one does, what they cost and which to start with. Tap a live demo of the $5 bot and the AI agent that help me run 3 businesses."
+seoTitle: "AI Agent vs Chatbot: The Difference in Plain English"
+metaDescription: "A chatbot answers questions. An AI agent gets the work done. See both in a live demo, what they cost, and which one your business needs first."
 draft: false
 ---
 The day my creator manager quit, I had about 20 creators waiting on answers and no one to give them. I could have panicked and started hiring again. Instead, I opened Claude and built a bot. It costs me $5 a month, and honestly? It does the job better.

@@ -10,13 +10,14 @@ video: /images/uploads/how-to-build-mental-toughness-as-a-woman-hq.mp4
 cardVideo: /images/uploads/how-to-build-mental-toughness-as-a-woman-card-hq.mp4
 cardPhoto: /images/uploads/how-to-build-mental-toughness-as-a-woman-lisa.jpg
 cover: /images/uploads/how-to-build-mental-toughness-as-a-woman-cover.png
-seoTitle: "How to Build Mental Toughness as a Woman: 9 Lessons"
-metaDescription: "Learn how to build mental toughness as a woman with 9 real lessons from a founder and mom of 3, from moving countries at 13 to building 3 businesses with AI."
+seoTitle: "How to Build Mental Toughness as a Woman: 9 Real Lessons"
+metaDescription: "Mental toughness is built, not born. 9 real lessons from a mom of 3 who changed countries at 13 and now runs 3 businesses. Lesson 8 is my favorite."
 draft: false
+updated: 2026-12-30T10:30:00.000-05:00
 ---
-This week I had my toddler with me 3 weekends in a row while running 3 businesses. I talked half of this post out loud, by voice, in my car between school pickups. If you have ever felt stretched so thin you wondered how much more you could take, this one is for you.
+You build mental toughness as a woman on purpose, 1 hard thing at a time. **Watch how you talk to yourself, take care of your body, and keep a list of every hard thing you have already survived.**
 
-Here is the short answer on how to build mental toughness as a woman: you build it on purpose, 1 hard thing at a time. You watch how you talk to yourself, you take care of your body, and you keep a list of every hard thing you have already survived.
+This week I had my toddler with me 3 weekends in a row while running 3 businesses. I talked half of this post out loud, by voice, in my car between school pickups. If you have ever felt stretched so thin you wondered how much more you could take, this one is for you.
 
 Below are the 9 lessons that built mine, from a classroom where I didn't speak English all the way to the App Store. Lesson 8 is the 1 trick I use every single time I want to quit. I'll show you exactly how to set it up.
 

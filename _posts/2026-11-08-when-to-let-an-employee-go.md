@@ -6,8 +6,8 @@ date: 2026-11-08T17:30:00.000-05:00
 readTime: 9 min read
 excerpt: "When to let an employee go, from a founder who protects her company first: clear KPIs, 1 fair warning in writing, and a no that stays a no."
 image: /images/uploads/when-to-let-an-employee-go-cover.png
-seoTitle: "When to Let an Employee Go: My 1 Warning Rule"
-metaDescription: "When to let an employee go: set clear KPIs, give 1 fair warning in writing, then decide. The simple rule I use to protect my company, with an AI prompt."
+seoTitle: "When to Let an Employee Go: The 1 Fair Warning Rule"
+metaDescription: "Not sure if it is time? Set clear goals, give 1 fair warning in writing, then decide. The simple rule I use to protect my company, plus an AI prompt."
 draft: false
 ---
 This week I let someone on my team go. I had given 1 clear warning about a core part of the job. A few days later, the same thing happened again. The apologies came after that. My answer stayed the same.

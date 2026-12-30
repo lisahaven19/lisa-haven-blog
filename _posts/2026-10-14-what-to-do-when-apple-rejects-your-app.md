@@ -6,8 +6,8 @@ date: 2026-10-14T11:00:00.000-04:00
 readTime: 8 min read
 excerpt: "What to do when Apple rejects your app: read the message, fix the exact issue and resubmit. My 5 step founder playbook, written in the middle of it."
 image: /images/uploads/what-to-do-when-apple-rejects-your-app-cover.png
-seoTitle: "What to Do When Apple Rejects Your App: 5 Founder Steps"
-metaDescription: "What to do when Apple rejects your app: read the message, fix the exact issue and resubmit. My 5 step playbook, plus how I use AI to keep my team moving."
+seoTitle: "App Rejected by Apple? What to Do Next (5 Steps)"
+metaDescription: "Apple rejected your app? Breathe. Read the message, fix the exact issue and resubmit. My 5 steps from a founder who has been there, with AI help."
 draft: false
 ---
 I opened App Store Connect and saw a small red X next to my app's name.
@@ -110,7 +110,7 @@ It sounds small. It isn't. If the reviewer can't log in, they can't see what you
 
 This is the part nobody teaches you. A rejection delays your app, and it also tests your team.
 
-If you're still planning your launch, here are the [7 lessons I'm learning about how to launch an app](https://lisahaven.co/blog/how-to-launch-an-app/), from validating the idea to launch day.
+If you're still planning your launch, here are the [7 lessons I'm learning about how to launch an app](https://lisahaven.co/blog/how-to-launch-an-app/), from validating the idea to launch day. Already approved? Here is [what to do after your app launches](/blog/what-to-do-after-your-app-launches/).
 
 My creators signed up because they believe in VIXA, and I take that seriously. Here's how I keep them close:
 

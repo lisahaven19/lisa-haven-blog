@@ -11,8 +11,8 @@ cardVideo: /images/uploads/grok-bot-vs-my-own-ai-bot-card-hq.mp4
 cardVideoPosition: 30%
 cardPhoto: /images/uploads/grok-bot-vs-my-own-ai-bot-lisa.jpg
 cover: /images/uploads/grok-bot-vs-my-own-ai-bot-cover.png
-seoTitle: "Grok Bot vs My Own AI Bot: Which Wins? (Honest Review)"
-metaDescription: "Grok Bot vs my own AI bot: what Grok Bot does, what it costs now, and how the bot I built with Claude runs my creator program 24/7. Plus a quiz to pick yours."
+seoTitle: "Grok Bot vs My Own AI Bot: Which One Wins?"
+metaDescription: "What Grok Bot does, what it costs, and why I still built my own AI bot with Claude to run my creator program 24/7. Take the quiz to pick yours."
 draft: false
 ---
 A few days ago, my feed was full of the same post: Elon Musk's company launched Grok Bot, an AI teammate that does real work for you. Everyone was excited. I smiled at my phone, because I already have one. Mine is called **VIXA Assistant**, and it has been running my creator program for a month.

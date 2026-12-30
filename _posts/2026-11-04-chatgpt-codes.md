@@ -20,6 +20,8 @@ Below are 30 ChatGPT codes I wrote for running a business, grouped by job, plus 
 
 *The billboard I made with /billboard and 1 product photo. Image made with ChatGPT.*
 
+Want to make your own? Copy my [15 ChatGPT image prompts for your business](/blog/chatgpt-image-prompts/). The billboard prompt is number 5.
+
 ## What are ChatGPT codes, really?
 
 Here is the part most viral posts skip. There are 2 kinds of "codes" in ChatGPT.
@@ -175,6 +177,7 @@ Quick poll for the comments: **which code are you trying first?** Reply with the
 
 ## Keep reading
 
+- [ChatGPT Image Prompts: 15 to Copy for Your Business](/blog/chatgpt-image-prompts/)
 - [ChatGPT Custom Instructions: The Setup That Saves Me Hours](/blog/chatgpt-custom-instructions/)
 - [How to Ask ChatGPT a Question: The Real Way to Get the Best Answers](/blog/how-to-ask-chatgpt-better-questions/)
 - [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)

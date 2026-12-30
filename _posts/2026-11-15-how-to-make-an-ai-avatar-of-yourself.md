@@ -8,17 +8,20 @@ excerpt: "How I made an AI avatar of myself that looks and sounds like me, with 
 image: /images/uploads/how-to-make-an-ai-avatar-of-yourself-lisa.jpg
 cardPhoto: /images/uploads/how-to-make-an-ai-avatar-of-yourself-lisa.jpg
 cover: /images/uploads/how-to-make-an-ai-avatar-of-yourself-cover.png
-seoTitle: "How to Make an AI Avatar of Yourself (Real Before and After)"
-metaDescription: "How to make an AI avatar of yourself that looks and sounds like you. My step by step setup with Higgsfield and ElevenLabs, plus my real before and after video."
+seoTitle: "How to Make an AI Version of Yourself (Avatar and Voice)"
+metaDescription: "Make an AI version of yourself that looks and sounds like you. My step by step setup with Higgsfield and ElevenLabs, plus my real before and after."
 draft: false
+updated: 2026-12-30T10:30:00.000-05:00
 ---
+To make an AI version of yourself, **take a few sharp photos of your face, film 1 short video of yourself talking, and upload them to an AI video tool like Higgsfield.** Then clone your voice in ElevenLabs and give your avatar a script.
+
 I did not want to keep filming myself.
 
 Hair, makeup, lighting, 12 takes, and then I still hate how I said the second sentence. I run 3 businesses and I am a mom of 3. I do not have time to be on camera every day. So I made an AI version of me instead.
 
 The first time I saw it, I could not believe it. It looked exactly like me.
 
-So, how do you make an AI avatar of yourself? **Shoot a few sharp photos of your face from different angles, film 1 short video of yourself talking, and upload them to an AI video tool like Higgsfield. Then clone your voice in ElevenLabs and give your avatar a script.** That is the whole recipe. The details are what make it look like you, and not like your cousin.
+That is the whole recipe. The details are what make it look like you, and not like your cousin.
 
 Here is exactly how I did it, what went wrong, and my real before and after.
 

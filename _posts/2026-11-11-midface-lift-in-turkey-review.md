@@ -6,8 +6,8 @@ date: 2026-11-11T02:15:00.000-05:00
 readTime: 15 min read
 excerpt: "9 procedures in 1 day, a nurse by my side all night and 2 quiet months of healing. My honest midface lift in Turkey review, with every photo."
 image: /images/uploads/facelift-in-turkey-review-cover.jpg
-seoTitle: "Midface Lift in Turkey: My Honest Review and Recovery"
-metaDescription: "My honest midface lift in Turkey review: 9 procedures, real recovery photos from day 1 to month 3, how I used AI to pick my surgeon, and what nobody tells you."
+seoTitle: "Midface Lift in Turkey: My Honest Review and Photos"
+metaDescription: "9 procedures, 1 day, real photos from day 1 to month 3. My honest midface lift in Turkey review, how I picked my surgeon, and what nobody tells you."
 draft: false
 ---
 On the third day, the nurse gently unwrapped my bandages. I looked into the mirror, then at my surgeon, and the tears came before I could stop them. The woman looking back at me was so swollen I barely recognized her. 1 eye had drifted inward. In that moment, I was certain my face had been ruined.

@@ -6,17 +6,20 @@ date: 2026-11-17T21:30:00.000-05:00
 readTime: 8 min read
 excerpt: "How I put my clothes on an AI model with ChatGPT, so I never have to try them on for a listing. My exact prompt, my real before and after, and the rules that keep your account safe."
 image: /images/uploads/chatgpt-poshmark-photos-cover.png
-seoTitle: "How to Use ChatGPT for Poshmark Photos (Real Before and After)"
-metaDescription: "How to use ChatGPT for Poshmark photos: put your real clothes on an AI model in minutes, no try-on. My exact prompt, before and after, and 5 rules to stay safe."
+seoTitle: "How to Use ChatGPT for Poshmark Photos (Copy My Prompt)"
+metaDescription: "Hang it, snap it, and let ChatGPT put it on a model. My exact Poshmark photo prompt, a real before and after, and 5 rules to keep your account safe."
 draft: false
+updated: 2026-12-30T10:30:00.000-05:00
 ---
+To use ChatGPT for Poshmark photos, **take a clear photo of your item on a plain background, upload it, and ask ChatGPT to put that exact item on a model without changing anything.** Then use your real photos for the rest of the listing, so buyers see the true item, the tags and any flaws.
+
 Tonight I hung a top on a hanger, held it up against my white wall and took 2 photos with my phone. That was the whole photo shoot.
 
 Then I opened ChatGPT, uploaded the photos and asked it to put the top on a model. A few seconds later I had a clean, boutique style photo of the exact same top on a body. No mirror selfies. No trying it on. No changing 6 times between listings.
 
-So, how do you use ChatGPT for Poshmark photos? **Take a clear photo of your item on a plain background, upload it to ChatGPT, and ask it to put that exact item on a model without changing anything. Then use your real photos for every other picture in the listing, so buyers see the true item, the tags and any flaws.** That is the whole trick. The prompt and the rules are what make it work.
+That is the whole trick. The prompt and the rules are what make it work.
 
-Here is exactly how I do it, my real before and after, and how to keep your account safe.
+Here is exactly how I do it, my real before and after, and how to keep your account safe. (Selling more than clothes? Copy my [15 ChatGPT image prompts for your business](/blog/chatgpt-image-prompts/).)
 
 **Key takeaways:**
 

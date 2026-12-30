@@ -507,7 +507,7 @@ try {
         image: [img],
         datePublished: published || undefined,
         dateModified: modified || undefined,
-        author: { '@type': 'Person', name: 'Lisa Haven', url: SITE + '/' },
+        author: { '@type': 'Person', '@id': SITE + '/#lisa', name: 'Lisa Haven', url: SITE + '/', jobTitle: 'Founder and CEO', image: SITE + '/images/uploads/hero-lisa-white.jpg', sameAs: ['https://www.linkedin.com/in/lisahaven', 'https://www.pinterest.com/lisahavenco'] },
         publisher: { '@type': 'Person', name: 'Lisa Haven', url: SITE + '/' },
         mainEntityOfPage: { '@type': 'WebPage', '@id': url },
         articleSection: p.category || undefined
@@ -543,7 +543,11 @@ try {
         + '\n  <meta name="twitter:title" content="' + esc(p.title) + '">'
         + '\n  <meta name="twitter:description" content="' + esc(desc) + '">'
         + '\n  <meta name="twitter:image" content="' + esc(img) + '">'
-        + '\n  <script type="application/ld+json">' + JSON.stringify(schema).replace(/</g, '\\u003c') + '</script>\n';
+        + '\n  <script type="application/ld+json">' + JSON.stringify(schema).replace(/</g, '\\u003c') + '</script>'
+        + '\n  <script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE + '/' },
+          { '@type': 'ListItem', position: 2, name: 'Blog', item: SITE + '/blog/' },
+          { '@type': 'ListItem', position: 3, name: p.title }] }).replace(/</g, '\\u003c') + '</script>\n';
       const article = '<article class="prerender">'
         + '<p class="post-meta">' + esc((p.emoji || '') + ' ' + (p.category || '')) + '</p>'
         + '<h1>' + esc(p.title) + '</h1>'

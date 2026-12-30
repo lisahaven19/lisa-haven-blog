@@ -6,10 +6,13 @@ date: 2026-11-13T12:45:00.000-05:00
 readTime: 11 min read
 excerpt: "How to use Claude voice mode to plan your day, build your to-do list and time block your calendar while you get ready. My real morning routine as a mom of 3 running 3 businesses."
 image: /images/uploads/how-to-use-claude-voice-mode-cover.png
-seoTitle: "How to Use Claude Voice Mode as a Busy Mom (My Routine)"
-metaDescription: "How to use Claude voice mode, step by step. I plan my day, my CEO to-do list and my calendar by voice while doing my makeup. Settings, prompts and real tips."
+seoTitle: "How to Use Claude Voice Mode: Setup, Settings and Tips"
+metaDescription: "Talk to Claude instead of typing. How to turn on Claude voice mode, the settings I changed, and the prompts I use to plan my day in the car."
 draft: false
+updated: 2026-12-30T10:30:00.000-05:00
 ---
+To use Claude voice mode, **open the Claude app, tap the voice button next to the message box, pick a voice, and start talking.** Claude answers out loud and saves the whole conversation as text in your chat.
+
 Today I planned 2 blog posts without touching my keyboard. I was driving for about an hour to a photo shoot for Havenly and my blog, and I talked the whole way. Topics, stories, my opinions, the details. By the time I parked, both posts were planned.
 
 ![My real drive to the Havenly photo shoot: Claude voice mode open on my laptop in the passenger seat, planning today's blog posts while I drive.](/images/uploads/how-to-use-claude-voice-mode-drive.jpg)
@@ -18,7 +21,7 @@ Today I planned 2 blog posts without touching my keyboard. I was driving for abo
 
 That is how I use Claude voice mode. And once you learn it, you will never look at "I don't have time" the same way again.
 
-So, how do you use Claude voice mode? **Open the Claude app, tap the voice button next to the message box, pick a voice, and start talking. Claude listens, answers out loud, and saves the whole conversation as text in your chat.** That is it. The magic is in what you ask it to do.
+The magic is in what you ask it to do.
 
 Here is exactly how I use it every morning as a mother of 3 running 3 businesses, the settings I changed, and the prompts I use.
 

@@ -1,5 +1,5 @@
 ---
-title: "How I Built 3 Businesses and a Full AI App Without a Tech Team: The Only
+title: "How I Built 3 Businesses and an AI App With Only 2 Tools"
   2 Tools You Need as a Solo Founder"
 category: Business Tips
 emoji: ✨
@@ -10,7 +10,7 @@ excerpt: Female founder Lisa Haven built an AI app, a beauty brand, a premium
   background. Here is how she did it and how you can too.
 image: /images/uploads/founder-director-centered.jpg
 seoTitle: "How to Build an AI App Without a Tech Team: 2 Tools"
-metaDescription: "I built an AI app, a beauty brand, a prompt platform and a blog with only 2 AI tools and no tech team. Here is exactly how, and how you can do it too."
+metaDescription: "I built an AI app, a beauty brand, a prompt platform and a blog around just 2 AI tools. Here is exactly how I did it, and how you can start too."
 ---
 In 2 weeks, I built a full AI app from scratch.
 

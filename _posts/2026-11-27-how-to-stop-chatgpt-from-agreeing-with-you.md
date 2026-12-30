@@ -10,16 +10,19 @@ video: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-centered.mp4
 cardVideo: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-centered-card-hd.mp4
 cardPhoto: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-lisa-centered.jpg
 cover: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-cover.png
-seoTitle: "How to Stop ChatGPT From Agreeing With You (Free Prompt)"
-metaDescription: "Learn how to stop ChatGPT from agreeing with you. Get my free honesty prompt for ChatGPT and Claude, plus a simple test to catch a yes-man AI in 2 minutes."
+seoTitle: "How to Stop ChatGPT From Agreeing With You (Copy This)"
+metaDescription: "Tired of ChatGPT loving every idea? Paste my free honesty prompt once and it starts telling you the truth. Plus a 2 minute test to catch a yes-man AI."
 draft: false
+updated: 2026-12-30T10:30:00.000-05:00
 ---
+
+To stop ChatGPT from agreeing with you, **give it 1 standing rule: point out the weak spots first, name the risks, and don't change your answer unless I give you a new fact.** Paste my honesty prompt below into your Custom Instructions once, and it works in every chat.
 
 Every great business decision I have made started with someone telling me the truth. Every bad one started with someone telling me what I wanted to hear.
 
 I drive about an hour a day picking up my girls from school, and I talk to AI the whole way. Blog titles, next steps for my apps, how my bots are doing. Early on, I noticed something: if I did not tell it to be honest, it loved every single idea I had. That feels great in the car. It is terrible for a business.
 
-In this post I'll show you **how to stop ChatGPT from agreeing with you**. You get my exact honesty prompt, a 2 minute test to catch a yes-man AI, a brutal business review prompt, and the Claude version too. I write my own posts and use AI to edit and design them, so these are the same prompts I use to run my 3 businesses.
+Below you get my exact honesty prompt, a 2 minute test to catch a yes-man AI, a brutal business review prompt, and the Claude version too. I write my own posts and use AI to edit and design them, so these are the same prompts I use to run my 3 businesses.
 
 ## Why ChatGPT Agrees With Everything You Say
 
@@ -120,7 +123,7 @@ You don't always need a long prompt. Keep these short lines handy and paste them
 
 That last one is gold. When you tell the AI which answer you like, you push it toward that answer. Ask your question in a neutral way, like "Compare option A and option B," instead of "I love option A, is it good?"
 
-Want to get better at asking? Read [How to Ask ChatGPT a Question and Get a Great Answer](https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/).
+Want to get better at asking? Read [how to ask ChatGPT a question](https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/). And see what it already knows about you in my [ChatGPT memory guide](/blog/chatgpt-memory/).
 
 ## How to Make Claude Tell You the Truth Too
 

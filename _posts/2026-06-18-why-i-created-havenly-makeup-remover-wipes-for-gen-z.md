@@ -1,5 +1,5 @@
 ---
-title: "Why I Created Havenly: A Mom's Mission to Build the Best Makeup
+title: "Why I Created Havenly: Bigger, Thicker Makeup Remover Wipes for Gen Z"
   Remover Wipes for Gen Z"
 category: Founder Life
 emoji: 💄
@@ -9,8 +9,8 @@ excerpt: Lisa Haven shares the real story behind Havenly, the best makeup
   remover wipes for Gen Z. Bigger, thicker, and built different. Here is why she
   created this beauty brand as a mom of three.
 image: /images/uploads/havenly-makeup-remover-wipes-cover.png
-seoTitle: "Why I Created Havenly Makeup Remover Wipes for Gen Z"
-metaDescription: "The real story behind Havenly: bigger, thicker makeup remover wipes built for Gen Z, and why I started a beauty brand as a mom of 3."
+seoTitle: "Why I Created Havenly: Makeup Wipes Built for Gen Z"
+metaDescription: "Bigger. Thicker. Built for Gen Z. The real story behind Havenly makeup remover wipes, and why a mom of 3 decided to start a beauty brand."
 ---
 I didn't start Havenly because I had a team, a business degree or a perfectly mapped-out plan. I started it because I'm a mom of 3 daughters, I was tired of makeup remover wipes that fell apart before the job was done, and I knew there had to be a better way.
 

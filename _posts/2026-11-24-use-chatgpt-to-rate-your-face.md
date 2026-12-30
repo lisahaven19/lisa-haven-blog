@@ -1,5 +1,5 @@
 ---
-title: "How to Use ChatGPT to Rate Your Face (and Glow Up)"
+title: "How to Get ChatGPT to Rate Your Face (Copy My Prompt)"
 category: AI & Tech
 emoji: 🖤
 date: 2026-11-24T19:00:00.000-05:00
@@ -13,7 +13,7 @@ cardVideo: /images/uploads/use-chatgpt-to-rate-your-face-card-top.mp4
 cardPhoto: /images/uploads/use-chatgpt-to-rate-your-face-lisa.jpg
 cover: /images/uploads/use-chatgpt-to-rate-your-face-cover.png
 seoTitle: "How to Get ChatGPT to Rate Your Face (Copy My Prompt)"
-metaDescription: "I asked ChatGPT to rate my face from 1 selfie and got a score, my best colors, a makeup plan and photo tips. Copy the exact prompt I used."
+metaDescription: "Upload 1 selfie, paste my prompt, and ChatGPT will rate your face out of 10, plus your face shape, best colors and makeup tips. See what it told me."
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Most of your friends won't be honest with you. ChatGPT will.
 
 I got dolled up, sat in my car, snapped 1 selfie and asked ChatGPT to rate my face. A few seconds later I had a 9 out of 10, my face shape, my best colors, a makeup plan and photo tips. It felt like a makeup artist, a colorist and a photographer all looked at me at once.
 
-In this post I'll show you **how to use ChatGPT to rate your face** the smart way. You get my exact prompt, what ChatGPT told me, and the 3 small changes it says will make the biggest difference. No filters, no paid apps, no stress.
+Now I'll show you how to do it the smart way. You get my exact prompt, what ChatGPT told me, and the 3 small changes it says will make the biggest difference. No filters, no paid apps, no stress.
 
 ## Why Everyone Is Asking ChatGPT to Rate Their Face
 

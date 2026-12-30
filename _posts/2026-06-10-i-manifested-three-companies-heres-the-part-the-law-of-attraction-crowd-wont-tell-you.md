@@ -1,5 +1,5 @@
 ---
-title: "Law of Attraction for Entrepreneurs: The Part Nobody Tells You"
+title: "The Law of Attraction for Entrepreneurs: The Part Nobody Tells You"
 category: Mindset & Growth
 emoji: ✨
 date: 2026-06-10T00:01:00.000-04:00
@@ -8,8 +8,8 @@ excerpt: The law of attraction for entrepreneurs is real, but not the way they
   sell it. Here is how I manifested three businesses with vision plus the daily
   discipline behind it.
 image: /images/uploads/lisa-photo-up.jpg
-seoTitle: "Law of Attraction for Entrepreneurs: What Nobody Says"
-metaDescription: "The law of attraction for entrepreneurs is real, but not the way it is sold. How I manifested 3 businesses with a clear vision plus daily discipline."
+seoTitle: "Law of Attraction for Entrepreneurs: The Missing Part"
+metaDescription: "A vision board is not a plan. How I use the law of attraction as an entrepreneur: a clear vision, daily action, and the part nobody likes to say."
 ---
 Everyone wants the vision board. Almost nobody wants the invoice that comes with it.
 

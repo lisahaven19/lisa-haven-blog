@@ -6,8 +6,8 @@ date: 2026-10-21T10:00:00.000-04:00
 readTime: 7 min read
 excerpt: "How to use ChatGPT to meal plan for the week: tell it your family, schedule and budget, get 7 dinners and 1 grocery list, then let it fix the week when life happens."
 image: /images/uploads/how-to-use-chatgpt-to-meal-plan-photo-up.jpg
-seoTitle: "How to Use ChatGPT to Meal Plan for the Week"
-metaDescription: "How to use ChatGPT to meal plan for the week: give it your family, schedule and budget, get 7 dinners and 1 grocery list in minutes. Plus my 5 step system."
+seoTitle: "How to Use ChatGPT to Meal Plan: 7 Dinners, 1 List"
+metaDescription: "Tell ChatGPT your family, schedule and budget. Get 7 dinners and 1 grocery list in minutes. Copy my meal plan prompt and the 5 steps I follow."
 draft: false
 ---
 "What's for dinner?" might be the most asked question in any house with kids. And it always lands at the worst time, right when you are trying to finish 1 more thing for work.

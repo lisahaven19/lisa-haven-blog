@@ -9,7 +9,7 @@ image: /images/uploads/perplexity-vs-chatgpt-for-research-lisa.jpg
 cardPhoto: /images/uploads/perplexity-vs-chatgpt-for-research-lisa.jpg
 cover: /images/uploads/perplexity-vs-chatgpt-for-research-cover.png
 seoTitle: "Perplexity vs ChatGPT for Research: Which Is Better?"
-metaDescription: "Perplexity vs ChatGPT for research: which one finds better sources, which is faster and what each costs. My real test, my 4 step flow and a quick quiz."
+metaDescription: "Perplexity finds the facts and shows its sources. ChatGPT turns them into a plan. See which is better for research, what each costs, and my 4 steps."
 draft: false
 ---
 Finding a manufacturer for Havenly has been one of the hardest parts of building my business. You can't just Google "makeup wipe factory" and call it a day. You need real companies, real links and real proof. So I did what I always do. I asked AI.
