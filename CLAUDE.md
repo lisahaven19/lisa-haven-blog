@@ -75,3 +75,13 @@ For a new video: keep writing `video:` / `cardVideo:` as `/images/uploads/<name>
 `/daily-haven` is the "Real life. Uncut." page: a header section, then Polaroids (homepage card style, photos never cropped) that slide left to right as you scroll. Data: `daily-haven.json` (newest day first). Each item needs `label`, `src`, `type`, and `w`/`h` (real photo size, so the frame matches the photo). Videos also get `poster` and `bunny` (Bunny Stream video id).
 Photos load from the Bunny pull zone `lisahavenphotos.b-cdn.net` (origin lisahaven.co, so any file in the repo is on Bunny by itself), with automatic fallback to lisahaven.co. New Daily Haven videos: import into Bunny Stream (library 835427) and add the id as `bunny`.
 Views: real counter at `/api/views` slug `daily-haven`, once per visitor session, never Lisa's own visits (`?me=lisa`).
+
+## Fast photos on Bunny (Dec 30, 2026)
+- `build-images.js` runs before `build.js` on Netlify. It makes 640, 1080 and 1800 wide WebP copies of every photo in `images/uploads`, `daily`, `widgets` and `press` into `/images/w/`, and Bunny (`lisahavenphotos.b-cdn.net`) serves them. New photos need no extra step.
+- Any code that writes an `<img>` or video poster from a post must pass it through `HImg.tag(html, 'card' | 'post' | 'half')` (`haven-img.js`). Originals stay as the fallback.
+
+## Homepage (Lisa, Dec 30, 2026)
+- The Daily Haven row sits right under the hero. Best photos go first: set `"home": 1, 2, 3...` on items in `daily-haven.json`.
+- Every post shows in Latest Stories, no "Read All Stories" button. Never remove posts from it.
+- Top 3 posts (home, /blog, /start-here) come from `haven-top.js`: the Turkey post is always first, then the 2 most read by live count.
+- Opening line and footer line: "I run 3 businesses with AI. Here's exactly how I do it."

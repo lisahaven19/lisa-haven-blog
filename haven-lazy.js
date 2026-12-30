@@ -46,7 +46,12 @@
     'how-to-use-ai-as-a-mom': '2a803565-ea1f-4034-9124-16b0946963ed',
     'summarize-youtube-videos-with-gemini-workflow': '8f14bab5-9095-4804-b407-c2a4d150066f',
     'how-to-build-a-ceo-dashboard': '0c6278a2-cd0e-45e8-a926-b721165af910',
-    'how-to-build-a-ceo-dashboard-card-top': '146b02d6-87de-4251-919b-1f2687f9a74e'
+    'how-to-build-a-ceo-dashboard-card-top': '146b02d6-87de-4251-919b-1f2687f9a74e',
+    'how-to-get-1-percent-better-every-day': 'fd913455-ee6b-47d1-a4c1-a2a408c42032',
+    'how-to-get-1-percent-better-every-day-card-top': 'aa32f617-6ac0-4037-b004-2bc05a41c137',
+    'new-york-at-christmas-with-teens': '476becf5-22d9-4f72-abdc-6ddcc1c15791',
+    'new-york-at-christmas-with-teens-card-top': '59589dd4-0a16-41c8-8686-774d40eef4ac',
+    'new-york-at-christmas-with-teens-spot-skillet': '7863bfa3-6cdd-4d5d-9bdf-26a0178b87ff'
   };
   function fast(url){
     var m = String(url).match(/\/images\/uploads\/([a-z0-9-]+)\.mp4(#.*)?$/);
