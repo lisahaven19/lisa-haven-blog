@@ -2,25 +2,27 @@
 title: "ChatGPT Image Prompts: 15 to Copy for Your Business"
 category: AI & Tech
 emoji: 📸
-date: 2027-01-01T08:00:00.000-05:00
+date: 2026-12-30T08:50:00.000-05:00
 readTime: 9 min read
 excerpt: "15 ChatGPT image prompts you can copy for product photos, ads, blog photos, graphics and mockups. Plus the 5 things a former photographer puts in every prompt so the image doesn't look fake."
 seoTitle: "ChatGPT Image Prompts: 15 to Copy for Your Business"
-metaDescription: "15 ChatGPT image prompts to copy for product photos, ads, blog images and mockups, from a former photographer who runs 3 businesses with AI."
+metaDescription: "15 ChatGPT image prompts to copy and paste for product photos, ads and your website, plus the 5 things every prompt needs. From a former photographer."
 image: /images/uploads/chatgpt-image-prompts-cover.png
 draft: false
 ---
-The best ChatGPT image prompts tell it 5 things: **what's in the photo, where it is, the light, the colors, and what to leave out.** Copy any of the 15 below, change the words in [brackets], and you'll have an image you can actually use for your business.
+A ChatGPT image prompt is a short set of instructions that tells ChatGPT what picture to make. **The best ChatGPT image prompts include 5 things: the subject, the place, the light, the colors and what to leave out.**
 
-I used to be a professional photographer. If you walked up to me and said "take a nice picture," I'd have 20 questions. ChatGPT has the same questions. It just doesn't ask. It guesses.
+Below are 15 you can copy for product photos, ads, your website and new ideas. Change the words in [brackets], paste, and go.
 
-That's why so many AI images look fake. The prompt was too short.
+Here's a secret from my old life as a professional photographer. The camera was never the magic. The magic was knowing what I wanted before I picked it up.
 
-**Before you scroll, think of 1 image your business needs this week.** A product photo? An ad? A picture for your website? Keep it in mind, and stop at the prompt that matches.
+ChatGPT is the same. Tell it "make a nice picture" and it guesses. Tell it where the light is coming from, and suddenly it looks like you hired someone.
 
-## What to put in every ChatGPT image prompt
+**So before you scroll, picture 1 image your business needs this week.** A product photo? An ad? Something for your website? Hold on to it, and stop at the prompt that matches.
 
-Every good image prompt answers the 5 questions a photographer would ask you.
+## What should you put in a ChatGPT image prompt?
+
+Put these 5 things in every ChatGPT image prompt: the subject, the place, the light, the colors and what to leave out. They're the same 5 things a photographer would ask you.
 
 ![The 5 parts of a good ChatGPT image prompt: subject, place, light, colors and what to leave out](/images/uploads/chatgpt-image-prompts-5-parts.jpg)
 
@@ -37,9 +39,9 @@ Now try it with your own product. Pick your answers and the prompt writes itself
 
 OpenAI, the company that makes ChatGPT, says something similar in [its image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting): for a detailed image, organize your request into scene, subject, details and limits.
 
-## How to use these prompts
+## How do you use ChatGPT image prompts?
 
-Using them takes 4 steps:
+To use a ChatGPT image prompt, paste it into a new chat, fill in the brackets, and ask for 1 fix at a time. Here are the 4 steps:
 
 1. Open [ChatGPT](https://chatgpt.com) and start a new chat.
 2. If the prompt says "my photo," upload your photo first. A clear picture in daylight works best.
@@ -52,7 +54,7 @@ You can make images on the free plan, but there's a limit, and OpenAI says it's 
 
 ## ChatGPT image prompts for product photos
 
-These 4 turn a simple phone photo into something that looks like a real photo shoot. The first one is from my own life.
+For product photos, upload a clear phone photo and tell ChatGPT to keep the product exactly the same. These 4 prompts do that. The first one is from my own life.
 
 ### 1. Put clothes on a model
 
@@ -94,7 +96,7 @@ List only what is really in your product. If it's not in the jar, it can't be in
 
 ## ChatGPT image prompts for ads
 
-These 3 are made to stop someone mid-scroll.
+A good ad prompt shows 1 product in 1 bold scene and tells ChatGPT exactly which words to write. These 3 are made to stop someone mid-scroll.
 
 ### 5. Your brand on a billboard
 
@@ -128,7 +130,7 @@ It's so big that nobody will think it's real, and that's the fun of it. I'd stil
 
 ## ChatGPT image prompts for your blog and website
 
-These 4 replace the stock photos everyone else is using. Prompts 8 and 9 are the ones I used for this blog.
+For your blog and website, ask for a calm scene in your brand colors with no text and no logos. These 4 replace the stock photos everyone else is using, and I used 8 and 9 for this blog.
 
 ### 8. A calm desk or kitchen scene
 
@@ -168,7 +170,7 @@ OpenAI says GIFs are still rolling out, so you may not have them yet.
 
 ## ChatGPT image prompts to test an idea
 
-These 4 show you an idea before you spend money on it.
+To test an idea, ask ChatGPT for a realistic picture of it before you spend any money. These 4 are my favorite way to dream with my eyes open.
 
 ### 12. Packaging mockup
 
@@ -208,9 +210,9 @@ OpenAI's guide gives the same tip: say "change only," then list what has to stay
 
 *A little credit: prompts 4, 7 and 13 were inspired by the fun photo codes from [Maverick](https://mavgpt.ai/). I love his site. The prompts here are my own versions for small businesses.*
 
-## What to check before you post an AI image
+## What should you check before you post an AI image?
 
-Check these 5 things every single time, because a pretty image can still be wrong:
+Before you post an AI image, check the words, the claims, the product, the hands and hair, and whether it's honest. A pretty image can still be wrong:
 
 - **Words.** Read every letter, even the tiny print. Put the words you want in "quotes" so ChatGPT copies them.
 - **Claims.** Did it add a badge or a promise you can't prove? Take it out.
@@ -227,6 +229,9 @@ Go back to the image you thought of at the beginning. Copy the prompt that fits,
 **Want more prompts that are already written for you?** [LUMAPROMPT.AI](https://www.lumaprompt.ai/?ref=blog-chatgpt-image-prompts) is my library of prompts written by real people, for your business and your life.
 
 ## FAQ
+
+**What is a ChatGPT image prompt?**
+It's a short set of instructions that tells ChatGPT what picture to make. A good one names the subject, the place, the light, the colors and what to leave out.
 
 **Can ChatGPT make images for free?**
 Yes. The free plan can make images, but there's a limit. OpenAI doesn't list an exact number, and ChatGPT tells you when you reach it.
