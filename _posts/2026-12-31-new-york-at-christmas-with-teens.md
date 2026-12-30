@@ -2,7 +2,7 @@
 title: "New York at Christmas With Teens: 7 Real Tips"
 category: The Journey
 emoji: 🗽
-date: 2026-12-26T18:00:00.000-05:00
+date: 2026-12-31T08:00:00.000-05:00
 readTime: 9 min read
 excerpt: "New York at Christmas with teens, after doing it with my 2: plan every day with AI, stay close, check the weather, feed picky eaters, and know where the famous DUMBO photo really is."
 cover: /images/uploads/new-york-at-christmas-with-teens-cover.png
@@ -141,7 +141,7 @@ Order the hot chocolate. It was fire. The perfect amount of sugar, and so creamy
 
 It was really good, but not "oh my God, so worth 30 minutes" good. It came mixed with pretzel, and I'm not a fan of salt and sugar together. I think sweets should be all sweet. That's just me, and some people will love it. My girls did.
 
-<video src="/images/uploads/new-york-at-christmas-with-teens-spot-skillet.mp4" poster="/images/uploads/new-york-at-christmas-with-teens-spot-skillet-poster.jpg" autoplay muted loop playsinline style="width:100%;max-width:420px;height:auto;display:block;margin:22px auto;border-radius:22px;box-shadow:0 8px 24px rgba(10,10,10,.12);" aria-label="Warm chocolate sauce poured over a scoop of ice cream on the pretzel cookie skillet at Spot Dessert Bar in New York"></video>
+<video data-lsrc="/images/uploads/new-york-at-christmas-with-teens-spot-skillet.mp4" poster="/images/uploads/new-york-at-christmas-with-teens-spot-skillet-poster.jpg" autoplay muted loop playsinline style="width:100%;max-width:420px;height:auto;display:block;margin:22px auto;border-radius:22px;box-shadow:0 8px 24px rgba(10,10,10,.12);" aria-label="Warm chocolate sauce poured over a scoop of ice cream on the pretzel cookie skillet at Spot Dessert Bar in New York"></video>
 
 <img src="/images/uploads/new-york-at-christmas-with-teens-spot-skillet-empty.jpg" alt="Empty cookie skillet with forks at Spot Dessert Bar after my girls finished it" loading="lazy" width="1200" height="2133" style="width:100%;max-width:420px;height:auto;margin:22px auto;border-radius:22px;display:block;">
 
