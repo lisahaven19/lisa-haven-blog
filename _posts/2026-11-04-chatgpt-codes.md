@@ -174,7 +174,7 @@ Quick poll for the comments: **which code are you trying first?** Reply with the
 ## Keep reading
 
 - [ChatGPT Custom Instructions: The Setup That Saves Me Hours](/blog/chatgpt-custom-instructions/)
-- [How to Ask ChatGPT a Question (and Get a Great Answer)](/blog/how-to-ask-chatgpt-better-questions/)
+- [How to Ask ChatGPT a Question: The Real Way to Get the Best Answers](/blog/how-to-ask-chatgpt-better-questions/)
 - [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)
 - [How to Remove Your Address From the Internet With AI](/blog/remove-your-address-from-the-internet/)
 
