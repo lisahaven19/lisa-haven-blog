@@ -1,6 +1,35 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "label": "Cuteness overload",
+     "src": "/images/daily/scarlett-toy-store.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1594,
+     "home": 3
+    },
+    {
+     "label": "Picking out her own toys",
+     "src": "/images/daily/scarlett-magna-tiles.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1459,
+     "home": 9
+    },
+    {
+     "label": "Cuteness overload",
+     "src": "/images/daily/scarlett-arms-crossed.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1613,
+     "home": 15
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "items": [
     {
@@ -8,21 +37,24 @@
      "src": "/images/daily/ny-lisa-hotel-tree.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1620
+     "h": 1620,
+     "home": 1
     },
     {
      "label": "My girls at the Seaport",
      "src": "/images/daily/ny-seaport-girls.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1620
+     "h": 1620,
+     "home": 14
     },
     {
      "label": "Lit up for Christmas",
      "src": "/images/daily/ny-seaport-lisa.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1620
+     "h": 1620,
+     "home": 4
     },
     {
      "label": "The tree in our hotel",
@@ -36,21 +68,24 @@
      "src": "/images/daily/ny-getting-ready.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1440
+     "h": 1440,
+     "home": 13
     },
     {
      "label": "Red bottoms, cobblestones",
      "src": "/images/daily/ny-seaport-back.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1620
+     "h": 1620,
+     "home": 12
     },
     {
      "label": "DUMBO outfit check",
      "src": "/images/daily/ny-look-trees.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1920
+     "h": 1920,
+     "home": 7
     },
     {
      "label": "DUMBO with my girls",
@@ -104,28 +139,32 @@
      "src": "/images/daily/ny-staircase.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1920
+     "h": 1920,
+     "home": 2
     },
     {
      "label": "Mili and me on Fifth",
      "src": "/images/daily/ny-selfie-mili.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1402
+     "h": 1402,
+     "home": 11
     },
     {
      "label": "Cheers to New York",
      "src": "/images/daily/ny-martini.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1458
+     "h": 1458,
+     "home": 6
     },
     {
      "label": "Little black dress",
      "src": "/images/daily/ny-black-dress.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1620
+     "h": 1620,
+     "home": 8
     },
     {
      "label": "Lunch at Cipriani",
@@ -165,14 +204,16 @@
      "src": "/images/daily/ny-lobby-fur.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1620
+     "h": 1620,
+     "home": 10
     },
     {
      "label": "First night out",
      "src": "/images/daily/ny-lobby-black.jpg",
      "type": "image",
      "w": 1080,
-     "h": 1620
+     "h": 1620,
+     "home": 5
     },
     {
      "label": "Wheels up",

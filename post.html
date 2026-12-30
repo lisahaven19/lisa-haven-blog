@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Story | Lisa Haven</title>
+  <link rel="preconnect" href="https://lisahavenphotos.b-cdn.net">
+  <script src="/haven-img.js?v=1"></script>
   <!-- AUTO-OG -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Lisa Haven">
@@ -718,7 +720,7 @@ var btns=[].slice.call(card.querySelectorAll('.jr-popt'));
     <div class="footer-statement sr sr-up">
       <span class="footer-eyebrow">Founder · Mom · Entrepreneur · Florida</span>
       <span class="footer-name"><span class="fn-first">Lisa</span> <em>Haven</em></span>
-      <p class="footer-desc">Sharing the real journey: the wins, the mess, and everything in between.</p>
+      <p class="footer-desc">I run 3 businesses with AI. Here's exactly how I do it.</p>
       <div class="footer-socials-row">
         <a href="https://www.instagram.com/havenly1920" class="footer-icon-btn" target="_blank" aria-label="Instagram">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
@@ -1185,8 +1187,9 @@ var btns=[].slice.call(card.querySelectorAll('.jr-popt'));
         let injected = 0;
         bodyHtml = bodyHtml.replace(/<\/p>(?=\s*<(p|h[1-6])[\s>])/g, m => { injected++; return m + (injected === midAt ? nlCta : ''); });
 
+        bodyHtml = HImg.tag(bodyHtml, 'post');
         main.innerHTML = `
-          ${post.video ? photo : ''}
+          ${post.video ? HImg.tag(photo) : ''}
           <p class="post-meta">${esc(post.emoji||'✨')} ${esc(post.category)} <span>&nbsp;·&nbsp; ${dateStr} &nbsp;·&nbsp; ⏱ ${esc(post.readTime)}</span></p>
           <h1>${(()=>{const t=String(post.title||''),i=t.indexOf(': ');return i>0?esc(t.slice(0,i+1))+' <em>'+esc(t.slice(i+2))+'</em>':esc(t)})()}</h1>
           <div class="post-stats">
@@ -1195,9 +1198,9 @@ var btns=[].slice.call(card.querySelectorAll('.jr-popt'));
             <a class="cmt-link" href="#comments">💬 <span id="cmtCountTop">0</span></a>
           </div>
 
-          ${post.video ? '' : photo}
+          ${post.video ? '' : HImg.tag(photo)}
           <div class="post-body">${bodyHtml}</div>
-          ${galleryPlaced ? '' : galleryHtml}
+          ${galleryPlaced ? '' : HImg.tag(galleryHtml, 'half')}
 
           ${post.quote ? `
           <div class="post-closing-quote sr sr-up">
@@ -1531,6 +1534,6 @@ var btns=[].slice.call(card.querySelectorAll('.jr-popt'));
     fetch('/api/poll',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,choice:c})}).then(function(r){return r.json()}).then(function(d){if(!d.counts)throw 0;try{localStorage.setItem('poll-'+id,c)}catch(e){}show(card,d,d.already?null:c);if(d.already)foot.textContent=d.total.toLocaleString('en-US')+' votes so far. You already voted, thank you!';if(typeof gtag==='function')gtag('event','poll_vote',{poll:id,choice:c,post:slug})}).catch(function(){[].forEach.call(btns,function(x){x.disabled=false});foot.textContent='That did not go through. Please tap again.'})});
 })();
 </script>
-<script src="/daily-haven.js?v=6" defer></script>
+<script src="/daily-haven.js?v=7" defer></script>
 </body>
 </html>

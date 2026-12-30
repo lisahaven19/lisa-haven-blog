@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="p:domain_verify" content="3ffa71063a37af525dfb17a73ae9b69f"/>
   <title>Lisa Haven | Running 3 Businesses With AI | Founder Mom of 3</title>
+  <link rel="preconnect" href="https://lisahavenphotos.b-cdn.net">
+  <script src="/haven-img.js?v=1"></script>
   <meta name="description" content="How I run 3 businesses with AI as a mom of 3: real business playbooks, the AI tools I use every day, plus fashion and life. Founder of VIXA and HAVENLY.">
   <link rel="canonical" href="https://lisahaven.co/">
   <meta property="og:type" content="website">
@@ -2722,7 +2724,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
         <div class="shine" id="shine" aria-hidden="true"></div>
       </div>
     </div>
-    <div class="tag"><div class="t1">Sharing the real journey: the wins, the mess, and everything in between.</div><div class="hsoc">
+    <div class="tag"><div class="t1">I run 3 businesses with AI. Here's exactly how I do it.</div><div class="hsoc">
         <a href="https://www.instagram.com/havenly1920" class="footer-icon-btn" target="_blank" aria-label="Instagram">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
         </a>
@@ -2739,6 +2741,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
     <div class="scroll-cue">Scroll ↓</div>
   </div>
 </section>
+<div class="dh-top"><section id="daily-haven" data-daily-haven hidden></section></div>
 
 
 
@@ -2862,7 +2865,6 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
     </div>
   </div>
 </section>
-<section id="daily-haven" data-daily-haven hidden></section>
 </div>
 <div class="nx-scope">
 <section class="grid-wrap" id="blog">
@@ -3257,7 +3259,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
     <div class="footer-statement reveal">
       <span class="footer-eyebrow">Founder · Mom · Entrepreneur · Florida</span>
       <span class="footer-name"><span class="fn-first">Lisa</span> <em>Haven</em></span>
-      <p class="footer-desc">Sharing the real journey: the wins, the mess, and everything in between.</p>
+      <p class="footer-desc">I run 3 businesses with AI. Here's exactly how I do it.</p>
 
       <!-- Social icon circles -->
       <div class="footer-socials-row">
@@ -3873,7 +3875,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
   <script src="/haven-lazy.js?v=10" defer></script>
   <script src="/haven-music.js?v=4" defer></script>
   <script src="/haven-reads.js?v=1" defer></script>
-  <script src="/haven-top.js?v=1" defer></script>
+  <script src="/haven-top.js?v=2" defer></script>
 
 <!-- New intro, slideshow, Latest Stories and music -->
 <script>
@@ -3882,8 +3884,8 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=s=>{const x=document.createElement('div');x.textContent=s==null?'':s;return x.innerHTML};
 const fmt=d=>{try{return new Date(d).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}catch(e){return ''}};
 const link=s=>'/blog/'+encodeURIComponent(s)+'/';
-const media=p=>p.video?`<video data-lsrc="${esc(p.cardVideo||p.video)}"${(p.cardPhoto||p.cover)?` poster="${esc(p.cardPhoto||p.cover)}"`:''} autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>`
-  :`<img src="${esc(p.cardPhoto||p.cover||p.image||'')}" alt="${esc(p.title)}" loading="lazy">`;
+const media=p=>HImg.tag(p.video?`<video data-lsrc="${esc(p.cardVideo||p.video)}"${(p.cardPhoto||p.cover)?` poster="${esc(p.cardPhoto||p.cover)}"`:''} autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>`
+  :`<img src="${esc(p.cardPhoto||p.cover||p.image||'')}" alt="${esc(p.title)}" loading="lazy">`,'card');
 /* ---- 1. Lisa Haven appears, with shining dots and diamonds ---- */
 const name=document.getElementById('name'),shine=document.getElementById('shine'),nameWrap=document.getElementById('nameWrap'),heroStage=document.getElementById('heroStage'),hero=document.getElementById('nx-hero');
 const letters=[];
@@ -4128,7 +4130,7 @@ fetch('/blog-posts.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(d=>{
 const ph=[['lisa-rose-dress.jpg', '50% 25%'], ['lisa-black-jumpsuit.jpg', '50% 32%'], ['lisa-blue-set.jpg', '50% 20%'], ['lisa-white-blazer.jpg', '50% 22%'], ['lisa-photo.jpg', '50% 30%'],['lisa-black-studio.jpg','50% 18%']];
 const words=['Beyond the 3 businesses, <em>I\'m a blogger at heart.</em>','This is my journal to the universe, <em>for everyone who asks how I do it.</em>','Design is my love language, <em>and AI is my paintbrush.</em>','I build every brand myself, <em>with AI by my side.</em>','I see life through a photographer\'s lens, <em>where every detail matters.</em>','Soft luxury. Quiet power. <em>High standards.</em>'];
 const st=document.getElementById('stack'),ln=document.getElementById('lines');
-st.innerHTML=ph.map(p=>`<div class="bp"><img src="/images/uploads/${p[0]}" alt="Lisa Haven" style="object-position:${p[1]}" loading="lazy"></div>`).join('');
+st.innerHTML=HImg.tag(ph.map(p=>`<div class="bp"><img src="/images/uploads/${p[0]}" alt="Lisa Haven" style="object-position:${p[1]}" loading="lazy"></div>`).join(''),'post');
 ln.insertAdjacentHTML('beforeend',words.map(w=>`<div class="ln2">${w}</div>`).join('')+'');
 window.__bps=[...st.children];window.__lns=[...ln.querySelectorAll('.ln2')];
 }
@@ -4172,6 +4174,6 @@ window.__bps=[...st.children];window.__lns=[...ln.querySelectorAll('.ln2')];
 </script>
 
 <script>(function(){var els=document.querySelectorAll('.wv');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15,rootMargin:'0px 0px -40px 0px'});els.forEach(function(e){io.observe(e)})})();</script>
-<script src="/daily-haven.js?v=6" defer></script>
+<script src="/daily-haven.js?v=7" defer></script>
 </body>
 </html>

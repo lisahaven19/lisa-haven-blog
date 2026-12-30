@@ -34,6 +34,6 @@
     if(!list.length)return;
     var h='<div class="ht3">'+list.map(function(x){var p=x.post,im=p.cardPhoto||p.cover||p.image;
       return '<a href="/blog/'+encodeURIComponent(p.slug)+'/"><div class="p">'+(p.video?'<video data-lsrc="'+esc(p.cardVideo||p.video)+'"'+(im?' poster="'+esc(im)+'"':'')+' muted loop playsinline preload="none" aria-hidden="true"></video>':'<img src="'+esc(im)+'" alt="'+esc(p.title)+'" loading="lazy" decoding="async">')+'</div><div class="b"><span class="t">✦ '+x.tag+'</span><h3>'+esc(p.title)+'</h3><div class="m">'+(x.reads?'<b class="hv-reads">👁 '+x.reads.toLocaleString('en-US')+' reads</b>':'')+'<span>'+esc(p.readTime||'')+'</span></div></div></a>'}).join('')+'</div>';
-    boxes.forEach(function(b){b.innerHTML=h;var s=b.closest('[data-top3-section]');if(s)s.hidden=false});
+    boxes.forEach(function(b){b.innerHTML=window.HImg?HImg.tag(h,'card'):h;var s=b.closest('[data-top3-section]');if(s)s.hidden=false});
   }).catch(function(){});
 })();

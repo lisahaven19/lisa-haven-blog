@@ -84,15 +84,15 @@
   function wire(root,items){root.addEventListener('click',function(e){var c=e.target.closest('.dh-card');if(c)lightbox(items,+c.getAttribute('data-i'))})}
 
   var CDN='https://lisahavenphotos.b-cdn.net',STREAM='https://vz-53ab6b5d-ca8.b-cdn.net/';
-  function px(u){return u&&u.charAt(0)==='/'?CDN+u:u}
+  function px(u,w){return u&&u.charAt(0)==='/'?(window.HImg&&HImg.on?HImg.url(u,w||1080):CDN+u):u}
   function vsrc(it){return it.bunny?STREAM+it.bunny+'/original':it.src}
   function pmedia(it,lb){
     var img=it.type==='video'?(it.poster||''):it.src,w=it.w||900,h=it.h||1600;
     if(it.type==='video'){
       if(lb)return '<video src="'+esc(vsrc(it))+'" poster="'+esc(px(img))+'" controls autoplay playsinline onerror="if(this.src.indexOf(\''+esc(it.src)+'\')<0)this.src=\''+esc(it.src)+'\'"></video>';
-      return '<video data-v="'+esc(vsrc(it))+'" data-o="'+esc(it.src)+'" poster="'+esc(px(img))+'" muted loop playsinline preload="none" width="'+w+'" height="'+h+'"></video><span class="dhv"><i></i>VIDEO</span>';
+      return '<video data-v="'+esc(vsrc(it))+'" data-o="'+esc(it.src)+'" poster="'+esc(px(img,640))+'" muted loop playsinline preload="none" width="'+w+'" height="'+h+'"></video><span class="dhv"><i></i>VIDEO</span>';
     }
-    return '<img src="'+esc(px(img))+'" alt="'+esc(it.label||'Lisa Haven, The Daily Haven')+'" loading="lazy" decoding="async" width="'+w+'" height="'+h+'" onerror="this.onerror=null;this.src=\''+esc(img)+'\'">';
+    return '<img src="'+esc(px(img,lb?1080:640))+'" alt="'+esc(it.label||'Lisa Haven, The Daily Haven')+'" loading="lazy" decoding="async" width="'+w+'" height="'+h+'" onerror="this.onerror=null;this.src=\''+esc(img)+'\'">';
   }
   /* videos play silently while on screen, so people see they move */
   var vio=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;
@@ -114,21 +114,26 @@
   }
   function home(el,days){
     var all=[];days.forEach(function(d){d.items.forEach(function(it){all.push(Object.assign({_d:fmt(d.date)},it))})});
+    /* "home": 1, 2, 3... in daily-haven.json puts Lisa's best photos first on the homepage; the rest follow, newest first */
+    all=all.map(function(x,i){return [x.home||1000+i,x]}).sort(function(a,b){return a[0]-b[0]}).map(function(x){return x[1]});
     /* homepage teaser: newest 23 photos, with the videos placed up front so people see them move */
     var items=all.filter(function(x){return x.type!=='video'}).slice(0,23),vids=all.filter(function(x){return x.type==='video'}).slice(0,3);
-    vids.forEach(function(v,k){items.splice(Math.min(items.length,1+k*3),0,v)});
-    var order=items.slice().reverse(); /* oldest on the left, newest on the right, so it slides left to right */
+    vids.forEach(function(v,k){items.splice(Math.min(items.length,8+k*4),0,v)});
+    var order=items; /* best and newest first, on the left. The row waits until people have seen it, then slides gently */
     el.className='dhh';
     el.innerHTML='<div class="dhh-in"><div class="dhh-top"><div><div class="dhh-ey">✦ The Daily Haven · '+(days[0].date===todayStr()?'Today':fmt(days[0].date))+'</div><h2>Real life. <span class="lhv">Uncut.</span></h2></div><div class="dhh-r"><p>The days behind the 3 businesses. The wins, the dinners, the chaos and my girls. New stories drop every day.</p><a href="/daily-haven">See all of my day →</a></div></div></div>'
       +'<div class="dhh-in"><div class="dhh-nav"><span>Slide to see more</span><button type="button" class="dhh-l" aria-label="Slide photos left"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4 6.5 10l6 6"/></svg></button><button type="button" class="dhh-n" aria-label="Slide photos right"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4 6 6-6 6"/></svg></button></div></div>'
-      +'<div class="dhh-row"><div class="dhh-track">'+order.map(function(it,k){var r=((k*37)%9-4)*.6;return '<button class="dhp" style="--r:'+r+'deg" data-i="'+(items.length-1-k)+'" aria-label="Open '+esc(it.label||'')+'"><div class="dhp-dl"><b>Lisa <span class="lhv">Haven</span> ♥</b><span>'+esc(it._d)+'</span></div><div class="dhp-ph">'+pmedia(it)+'</div><div class="dhp-cap">'+esc(it.label||'')+'</div></button>'}).join('')+'</div></div>';
+      +'<div class="dhh-row"><div class="dhh-track">'+order.map(function(it,k){var r=((k*37)%9-4)*.6;return '<button class="dhp" style="--r:'+r+'deg" data-i="'+k+'" aria-label="Open '+esc(it.label||'')+'"><div class="dhp-dl"><b>Lisa <span class="lhv">Haven</span> ♥</b><span>'+esc(it._d)+'</span></div><div class="dhp-ph">'+(k>4?pmedia(it).replace('<img src=','<img data-s=').replace(' poster=',' data-p='):pmedia(it))+'</div><div class="dhp-cap">'+esc(it.label||'')+'</div></button>'}).join('')+'</div></div>';
     el.hidden=false;
+    /* photos further along the row download only when they are about to slide into view */
+    var late=el.querySelectorAll('[data-s],[data-p]');function wake(x){if(x.dataset.s){x.src=x.dataset.s;x.removeAttribute('data-s')}if(x.dataset.p){x.poster=x.dataset.p;x.removeAttribute('data-p')}}
+    if('IntersectionObserver' in window){var lo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){wake(e.target);lo.unobserve(e.target)}})},{root:el.querySelector('.dhh-row'),rootMargin:'0px 500px'});late.forEach(function(x){lo.observe(x)})}else late.forEach(wake);
     var row=el.querySelector('.dhh-row'),L=el.querySelector('.dhh-l'),N=el.querySelector('.dhh-n'),cur=null,raf=0,mine=false;
     var still=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
     function over(){return Math.max(0,row.scrollWidth-row.clientWidth)}
     /* glides by itself as the page scrolls, until the reader slides it. Then it is all theirs. */
     function take(){mine=true;if(raf){cancelAnimationFrame(raf);raf=0}}
-    function target(){if(still)return over();var r=el.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));p=Math.min(1,Math.max(0,(p-.12)/.7));return over()*(1-p)}
+    function target(){if(still)return 0;var r=el.getBoundingClientRect(),vh=innerHeight,p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));p=Math.min(1,Math.max(0,(p-.62)/.38));return over()*p*.3}
     function tick(){raf=0;if(mine)return;var t=target();cur=cur===null?t:cur+(t-cur)*.12;row.scrollLeft=cur;if(Math.abs(t-cur)>.5)raf=requestAnimationFrame(tick)}
     function kick(){if(!raf&&!mine)raf=requestAnimationFrame(tick)}
     function ends(){L.disabled=row.scrollLeft<4;N.disabled=row.scrollLeft>over()-4}

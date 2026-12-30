@@ -104,6 +104,8 @@ function asList(v) {
   return [];
 }
 
+const HIMG = require('./haven-img.js');
+
 // ── 1. Generate posts-index.json from _posts/ ──
 let posts = [];
 
@@ -548,7 +550,7 @@ try {
         + (p.video ? '<p><video src="' + esc(p.video) + '"' + (p.image ? ' poster="' + esc(p.image) + '"' : '') + ' muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noplaybackrate" aria-label="' + esc(p.title) + '"></video></p>' : (p.image ? '<p><img src="' + esc(p.image) + '" alt="' + esc(p.title) + '"></p>' : ''))
         + '<div class="post-body">' + md(p.body) + '</div>' + (/^#{1,3}\s*keep reading\b/im.test(p.body || '') ? '' : keepReading(p)) + '</article>';
       let html = tpl.replace(/<title>[\s\S]*?<\/title>/, () => '<title>' + esc(title) + '</title>' + head);
-      html = html.replace(/(<main id="main"[^>]*>)[\s\S]*?(<\/main>)/, (m, open, close) => open + article + close);
+      html = html.replace(/(<main id="main"[^>]*>)[\s\S]*?(<\/main>)/, (m, open, close) => open + HIMG.tag(article) + close);
       const dir = path.join(__dirname, 'blog', p.slug);
       fs.mkdirSync(dir, { recursive: true });
       fs.writeFileSync(path.join(dir, 'index.html'), html);
@@ -558,4 +560,16 @@ try {
   }
 } catch (e) {
   console.log('⚠️ Post pages build skipped:', e.message);
+}
+
+// ── 7. Photos written straight in the pages load from Bunny in light sizes too ──
+try {
+  if (HIMG.on) ['index.html', 'start-here.html', 'contact.html', 'shop.html', 'press-kit.html'].forEach(f => {
+    const file = path.join(__dirname, f);
+    if (!fs.existsSync(file)) return;
+    const html = fs.readFileSync(file, 'utf-8').split(/(<script[\s\S]*?<\/script>)/i).map((part, i) => i % 2 ? part : HIMG.tag(part, 'half')).join('');
+    fs.writeFileSync(file, html);
+  });
+} catch (e) {
+  console.log('⚠️ Page photos skipped:', e.message);
 }

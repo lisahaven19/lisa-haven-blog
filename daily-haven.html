@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Daily Haven | Real Life. Uncut. | Lisa Haven</title>
+  <link rel="preconnect" href="https://lisahavenphotos.b-cdn.net">
+  <script src="/haven-img.js?v=1"></script>
   <meta name="description" content="The Daily Haven: Lisa Haven's real life, uncut. Daily photos and short videos from a mom of 3 running 3 businesses with AI. New stories every day.">
   <link rel="canonical" href="https://lisahaven.co/daily-haven">
   <meta property="og:type" content="website">
@@ -160,9 +162,9 @@ fetch('/daily-haven.json',{cache:'no-cache'}).then(function(r){return r.json()})
  if(!days.length)return;
  days.forEach(function(d){var p=d.date.split('-'),ds=MON[+p[1]-1]+' '+(+p[2]);d.items.forEach(function(it){
   var img=it.type==='video'?(it.poster||''):it.src;
-  IT.push({l:it.label||'',d:ds,w:it.w||900,h:it.h||1600,o:img,t:(img.charAt(0)==='/'?CDN+img:img),
+  IT.push({l:it.label||'',d:ds,w:it.w||900,h:it.h||1600,o:img,t:(img.charAt(0)==='/'?(window.HImg&&HImg.on?HImg.url(img,1080):CDN+img):img),
    v:it.type==='video'?(it.bunny?STREAM+it.bunny+'/original':it.src):null,vo:it.src})})});
- IT=IT.slice(0,40);N=IT.length;
+ IT=IT.slice(0,60);N=IT.length;
  document.getElementById('nt').textContent=days[0].date===today()?'New story today':'New stories every day';
  document.getElementById('ldate').textContent=' · '+IT[0].d;
  build();

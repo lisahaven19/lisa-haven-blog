@@ -2,7 +2,7 @@
 
 [build]
   # This script reads your _posts/ markdown files and generates posts-index.json
-  command = "node build.js"
+  command = "node build-images.js && node build.js"
   publish = "."
 
 # Netlify Identity - enables the CMS login system
@@ -69,6 +69,12 @@
   for = "/images/pins/*"
   [headers.values]
     Access-Control-Allow-Origin = "*"
+
+# Light WebP photo sizes (Bunny checks for a newer copy once a day)
+[[headers]]
+  for = "/images/w/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=2592000"
 
 # Cache CSS/JS for performance
 [[headers]]
