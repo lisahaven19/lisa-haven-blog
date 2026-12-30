@@ -336,6 +336,12 @@
       "title": "How to build a live",
       "accent": "CEO dashboard.",
       "sub": "With Claude. 5 easy steps. It updates itself every morning."
+    },
+    "chatgpt-image-prompts": {
+      "eyebrow": "lisahaven.co · AI & Tech",
+      "title": "ChatGPT",
+      "accent": "image prompts.",
+      "sub": "15 to copy for your business."
     }
   }
 }

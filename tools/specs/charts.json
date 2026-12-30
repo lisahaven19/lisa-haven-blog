@@ -1173,6 +1173,40 @@
      "text": "Start with 1 AI assistant. Add a tool only when it kills a real time waster."
     }
    ]
+  },
+  {
+   "slug": "chatgpt-image-prompts",
+   "out": "chatgpt-image-prompts-5-parts.jpg",
+   "eyebrow": "ChatGPT image prompts",
+   "title": "5 things to put in <i>every prompt</i>",
+   "blocks": [
+    {
+     "type": "steps",
+     "numbers": true,
+     "items": [
+      {
+       "t": "What",
+       "d": "A cream candle in a glass jar"
+      },
+      {
+       "t": "Where",
+       "d": "On a marble bathroom counter"
+      },
+      {
+       "t": "Light",
+       "d": "Soft morning light from the left"
+      },
+      {
+       "t": "Colors",
+       "d": "Warm cream and beige"
+      },
+      {
+       "t": "Leave out",
+       "d": "No text, no logos, no people"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
