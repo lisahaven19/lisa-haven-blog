@@ -1,6 +1,5 @@
 ---
 title: "Why I Created Havenly: Bigger, Thicker Makeup Remover Wipes for Gen Z"
-  Remover Wipes for Gen Z"
 category: Founder Life
 emoji: 💄
 date: 2026-06-18T07:52:00.000-04:00

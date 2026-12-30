@@ -18,7 +18,7 @@ I run 3 businesses with AI, and my inbox is where it saves me the most time. Her
 
 ## Why fast email replies matter more than you think
 
-Speed sells. HubSpot research found that [82% of consumers want an immediate response](https://smallbiztrends.com/real-time-response-to-customers/) when they ask a brand a sales or marketing question.
+Speed sells. HubSpot research found that [82% of consumers want an immediate response](https://smallbiztrends.com/2018/07/real-time-response-to-customers.html) when they ask a brand a sales or marketing question.
 
 Here is the part most people miss: a slow reply does not just feel rude. It quietly costs you the sale. The customer who waited 2 days already bought from someone else, or forgot why they asked.
 

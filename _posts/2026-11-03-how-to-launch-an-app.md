@@ -4,7 +4,7 @@ category: Founder Life
 emoji: 🚀
 date: 2026-11-03T13:00:00.000-05:00
 readTime: 9 min read
-excerpt: "How to launch an app without a tech team: validate the problem, read Apple's rules early, build your launch crew before launch day and use AI to run the checklist. 7 real lessons from VIXA."
+excerpt: "How to launch an app without a big tech team: validate the problem, read Apple's rules early, build your launch crew before launch day and use AI to run the checklist. 7 real lessons from VIXA."
 seoTitle: "How to Launch an App: 7 Lessons From a Real Founder"
 metaDescription: "Launching an app? Validate it first, write the legal pages early, read Apple's rules, and line up creators before day 1. 7 lessons from my own launch."
 image: /images/uploads/how-to-launch-an-app-cover.png
@@ -106,9 +106,9 @@ I applied for VIXA before launch. If your app has subscriptions or in-app purcha
 
 **Do this:** Apply for the Small Business Program before your first sale.
 
-## How I use AI to launch an app without a tech team
+## How I use AI to launch an app without a big tech team
 
-I don't write code. I run 3 businesses as a mother of 3. So I lean on AI to do the work a big team would normally do.
+I don't write code, so I have a developer who builds the app. I run 3 businesses as a mother of 3. So I lean on AI to do the work a big team would normally do.
 
 Here is how I use it during the VIXA launch:
 
@@ -172,7 +172,7 @@ Quick poll for the comments: **where is your app right now?** A for "still an id
 ## Keep reading
 
 - [What to Do After Your App Launches: My First Week](/blog/what-to-do-after-your-app-launches/)
-- [How I Built 3 Businesses and an AI App With Only 2 Tools](/blog/i-built-3-businesses-and-a-full-ai-app-using-only-two-tools-here-is-exactly-how/)
+- [How I Built 3 Businesses and My First AI App With 2 Tools](/blog/i-built-3-businesses-and-a-full-ai-app-using-only-two-tools-here-is-exactly-how/)
 - [What to Do When Apple Rejects Your App](/blog/what-to-do-when-apple-rejects-your-app/)
 - [How to Build a UGC Creator Program Before Launch](/blog/how-to-build-ugc-creator-program-before-launch/)
 - [How to Create an AI Agent with Claude to Run Your Business](/blog/how-to-create-an-ai-agent-with-claude/)

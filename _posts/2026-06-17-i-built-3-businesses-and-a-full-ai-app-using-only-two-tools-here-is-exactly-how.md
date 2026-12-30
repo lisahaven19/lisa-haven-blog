@@ -1,20 +1,18 @@
 ---
-title: "How I Built 3 Businesses and an AI App With Only 2 Tools"
-  2 Tools You Need as a Solo Founder"
+title: "How I Built 3 Businesses and My First AI App With 2 Tools"
 category: Business Tips
 emoji: ✨
 date: 2026-06-17T13:01:00.000-04:00
 readTime: 8 min read
-excerpt: Female founder Lisa Haven built an AI app, a beauty brand, a premium
-  prompt platform, and a blog using only two AI tools. No dev team. No tech
-  background. Here is how she did it and how you can too.
+excerpt: "On Easter day I sat at my computer for 13 hours straight and built the first version of VIXA myself with AI and zero technical background. Here is exactly how I did it."
 image: /images/uploads/founder-director-centered.jpg
-seoTitle: "How to Build an AI App Without a Tech Team: 2 Tools"
-metaDescription: "I built an AI app, a beauty brand, a prompt platform and a blog around just 2 AI tools. Here is exactly how I did it, and how you can start too."
+seoTitle: "How to Build an AI App With No Coding: My 2 Tools"
+metaDescription: "I can't code, but I built the first version of my AI app myself in 2 weeks. The 2 AI tools I used, what I did first, and when I hired a developer."
+updated: 2026-12-30T10:45:00.000-05:00
 ---
-In 2 weeks, I built a full AI app from scratch.
+In 2 weeks, I built the first version of my AI app from scratch.
 
-On Easter day I sat at my computer for 13 hours straight and built the entire infrastructure of VIXA, an AI dating clarity app. I have zero technical background and no development team, and I did it anyway.
+On Easter day I sat at my computer for 13 hours straight and built the first version of VIXA, my AI dating clarity app. I have zero technical background, and I did it myself with AI. Later I hired a developer to build the finished iPhone app and get it into the App Store.
 
 I also run a [Gen Z beauty brand called HAVENLY](https://lisahaven.co/blog/why-i-created-havenly-makeup-remover-wipes-for-gen-z/), a premium AI prompt platform called LUMAPROMPT.AI, and this blog, where I document all of it. That's 4 brands and 1 founder, and right now only two tools are powering the whole thing.
 
@@ -26,7 +24,7 @@ I'm going to tell you exactly what those tools are. First, though, I want to sho
 
 VIXA isn't a dating app. Think of it as a clarity layer that sits on top of dating. You paste in a conversation from Hinge, Bumble or your texts, and our AI companion Vela reads the tone, the timing, the gaps and the effort level, then tells you what's actually going on. No more spiraling at midnight or passing screenshots around the group chat hoping someone can decode him. You get real answers, privately and instantly.
 
-VIXA is coming to the App Store soon. Sign up at [VIXAapp.ai](https://vixaapp.ai) to be first in line.
+VIXA is live now. You can [get it on the App Store](https://apps.apple.com/us/app/vixa-dating-clarity-for-women/id6766162123) or learn more at [VIXAapp.ai](https://vixaapp.ai).
 
 ### HAVENLY: The Gen Z Beauty Brand Built for Sephora
 
@@ -64,7 +62,7 @@ Then I came across a post from an app founder who had built their entire product
 
 So I opened Claude and started brainstorming. What it designed for me was so beautiful I couldn't stop. The layout, the structure and the flow were better than what I'd paid a developer to produce.
 
-I kept going from there. I designed VIXA with Claude, then HAVENLY, then this blog. And on Easter day I used Claude Code to build the entire technical infrastructure of VIXA in 13 hours.
+I kept going from there. I designed VIXA with Claude, then HAVENLY, then this blog. And on Easter day I used Claude Code to build the first version of VIXA in 13 hours.
 
 It's been the best business decision I've ever made.
 
@@ -74,7 +72,7 @@ I want to be completely transparent with you. Right now my whole stack runs on t
 
 **Claude Code: Build Real Software Without Knowing How to Code**
 
-Claude Code is an AI-powered development tool that lets people who aren't developers build real, working software. You describe what you want, and Claude Code writes the code, builds the infrastructure and runs it. That's how I built the whole foundation of VIXA without a developer, without a co-founder and without any prior experience.
+Claude Code is an AI-powered development tool that lets people who aren't developers build real, working software. You describe what you want, and Claude Code writes the code, builds the infrastructure and runs it. That's how I built the first version of VIXA myself, with no co-founder and no coding experience. When it was time for the App Store, I brought in a developer to build the finished app.
 
 If you've got an app idea and you've been telling yourself you can't build it because you don't know how to code, Claude Code changes that completely.
 
@@ -145,7 +143,7 @@ Stay on the lookout. 👀
 ## Building a business with AI FAQ
 
 **Can you build an app without a tech team?**
-Yes. I built the foundation of VIXA with Claude Code, without a developer or a co-founder. You describe what you want, and the AI writes and runs the code.
+You can build the first version yourself. I built mine with Claude Code. You describe what you want, and the AI writes and runs the code. For the finished iPhone app and the App Store, I hired a developer.
 
 **What is the best AI tool for a solo founder?**
 For me, it is Claude. I use it for building, writing, planning and decisions. I use ChatGPT for quick answers.

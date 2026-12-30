@@ -13,7 +13,7 @@ updated: 2026-12-30T10:30:00.000-05:00
 ---
 Claude vs ChatGPT, the short answer: **Claude is better for writing in your own voice, long documents, building websites and apps, and deep business work. ChatGPT is better for images, voice conversations and quick everyday questions.** Both cost $20 a month for the main paid plan, so pick by the work you do most.
 
-On Easter Sunday I sat at my computer for 13 hours straight and built the whole technical foundation of VIXA, my AI dating clarity app. No developer. No co-founder. No coding background. Just me and Claude. I have used ChatGPT for years too, so I know both tools from the inside.
+On Easter Sunday I sat at my computer for 13 hours straight and built the first version of VIXA, my AI dating clarity app, myself. No co-founder. No coding background. Just me and Claude. (Later I hired a developer to build the finished iPhone app.) I have used ChatGPT for years too, so I know both tools from the inside.
 
 So when women ask me "Claude vs ChatGPT, which one should I pay for?" I have a real answer, not a guess.
 

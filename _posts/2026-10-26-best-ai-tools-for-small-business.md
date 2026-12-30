@@ -151,7 +151,7 @@ Start with 1 AI assistant, like Claude or ChatGPT. It helps with almost every ta
 No. Every tool in my top 5 has a free way to start, and the main AI assistant plans are about $20 a month. Start free, and pay only for what you use every week.
 
 **Do I need to know how to code to use AI tools?**
-No. [I built my app and my websites with AI](https://lisahaven.co/blog/i-built-3-businesses-and-a-full-ai-app-using-only-two-tools-here-is-exactly-how/) with no coding background. You need to say clearly what you want, then check the result.
+No. [I built the first version of my app and my websites with AI](https://lisahaven.co/blog/i-built-3-businesses-and-a-full-ai-app-using-only-two-tools-here-is-exactly-how/) with no coding background. You need to say clearly what you want, then check the result.
 
 ## Your turn
 
