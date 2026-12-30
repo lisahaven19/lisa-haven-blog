@@ -3,15 +3,18 @@ title: How to Create an AI Agent with Claude to Run Your Business (Step by Step)
 category: Business Tips
 emoji: 🤖
 date: 2026-08-02T10:12:00.000-04:00
-readTime: 10 min read
+readTime: 11 min read
+updated: 2026-12-28T07:00:00.000-05:00
 excerpt: The exact step by step system I use to run three businesses with an AI
   agent that briefs me every morning before my daughters wake up. No code, no
   tech team, about 20 minutes to build.
 image: /images/uploads/ai-agent-claude-cover-v2.png
-seoTitle: "How to Create an AI Agent with Claude (Step by Step)"
-metaDescription: "The exact system I use to run 3 businesses with a Claude AI agent that briefs me every morning. No code, no tech team, about 20 minutes to build."
+seoTitle: "How to Create an Agent in Claude (Step by Step, No Code)"
+metaDescription: "How to create an agent in Claude: give it 1 job, connect your tools, write clear instructions and schedule it. No code, about 20 minutes. My exact setup."
 ---
-Every morning, before my 3 daughters are awake, an AI agent I built inside Claude has already done my first hour of work. It reads what happened overnight across my 3 businesses, checks my calendar, pulls out the emails that actually need me, and hands me a short brief I can get through in 5 minutes with my coffee. In this post I'm going to show you how to create an AI agent with Claude, the same way I built mine.
+Here is how to create an agent in Claude, in short: **give it 1 clear job, connect the tools it needs, write its instructions like a job description, and set it to run on a schedule with Claude's scheduled tasks.** No code, and your first version takes about 20 minutes.
+
+Every morning, before my 3 daughters are awake, an agent I built exactly this way has already done my first hour of work. It reads what happened overnight across my 3 businesses, checks my calendar, pulls out the emails that actually need me, and hands me a short brief I can get through in 5 minutes with my coffee. In this post I'm going to show you how to create an AI agent with Claude, step by step, the same way I built mine.
 
 I didn't write a single line of code. I didn't hire a developer. I didn't sit through a 4 hour course. If you can write a clear text message, you can build this. (Still deciding which AI to build on? Here is my [Claude vs ChatGPT](https://lisahaven.co/blog/claude-vs-chatgpt/) breakdown from a founder who uses both.) I'll walk you through it step by step, using the exact morning brief agent I use to run [VIXA](https://www.vixaapp.ai), my dating clarity app for women, [Havenly](https://www.havenly.co), my Gen Z beauty brand built for global retail shelves, and [LUMAPROMPT.AI](https://www.lumaprompt.ai), my human authored prompt platform designed for women.
 
@@ -26,6 +29,16 @@ A chatbot answers your questions when you ask them. An agent gets work done with
 When you use AI the usual way, you're the engine. You open the chat, come up with the question, type it, read the answer, follow up. The AI is smart, but everything still depends on you showing up and driving. An agent turns that around. You give it a job once, connect it to your tools once, set a schedule once, and after that it runs by itself and reports back to you. You stop operating the AI and start managing it.
 
 That change rewired how I run my businesses. I used to chase information every morning across email, calendars, project boards and messages. Now the information comes to me already gathered, organized and ranked by what matters. I start my day making decisions instead of hunting for the facts I need to make them.
+
+## 3 Ways to Create an Agent in Claude
+
+There are 3 ways to create an agent in Claude, and the right one depends on whether you write code. Most people reading this want the first one.
+
+1. **Scheduled tasks (no code).** You write the job in plain English, connect your tools, and Claude runs it on a schedule in the cloud. This is the way I use every day, and it is what the 6 steps below walk you through.
+2. **A Claude Project (no code).** A Project keeps your instructions and files in 1 place, so Claude acts like a trained assistant every time you open it. It is great for repeat work, like writing in your voice. But it waits for you to start the chat, so it is more of a helper than a true agent.
+3. **The Claude Agent SDK or Claude Managed Agents (for developers).** If you or your developer write code, Anthropic gives you tools to build agents into your own app or product. If that is you, start with the [Claude Managed Agents quickstart](https://platform.claude.com/docs/managed-agents/quickstart).
+
+My advice: if you are a founder and not a developer, start with number 1. You get a real agent tonight, with zero code.
 
 ## What My Morning Brief Agent Actually Does
 
@@ -87,7 +100,7 @@ In your Claude settings, you can connect the tools your business already runs on
 
 I follow 2 rules on connections, and I want you to steal both. First, connect only what the agent's one job needs. My morning brief agent has no reason to see my financial documents, so it can't. Second, start with your less sensitive sources, live with the agent for a couple of weeks, and open up more access once you trust how it behaves. You control every permission, and you can disconnect anything whenever you want.
 
-Not sure which tools are worth connecting? I break down my full stack in [AI tools for entrepreneurs: the 9 I actually use](https://lisahaven.co/blog/best-ai-tools-for-small-business/).
+Not sure which tools are worth connecting? Here are [the best AI tools for small business](https://lisahaven.co/blog/best-ai-tools-for-small-business/) that I actually use every day.
 
 ## Step 4: Write the Instructions Like You Are Training an Assistant
 
@@ -160,6 +173,14 @@ That's the same principle I built [VIXA](https://www.vixaapp.ai) on. Clarity is 
 **How long does this take to set up?** About 20 minutes for the first working version, then a few minutes of fine-tuning a day for 2 weeks. That's the whole investment.
 
 **Can I build more than one agent?** Yes, and eventually you should. Get one really good first, though. One excellent agent beats 5 mediocre ones every time.
+
+**What is the easiest way to create an agent in Claude?** Use scheduled tasks. You describe the job in plain English, pick a schedule, and Claude runs it for you in the cloud. No code needed.
+
+**What is the difference between a Claude agent and a chatbot?** A chatbot waits for your question. An agent does a job on its own, on a schedule, and reports back to you. I compare them side by side in [AI agent vs chatbot](https://lisahaven.co/blog/ai-agent-vs-chatbot/).
+
+**Do I need the Claude Agent SDK?** Only if you are a developer building an agent into your own app. To run your own business, scheduled tasks inside Claude are enough.
+
+**Should my agent send emails or post for me?** Not at first. Start with an agent that gathers and reports, and keep yourself as the one who approves anything that goes out. Give it more freedom once you trust it.
 
 ## Your Move
 

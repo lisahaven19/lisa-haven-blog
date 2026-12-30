@@ -1,20 +1,21 @@
 ---
-title: How to Lock In Mentally and Finish 2026 Strong
+title: How to Lock In Mentally and Start 2027 Strong
 category: Mindset & Growth
 emoji: 🔒
 date: 2026-10-19T17:45:00.000-04:00
-readTime: 7 min read
-excerpt: "How to lock in mentally, even with a full life: 1 goal, an if-then plan, short focus blocks and AI that keeps you on track. Start today and finish 2026 strong."
+readTime: 8 min read
+updated: 2026-12-28T07:00:00.000-05:00
+excerpt: "How to lock in mentally, even with a full life: 1 goal, an if-then plan, short focus blocks and AI that keeps you on track. Start today and start 2027 strong."
 image: /images/uploads/how-to-lock-in-mentally-cover.png
-seoTitle: "How to Lock In Mentally: Finish 2026 Strong"
-metaDescription: "How to lock in mentally, even with a full life: 1 goal, an if-then plan, short focus blocks and AI that keeps you on track. Start today and finish 2026 strong."
+seoTitle: "How to Lock In Mentally: 5 Steps to Start 2027 Strong"
+metaDescription: "How to lock in mentally, even with a full life: 1 goal, an if-then plan, short focus blocks and AI that keeps you on track. Start today and start 2027 strong."
 draft: false
 ---
+Here is how to lock in mentally, in short: **pick 1 goal, decide exactly when and where you will work on it, remove the 1 thing that pulls you away, and protect short focus blocks until they become a habit.** Locking in is a setup you build, and you can build it today.
+
 My workday does not happen in one long block. It happens in pieces. Real work, then playtime with my toddler, then back to work, then back to my toddler again. For a long time I thought that meant I could never really focus. I was wrong.
 
-So here is how to lock in mentally, in short: **pick 1 goal, decide exactly when and where you will work on it, remove the 1 thing that pulls you away, and protect short focus blocks until they become a habit.** Locking in is a setup you build, and you can build it today.
-
-If you have seen "locked in" all over TikTok and Instagram lately, you are not imagining it. It is one of the biggest mindset phrases of the year. Google Trends shows searches for "locked in" staying high and kept rising from July into October. Here is how I actually do it as a founder and mother of 3 running 3 businesses with AI, and how you can start today.
+If you have seen "locked in" all over TikTok and Instagram lately, you are not imagining it. It became one of the biggest mindset phrases of 2026, and Google Trends showed searches for "locked in" rising from July into October. It is also the perfect mindset for a fresh start in 2027. Here is how I actually do it as a founder and mother of 3 running 3 businesses with AI, and how you can start today.
 
 ## What does "lock in" mean?
 
@@ -37,13 +38,13 @@ None of these mean something is wrong with you. They mean your setup needs work.
 
 ## How to lock in mentally in 5 steps
 
-![The 5 step lock in setup: pick 1 goal, write an if-then plan, cut 1 distraction, work in short blocks, and let AI help. 73 days left in 2026 compared with 66 days to build a habit.](/images/uploads/how-to-lock-in-mentally-chart-v2.jpg)
+![The 5 step lock in setup: pick 1 goal, write an if-then plan, cut 1 distraction, work in short blocks, and let AI help. The first 10 weeks of 2027 are 70 days, compared with 66 days to build a habit.](/images/uploads/how-to-lock-in-mentally-chart-v3.jpg)
 
 ### Step 1: Pick 1 lock in goal
 
-Not 5. One. Ask yourself: "If I only moved 1 thing forward before December 31, what would change my life the most?"
+Not 5. One. Ask yourself: "If I only moved 1 thing forward in the next 10 weeks, what would change my life the most?"
 
-There are about 73 days left in 2026 after today. That is roughly 10 weeks. Ten focused weeks is more than enough time to finish a big project, launch something small, or build a habit that carries into next year.
+Think in 10 week chunks. The first 10 weeks of 2027 run from January 1 to mid March. 10 focused weeks is more than enough time to finish a big project, launch something small, or build a habit that carries into next year.
 
 Write the goal in 1 sentence and make it measurable. "Finish my product page and get 50 people on the waitlist" works. "Get my life together" does not. Wishing is not a plan, which is the part I wrote about in [the truth about manifesting 3 businesses](https://lisahaven.co/blog/i-manifested-three-companies-heres-the-part-the-law-of-attraction-crowd-wont-tell-you/).
 
@@ -77,7 +78,7 @@ For a lot of founders, it is messages. Try turning notifications off during your
 
 You do not need 8 hours. You need blocks you actually protect.
 
-My day already runs in short pieces, so I treat each piece as a focus block. If you are a mom, a full time employee building a side business, or anyone with a full life, short blocks are your best friend. They fit in the cracks of a real day.
+My day already runs in short pieces, so I treat each piece as a focus block. And give yourself the first 10 minutes to settle in. Focus usually takes a few minutes to show up, so do not judge a block by how the first 5 minutes feel. If you are a mom, a full time employee building a side business, or anyone with a full life, short blocks are your best friend. They fit in the cracks of a real day.
 
 Here is a simple way to plan your week:
 
@@ -120,13 +121,22 @@ Locking in actually protects your rest. When you know you gave your 1 goal a rea
 
 The gym taught me this. You train hard, you leave, and you go live your life. Focus works the same way.
 
+## How to lock in for a workout
+
+The gym is where I practice locking in the most, and it works the same way as work. Decide before you walk in, cut the distraction, and give yourself 1 small win.
+
+- **Plan the workout before you get there.** Write it in your notes app, or ask AI to build it for you. No standing around deciding what to do next.
+- **Phone on do not disturb.** Music on, messages off. The texts will still be there in an hour.
+- **Set 1 micro goal.** 1 more rep, 5 more pounds, or 1 minute less rest. Small wins keep you locked in.
+- **Start before you feel ready.** Do the warm up anyway. The energy shows up once you are moving.
+
 ## How long does it take to lock in?
 
 You can lock in for 1 block today. Building it into a habit takes longer.
 
-A well known study from University College London found it took people an average of [66 days](https://onlinelibrary.wiley.com/doi/10.1002/ejsp.674) to make a new daily habit feel automatic, with a wide range from person to person. Look at that number next to the calendar: 66 days fits inside what is left of this year.
+A well known study from University College London found it took people an average of [66 days](https://onlinelibrary.wiley.com/doi/10.1002/ejsp.674) to make a new daily habit feel automatic, with a wide range from person to person. Look at that number next to the calendar: 66 days fits inside the first 10 weeks of 2027.
 
-So if you start this week, you could finish 2026 with a habit that runs on its own. That is a real head start on next year.
+So if you start this week, you could reach mid March with a habit that runs on its own. That is a real head start on the whole year.
 
 Locking in gets easier once you know [how to build mental toughness as a woman](https://lisahaven.co/blog/how-to-build-mental-toughness-as-a-woman/), 1 hard thing at a time.
 
@@ -154,8 +164,17 @@ Do not wait for motivation. Use an if-then plan and start with a 20 minute block
 **Can I lock in if I am a busy mom?**
 Yes. Short blocks of 20 to 45 minutes fit into a real day. Plan them ahead, remove your biggest distraction, and protect them like an appointment.
 
+**How do I lock in when I feel lazy?**
+Make the first step tiny. Tell yourself you will work for just 10 minutes. Once you start, it is much easier to keep going.
+
+**How do I lock in for the new year?**
+Pick 1 goal for the first 10 weeks of 2027, write 1 if-then plan, and book your first focus block for the first week of January. Then use the 7 day plan prompt above to map out your week.
+
+**How long should a focus block be?**
+20 to 45 minutes works for most people. Give yourself about 10 minutes to settle in, then protect the rest of the block from your phone and messages.
+
 ## Before you go
 
-What is the 1 goal you are locking in on for the rest of 2026? Tell me in the comments. I read every single one.
+What is the 1 goal you are locking in on for the first 10 weeks of 2027? Tell me in the comments. I read every single one.
 
 > "The seat at the table is yours if you want it."
