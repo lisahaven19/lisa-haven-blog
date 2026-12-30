@@ -2,7 +2,7 @@
 title: "How to Build a Live CEO Dashboard With Claude"
 category: AI & Tech
 emoji: 💲
-date: 2026-12-30T04:00:00.000-05:00
+date: 2026-12-30T01:00:00.000-05:00
 readTime: 7 min read
 excerpt: "How to build a live CEO dashboard with Claude: 1 page with your goal, your numbers and your to-dos that updates itself every morning. 5 easy steps, plus a prompt you can fill in right here."
 image: /images/uploads/how-to-build-a-ceo-dashboard-card.jpg
@@ -29,10 +29,6 @@ A live CEO dashboard is 1 page that stays up to date and answers 3 questions: Ho
 No, you don't need extra software. A lot of us pay for 1 app for to-dos, 1 for reminders, 1 for notes and 1 for charts. Then we put everything everywhere and forget where we put it.
 
 A Claude dashboard is all of that on 1 page, and it's included with Claude. You talk, it builds, and it keeps the page up to date.
-
-## Watch it first: the 5 steps in 48 seconds
-
-<video src="https://userdata.jitter.video/315bf6700b2e464bb54167c1fcadcce8.mp4" poster="/images/uploads/how-to-build-a-ceo-dashboard-sample.jpg" controls playsinline preload="metadata" aria-label="How to build a CEO dashboard with AI in 5 steps" style="width:100%;border-radius:18px;box-shadow:0 18px 44px rgba(42,34,48,.16);margin:10px 0 6px;"></video>
 
 ## Why I needed a CEO dashboard
 
