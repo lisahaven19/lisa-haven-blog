@@ -12,6 +12,7 @@ const POLLS = {
   'mom-ai-first': ['meals', 'trips', 'email', 'learn'],
   'vacation-handoff': ['inbox', 'questions', 'social', 'nothing'],
   'one-percent-first': ['body', 'business', 'home', 'faith'],
+  'ceo-dashboard-top': ['money', 'todo', 'visitors', 'goal'],
 };
 
 const json = (status, body) => new Response(JSON.stringify(body), {
