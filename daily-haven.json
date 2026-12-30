@@ -44,6 +44,55 @@
      "type": "image",
      "w": 900,
      "h": 1600
+    },
+    {
+     "label": "DUMBO outfit check",
+     "src": "/images/daily/ny-look-trees.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1920
+    },
+    {
+     "label": "Getting ready",
+     "src": "/images/daily/ny-getting-ready.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "label": "The tree in our hotel",
+     "src": "/images/daily/ny-hotel-tree.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1920
+    },
+    {
+     "label": "All dressed up",
+     "src": "/images/daily/ny-lisa-hotel-tree.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1620
+    },
+    {
+     "label": "My girls at the Seaport",
+     "src": "/images/daily/ny-seaport-girls.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1620
+    },
+    {
+     "label": "Lit up for Christmas",
+     "src": "/images/daily/ny-seaport-lisa.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1620
+    },
+    {
+     "label": "Red bottoms, cobblestones",
+     "src": "/images/daily/ny-seaport-back.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1620
     }
    ]
   },
@@ -77,6 +126,34 @@
      "type": "image",
      "w": 900,
      "h": 1600
+    },
+    {
+     "label": "Mili and me on Fifth",
+     "src": "/images/daily/ny-selfie-mili.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1402
+    },
+    {
+     "label": "Little black dress",
+     "src": "/images/daily/ny-black-dress.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1620
+    },
+    {
+     "label": "Cheers to New York",
+     "src": "/images/daily/ny-martini.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1458
+    },
+    {
+     "label": "Making an entrance",
+     "src": "/images/daily/ny-staircase.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1920
     }
    ]
   },
@@ -142,6 +219,20 @@
      "w": 900,
      "h": 1600,
      "bunny": "7863bfa3-6cdd-4d5d-9bdf-26a0178b87ff"
+    },
+    {
+     "label": "Hello, New York",
+     "src": "/images/daily/ny-lobby-fur.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1620
+    },
+    {
+     "label": "First night out",
+     "src": "/images/daily/ny-lobby-black.jpg",
+     "type": "image",
+     "w": 1080,
+     "h": 1620
     }
    ]
   }
