@@ -19,3 +19,17 @@
   var api={tag:tag,url:url,on:ON};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.HImg=api;
 })(this);
+
+/* Never leave readers (or Lisa) on an old copy: when the page comes back on screen, check for a newer version of the site and reload once. */
+(function(){
+  if(typeof window==='undefined'||!window.fetch)return;
+  var mine=null,last=Date.now();
+  function ask(){return fetch('/version.txt',{cache:'no-store'}).then(function(r){return r.ok?r.text():null}).then(function(t){return t&&t.length<40?t.trim():null}).catch(function(){return null})}
+  addEventListener('load',function(){ask().then(function(v){mine=v})});
+  function check(){last=Date.now();ask().then(function(v){
+    if(!v||!mine||v===mine)return;
+    var a=document.activeElement;if(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)&&a.value)return; /* never while someone is typing */
+    location.reload()})}
+  document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&Date.now()-last>60000)check()});
+  addEventListener('pageshow',function(e){if(e.persisted)check()});
+})();

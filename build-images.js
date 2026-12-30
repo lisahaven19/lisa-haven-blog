@@ -2,6 +2,7 @@
    Finished copies are kept in node_modules/.cache between deploys, so only new photos take time. Never fails the deploy. */
 const fs=require('fs'),path=require('path'),crypto=require('crypto'),os=require('os');
 const W=[640,1080,1800],DIRS=['uploads','daily','widgets','press'],VER='1';
+fs.writeFileSync(path.join(__dirname,'version.txt'),(process.env.COMMIT_REF||String(Date.now())).slice(0,20)+'\n');
 (async()=>{
   try{
     const sharp=require('sharp');sharp.cache(false);

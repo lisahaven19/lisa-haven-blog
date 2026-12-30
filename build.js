@@ -241,7 +241,7 @@ try {
         + '  <meta property="og:type" content="article">\n'
         + '  <meta property="og:site_name" content="Lisa Haven">\n'
         + '  <meta property="og:title" content="Lisa Haven | The Real Journey">\n'
-        + '  <meta property="og:description" content="The real journey of building three businesses as a mother of 3. The wins, the mess, and everything in between.">\n'
+        + '  <meta property="og:description" content="I run 3 businesses with AI as a mom of 3. Here is exactly how I do it.">\n'
         + '  <meta property="og:image" content="https://lisahaven.co/images/uploads/og-card.jpg">\n'
         + '  <meta property="og:image:width" content="1200">\n'
         + '  <meta property="og:image:height" content="630">\n'
@@ -372,7 +372,7 @@ try {
     + '<channel>\n'
     + '  <title>Lisa Haven</title>\n'
     + '  <link>' + SITE + '/</link>\n'
-    + '  <description>The real journey of building three businesses as a mother of 3. The wins, the mess, and everything in between.</description>\n'
+    + '  <description>I run 3 businesses with AI as a mom of 3. Here is exactly how I do it.</description>\n'
     + '  <language>en-us</language>\n'
     + '  <lastBuildDate>' + new Date().toUTCString() + '</lastBuildDate>\n'
     + '  <atom:link href="' + SITE + '/feed.xml" rel="self" type="application/rss+xml" />\n'
@@ -428,7 +428,7 @@ try {
       .replace(/\n\s*<!-- AUTO-OG -->[\s\S]*?<meta name="twitter:image"[^>]*>\n?/, '\n');
     const SITE = 'https://lisahaven.co';
     const DEFAULT_IMG = SITE + '/images/uploads/og-card.jpg';
-    const DEFAULT_DESC = 'The real journey of building three businesses as a mother of 3. The wins, the mess, and everything in between.';
+    const DEFAULT_DESC = 'I run 3 businesses with AI as a mom of 3. Here is exactly how I do it.';
     const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const abs = u => !u ? '' : (/^https?:\/\//.test(u) ? u : SITE + (u.startsWith('/') ? u : '/' + u));
     const iso = d => { const t = new Date(d); return isNaN(t) ? '' : t.toISOString(); };
