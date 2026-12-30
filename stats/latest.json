@@ -1,34 +1,27 @@
 {
- "generatedAt": "2026-12-29T18:43:23.471321+00:00",
+ "generatedAt": "2026-12-30T05:20:48.943083+00:00",
  "range": {
-  "start": "2026-12-01",
-  "end": "2026-12-28"
+  "start": "2026-12-02",
+  "end": "2026-12-29"
  },
  "previousRange": {
-  "start": "2026-11-03",
-  "end": "2026-11-30"
+  "start": "2026-11-04",
+  "end": "2026-12-01"
  },
  "search": {
   "totals": {
-   "clicks": 193,
-   "impressions": 21390,
-   "ctr": 0.9,
+   "clicks": 192,
+   "impressions": 21671,
+   "ctr": 0.89,
    "position": 10.3
   },
   "previous": {
-   "clicks": 106,
-   "impressions": 6766,
-   "ctr": 1.57,
+   "clicks": 110,
+   "impressions": 7070,
+   "ctr": 1.56,
    "position": 9.6
   },
   "days": [
-   {
-    "date": "2026-12-01",
-    "clicks": 6,
-    "impressions": 533,
-    "ctr": 1.13,
-    "position": 10.1
-   },
    {
     "date": "2026-12-02",
     "clicks": 8,
@@ -214,186 +207,193 @@
    {
     "date": "2026-12-28",
     "clicks": 8,
-    "impressions": 1065,
+    "impressions": 1064,
     "ctr": 0.75,
     "position": 10.2
+   },
+   {
+    "date": "2026-12-29",
+    "clicks": 5,
+    "impressions": 815,
+    "ctr": 0.61,
+    "position": 9.7
    }
   ],
   "pages": [
    {
     "page": "https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/",
-    "clicks": 37,
-    "impressions": 2721,
-    "ctr": 1.36,
+    "clicks": 40,
+    "impressions": 2724,
+    "ctr": 1.47,
     "position": 8.6
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-codes/",
-    "clicks": 27,
-    "impressions": 628,
-    "ctr": 4.3,
+    "clicks": 26,
+    "impressions": 631,
+    "ctr": 4.12,
     "position": 6.7
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-custom-instructions/",
-    "clicks": 26,
-    "impressions": 1934,
-    "ctr": 1.34,
-    "position": 10.8
+    "clicks": 25,
+    "impressions": 1930,
+    "ctr": 1.3,
+    "position": 10.9
    },
    {
     "page": "https://lisahaven.co/",
-    "clicks": 20,
-    "impressions": 911,
-    "ctr": 2.2,
+    "clicks": 19,
+    "impressions": 931,
+    "ctr": 2.04,
     "position": 6.4
    },
    {
     "page": "https://lisahaven.co/blog/remove-your-address-from-the-internet/",
-    "clicks": 13,
-    "impressions": 1997,
-    "ctr": 0.65,
-    "position": 10.1
+    "clicks": 12,
+    "impressions": 1957,
+    "ctr": 0.61,
+    "position": 9.9
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-prompts-for-busy-moms/",
     "clicks": 10,
-    "impressions": 249,
-    "ctr": 4.02,
+    "impressions": 260,
+    "ctr": 3.85,
     "position": 6.2
    },
    {
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
-    "clicks": 6,
-    "impressions": 3349,
-    "ctr": 0.18,
+    "clicks": 7,
+    "impressions": 3393,
+    "ctr": 0.21,
     "position": 10.0
    },
    {
     "page": "https://lisahaven.co/blog/how-to-make-a-claude-widget/",
     "clicks": 6,
-    "impressions": 119,
-    "ctr": 5.04,
-    "position": 12.8
+    "impressions": 129,
+    "ctr": 4.65,
+    "position": 12.7
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-poshmark-photos/",
     "clicks": 5,
-    "impressions": 484,
-    "ctr": 1.03,
+    "impressions": 481,
+    "ctr": 1.04,
     "position": 7.7
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/",
+    "clicks": 5,
+    "impressions": 1600,
+    "ctr": 0.31,
+    "position": 11.2
    },
    {
     "page": "https://lisahaven.co/blog/how-to-stop-chatgpt-from-agreeing-with-you/",
     "clicks": 5,
-    "impressions": 1004,
-    "ctr": 0.5,
+    "impressions": 1072,
+    "ctr": 0.47,
     "position": 9.2
-   },
-   {
-    "page": "https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/",
-    "clicks": 4,
-    "impressions": 1562,
-    "ctr": 0.26,
-    "position": 11.3
    },
    {
     "page": "https://lisahaven.co/blog/how-to-make-an-ai-avatar-of-yourself/",
     "clicks": 4,
-    "impressions": 503,
-    "ctr": 0.8,
-    "position": 17.8
-   },
-   {
-    "page": "https://lisahaven.co/blog/midface-lift-in-turkey-review/",
-    "clicks": 4,
-    "impressions": 98,
-    "ctr": 4.08,
-    "position": 12.1
+    "impressions": 538,
+    "ctr": 0.74,
+    "position": 18.0
    },
    {
     "page": "https://lisahaven.co/blog/be-the-energy-you-want-to-attract/",
     "clicks": 3,
-    "impressions": 232,
-    "ctr": 1.29,
-    "position": 9.8
+    "impressions": 257,
+    "ctr": 1.17,
+    "position": 9.7
    },
    {
     "page": "https://lisahaven.co/blog/how-to-use-claude-voice-mode/",
     "clicks": 3,
-    "impressions": 325,
-    "ctr": 0.92,
-    "position": 9.1
+    "impressions": 329,
+    "ctr": 0.91,
+    "position": 9.2
+   },
+   {
+    "page": "https://lisahaven.co/blog/midface-lift-in-turkey-review/",
+    "clicks": 3,
+    "impressions": 96,
+    "ctr": 3.12,
+    "position": 12.2
    },
    {
     "page": "https://lisahaven.co/blog/summarize-youtube-videos-with-gemini/",
     "clicks": 3,
-    "impressions": 411,
-    "ctr": 0.73,
-    "position": 9.3
+    "impressions": 399,
+    "ctr": 0.75,
+    "position": 9.6
    },
    {
     "page": "https://lisahaven.co/blog/grok-bot-vs-my-own-ai-bot/",
     "clicks": 2,
-    "impressions": 101,
-    "ctr": 1.98,
-    "position": 8.8
+    "impressions": 110,
+    "ctr": 1.82,
+    "position": 8.7
    },
    {
     "page": "https://lisahaven.co/blog/how-to-use-ai-to-write-blog-posts-that-rank/",
     "clicks": 2,
-    "impressions": 60,
-    "ctr": 3.33,
-    "position": 12.9
-   },
-   {
-    "page": "https://lisahaven.co/blog/how-you-do-one-thing-is-how-you-do-everything/",
-    "clicks": 2,
-    "impressions": 145,
-    "ctr": 1.38,
-    "position": 10.0
+    "impressions": 56,
+    "ctr": 3.57,
+    "position": 9.8
    },
    {
     "page": "https://lisahaven.co/blog/what-is-railway-app/",
     "clicks": 2,
-    "impressions": 946,
+    "impressions": 947,
     "ctr": 0.21,
-    "position": 11.6
+    "position": 11.9
    },
    {
     "page": "https://lisahaven.co/blog/",
     "clicks": 1,
-    "impressions": 21,
-    "ctr": 4.76,
-    "position": 6.4
+    "impressions": 23,
+    "ctr": 4.35,
+    "position": 6.3
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-memory/",
     "clicks": 1,
-    "impressions": 1327,
-    "ctr": 0.08,
-    "position": 10.0
+    "impressions": 1379,
+    "ctr": 0.07,
+    "position": 9.8
    },
    {
     "page": "https://lisahaven.co/blog/claude-chrome-extension/",
     "clicks": 1,
     "impressions": 38,
     "ctr": 2.63,
-    "position": 7.7
+    "position": 7.8
    },
    {
     "page": "https://lisahaven.co/blog/claude-vs-chatgpt/",
     "clicks": 1,
-    "impressions": 307,
-    "ctr": 0.33,
-    "position": 15.3
+    "impressions": 349,
+    "ctr": 0.29,
+    "position": 14.4
    },
    {
     "page": "https://lisahaven.co/blog/how-to-use-chatgpt-to-meal-plan/",
     "clicks": 1,
     "impressions": 245,
     "ctr": 0.41,
-    "position": 19.2
+    "position": 19
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-you-do-one-thing-is-how-you-do-everything/",
+    "clicks": 1,
+    "impressions": 129,
+    "ctr": 0.78,
+    "position": 10.3
    },
    {
     "page": "https://lisahaven.co/blog/what-is-vixa/",
@@ -405,23 +405,23 @@
    {
     "page": "https://lisahaven.co/blog/what-to-do-when-apple-rejects-your-app/",
     "clicks": 1,
-    "impressions": 134,
-    "ctr": 0.75,
-    "position": 17.2
+    "impressions": 138,
+    "ctr": 0.72,
+    "position": 17
    },
    {
     "page": "https://lisahaven.co/press-kit",
     "clicks": 1,
-    "impressions": 49,
-    "ctr": 2.04,
-    "position": 8.7
+    "impressions": 51,
+    "ctr": 1.96,
+    "position": 8.5
    },
    {
     "page": "https://lisahaven.co/start-here",
     "clicks": 1,
-    "impressions": 80,
-    "ctr": 1.25,
-    "position": 6.0
+    "impressions": 83,
+    "ctr": 1.2,
+    "position": 6
    },
    {
     "page": "http://lisahaven.co/",
@@ -482,16 +482,16 @@
    {
     "page": "https://lisahaven.co/blog/ai-tools-for-entrepreneurs/",
     "clicks": 0,
-    "impressions": 150,
+    "impressions": 147,
     "ctr": 0,
-    "position": 24.4
+    "position": 23.8
    },
    {
     "page": "https://lisahaven.co/blog/best-ai-tools-for-small-business/",
     "clicks": 0,
-    "impressions": 160,
+    "impressions": 162,
     "ctr": 0,
-    "position": 19.8
+    "position": 20.1
    },
    {
     "page": "https://lisahaven.co/blog/building-in-public-before-revenue/",
@@ -510,16 +510,16 @@
    {
     "page": "https://lisahaven.co/blog/how-to-build-mental-toughness-as-a-woman/",
     "clicks": 0,
-    "impressions": 48,
+    "impressions": 49,
     "ctr": 0,
-    "position": 8.5
+    "position": 8.4
    },
    {
     "page": "https://lisahaven.co/blog/how-to-build-ugc-creator-program-before-launch/",
     "clicks": 0,
-    "impressions": 12,
+    "impressions": 13,
     "ctr": 0,
-    "position": 24.9
+    "position": 24.2
    },
    {
     "page": "https://lisahaven.co/blog/how-to-keep-going-when-you-want-to-quit/",
@@ -538,16 +538,16 @@
    {
     "page": "https://lisahaven.co/blog/how-to-lock-in-mentally/",
     "clicks": 0,
-    "impressions": 451,
+    "impressions": 449,
     "ctr": 0,
-    "position": 9.6
+    "position": 9.5
    },
    {
     "page": "https://lisahaven.co/blog/how-to-manage-ugc-creators-with-ai/",
     "clicks": 0,
-    "impressions": 23,
+    "impressions": 20,
     "ctr": 0,
-    "position": 17.3
+    "position": 18.5
    },
    {
     "page": "https://lisahaven.co/blog/how-to-plan-a-trip-with-ai/",
@@ -559,53 +559,46 @@
    {
     "page": "https://lisahaven.co/blog/how-to-use-ai-as-a-mom/",
     "clicks": 0,
-    "impressions": 16,
+    "impressions": 17,
     "ctr": 0,
     "position": 6.6
    },
    {
     "page": "https://lisahaven.co/blog/how-to-use-ai-to-answer-customer-emails/",
     "clicks": 0,
-    "impressions": 279,
+    "impressions": 274,
     "ctr": 0,
-    "position": 10.1
+    "position": 9.8
    }
   ],
   "queries": [
    {
     "query": "lisa haven",
     "clicks": 12,
-    "impressions": 657,
-    "ctr": 1.83,
+    "impressions": 674,
+    "ctr": 1.78,
     "position": 7.0
-   },
-   {
-    "query": "best chatgpt custom instructions",
-    "clicks": 2,
-    "impressions": 76,
-    "ctr": 2.63,
-    "position": 18.5
    },
    {
     "query": "chatgpt answer any question",
     "clicks": 2,
-    "impressions": 60,
-    "ctr": 3.33,
-    "position": 12.1
+    "impressions": 58,
+    "ctr": 3.45,
+    "position": 11.8
    },
    {
     "query": "how to ask chatgpt to rate your looks",
     "clicks": 2,
-    "impressions": 10,
-    "ctr": 20.0,
+    "impressions": 11,
+    "ctr": 18.18,
     "position": 6.3
    },
    {
     "query": "how to get chat gpt to rate your looks",
     "clicks": 2,
-    "impressions": 26,
-    "ctr": 7.69,
-    "position": 8.2
+    "impressions": 27,
+    "ctr": 7.41,
+    "position": 8.0
    },
    {
     "query": "ai address remove",
@@ -624,9 +617,16 @@
    {
     "query": "be the energy you want to attract",
     "clicks": 1,
+    "impressions": 89,
+    "ctr": 1.12,
+    "position": 8.5
+   },
+   {
+    "query": "best chatgpt custom instructions",
+    "clicks": 1,
     "impressions": 77,
     "ctr": 1.3,
-    "position": 8.6
+    "position": 18.9
    },
    {
     "query": "best custom instructions for chatgpt",
@@ -659,30 +659,23 @@
    {
     "query": "chatgpt ask question",
     "clicks": 1,
-    "impressions": 54,
-    "ctr": 1.85,
-    "position": 8.7
+    "impressions": 61,
+    "ctr": 1.64,
+    "position": 9.9
    },
    {
     "query": "chatgpt codes for products",
     "clicks": 1,
-    "impressions": 3,
-    "ctr": 33.33,
-    "position": 7
-   },
-   {
-    "query": "chatgpt product code",
-    "clicks": 1,
-    "impressions": 6,
-    "ctr": 16.67,
-    "position": 10
+    "impressions": 2,
+    "ctr": 50.0,
+    "position": 8.5
    },
    {
     "query": "claude widget ideas",
     "clicks": 1,
-    "impressions": 13,
-    "ctr": 7.69,
-    "position": 18.2
+    "impressions": 15,
+    "ctr": 6.67,
+    "position": 17.6
    },
    {
     "query": "claude widgets ideas",
@@ -708,9 +701,9 @@
    {
     "query": "how to make chatgpt rate your face",
     "clicks": 1,
-    "impressions": 35,
-    "ctr": 2.86,
-    "position": 6.3
+    "impressions": 38,
+    "ctr": 2.63,
+    "position": 6.2
    },
    {
     "query": "how to stop ai agreeing with you",
@@ -720,18 +713,25 @@
     "position": 9.5
    },
    {
+    "query": "lisa haven nude",
+    "clicks": 1,
+    "impressions": 27,
+    "ctr": 3.7,
+    "position": 4.6
+   },
+   {
     "query": "lisahaven",
     "clicks": 1,
-    "impressions": 7,
-    "ctr": 14.29,
-    "position": 2.7
+    "impressions": 8,
+    "ctr": 12.5,
+    "position": 2.8
    },
    {
     "query": "railway app",
     "clicks": 1,
-    "impressions": 180,
-    "ctr": 0.56,
-    "position": 11.8
+    "impressions": 189,
+    "ctr": 0.53,
+    "position": 12.3
    },
    {
     "query": "rate my face chatgpt",
@@ -902,6 +902,13 @@
     "position": 8
    },
    {
+    "query": "address inhibition online",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 10
+   },
+   {
     "query": "address inhibitor online",
     "clicks": 0,
     "impressions": 2,
@@ -932,7 +939,7 @@
    {
     "query": "address leave online",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
     "position": 4.2
    },
@@ -970,6 +977,13 @@
     "impressions": 1,
     "ctr": 0,
     "position": 4
+   },
+   {
+    "query": "address release online",
+    "clicks": 0,
+    "impressions": 1,
+    "ctr": 0,
+    "position": 8
    },
    {
     "query": "address remains online",
@@ -1016,9 +1030,9 @@
    {
     "query": "address stop online",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "ctr": 0,
-    "position": 7
+    "position": 7.2
    },
    {
     "query": "address suppression online",
@@ -1121,16 +1135,16 @@
    {
     "query": "ai face rater chatgpt",
     "clicks": 0,
-    "impressions": 2,
+    "impressions": 4,
     "ctr": 0,
-    "position": 10
+    "position": 11.8
    },
    {
     "query": "ai face rating chatgpt",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "ctr": 0,
-    "position": 25
+    "position": 28
    },
    {
     "query": "ai for business made simple by the intelligent personal assistant",
@@ -1149,9 +1163,9 @@
    {
     "query": "ai for mom and pop businesses",
     "clicks": 0,
-    "impressions": 17,
+    "impressions": 19,
     "ctr": 0,
-    "position": 42.6
+    "position": 42.7
    },
    {
     "query": "ai networking tools for founders",
@@ -1226,9 +1240,9 @@
    {
     "query": "ai tools for founders",
     "clicks": 0,
-    "impressions": 6,
+    "impressions": 5,
     "ctr": 0,
-    "position": 42.2
+    "position": 34.2
    },
    {
     "query": "ai tools for startup",
@@ -1257,20 +1271,6 @@
     "impressions": 15,
     "ctr": 0,
     "position": 20
-   },
-   {
-    "query": "am i attractive chatgpt",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 9
-   },
-   {
-    "query": "app railway",
-    "clicks": 0,
-    "impressions": 1,
-    "ctr": 0,
-    "position": 29
    }
   ],
   "nearWins": [
@@ -1278,7 +1278,7 @@
     "page": "https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/",
     "query": "how to create an agent in claude",
     "clicks": 0,
-    "impressions": 721,
+    "impressions": 726,
     "ctr": 0,
     "position": 9.6
    },
@@ -1286,23 +1286,23 @@
     "page": "https://lisahaven.co/",
     "query": "lisa haven",
     "clicks": 11,
-    "impressions": 650,
-    "ctr": 1.69,
+    "impressions": 667,
+    "ctr": 1.65,
     "position": 7.0
    },
    {
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
     "query": "ask chatgpt a question",
     "clicks": 0,
-    "impressions": 511,
+    "impressions": 530,
     "ctr": 0,
-    "position": 8.7
+    "position": 8.6
    },
    {
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
     "query": "ask chat gpt a question",
     "clicks": 0,
-    "impressions": 225,
+    "impressions": 236,
     "ctr": 0,
     "position": 7.6
    },
@@ -1310,7 +1310,7 @@
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
     "query": "ask chatgpt",
     "clicks": 0,
-    "impressions": 222,
+    "impressions": 233,
     "ctr": 0,
     "position": 7.2
    },
@@ -1318,15 +1318,15 @@
     "page": "https://lisahaven.co/blog/what-is-railway-app/",
     "query": "railway app",
     "clicks": 1,
-    "impressions": 180,
-    "ctr": 0.56,
-    "position": 11.8
+    "impressions": 189,
+    "ctr": 0.53,
+    "position": 12.3
    },
    {
     "page": "https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/",
     "query": "how to create agents in claude",
     "clicks": 0,
-    "impressions": 115,
+    "impressions": 116,
     "ctr": 0,
     "position": 8.7
    },
@@ -1334,81 +1334,89 @@
     "page": "https://lisahaven.co/blog/remove-your-address-from-the-internet/",
     "query": "how to remove your address from the internet",
     "clicks": 0,
-    "impressions": 114,
+    "impressions": 115,
     "ctr": 0,
     "position": 11.4
-   },
-   {
-    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
-    "query": "how to ask chatgpt a question",
-    "clicks": 0,
-    "impressions": 93,
-    "ctr": 0,
-    "position": 9.9
-   },
-   {
-    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
-    "query": "chat gpt ask a question",
-    "clicks": 0,
-    "impressions": 78,
-    "ctr": 0,
-    "position": 7.4
    },
    {
     "page": "https://lisahaven.co/blog/be-the-energy-you-want-to-attract/",
     "query": "be the energy you want to attract",
     "clicks": 1,
+    "impressions": 89,
+    "ctr": 1.12,
+    "position": 8.5
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
+    "query": "how to ask chatgpt a question",
+    "clicks": 0,
+    "impressions": 87,
+    "ctr": 0,
+    "position": 10.0
+   },
+   {
+    "page": "https://lisahaven.co/blog/chatgpt-memory/",
+    "query": "chatgpt memory",
+    "clicks": 0,
+    "impressions": 84,
+    "ctr": 0,
+    "position": 19.9
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
+    "query": "chat gpt ask a question",
+    "clicks": 0,
+    "impressions": 82,
+    "ctr": 0,
+    "position": 7.4
+   },
+   {
+    "page": "https://lisahaven.co/blog/chatgpt-custom-instructions/",
+    "query": "best chatgpt custom instructions",
+    "clicks": 1,
     "impressions": 77,
     "ctr": 1.3,
-    "position": 8.6
+    "position": 18.9
    },
    {
     "page": "https://lisahaven.co/blog/how-to-lock-in-mentally/",
     "query": "how to lock in mentally",
     "clicks": 0,
-    "impressions": 77,
+    "impressions": 72,
     "ctr": 0,
-    "position": 11.1
-   },
-   {
-    "page": "https://lisahaven.co/blog/chatgpt-custom-instructions/",
-    "query": "best chatgpt custom instructions",
-    "clicks": 2,
-    "impressions": 76,
-    "ctr": 2.63,
-    "position": 18.5
+    "position": 10.5
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-custom-instructions/",
     "query": "chatgpt custom instructions",
     "clicks": 0,
-    "impressions": 70,
+    "impressions": 71,
     "ctr": 0,
-    "position": 14.0
-   },
-   {
-    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
-    "query": "chatgpt answer any question",
-    "clicks": 2,
-    "impressions": 60,
-    "ctr": 3.33,
-    "position": 12.1
-   },
-   {
-    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
-    "query": "ask chat gpt question",
-    "clicks": 0,
-    "impressions": 55,
-    "ctr": 0,
-    "position": 8.9
+    "position": 14.1
    },
    {
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
     "query": "chatgpt ask question",
     "clicks": 1,
-    "impressions": 54,
-    "ctr": 1.85,
-    "position": 8.7
+    "impressions": 61,
+    "ctr": 1.64,
+    "position": 9.9
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
+    "query": "ask chat gpt question",
+    "clicks": 0,
+    "impressions": 59,
+    "ctr": 0,
+    "position": 8.8
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
+    "query": "chatgpt answer any question",
+    "clicks": 2,
+    "impressions": 58,
+    "ctr": 3.45,
+    "position": 11.8
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-custom-instructions/",
@@ -1419,20 +1427,28 @@
     "position": 11.3
    },
    {
-    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
-    "query": "how do you ask chatgpt a question",
+    "page": "https://lisahaven.co/blog/claude-vs-chatgpt/",
+    "query": "which subscription is better to build roblox games chatgpt or claude",
     "clicks": 0,
-    "impressions": 48,
+    "impressions": 49,
     "ctr": 0,
-    "position": 9.5
+    "position": 8.8
    },
    {
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
     "query": "chatgpt ask questions",
     "clicks": 0,
-    "impressions": 43,
+    "impressions": 45,
     "ctr": 0,
-    "position": 7.8
+    "position": 9.5
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
+    "query": "how do you ask chatgpt a question",
+    "clicks": 0,
+    "impressions": 44,
+    "ctr": 0,
+    "position": 9.5
    },
    {
     "page": "https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/",
@@ -1443,12 +1459,28 @@
     "position": 10.2
    },
    {
+    "page": "https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/",
+    "query": "how to make chatgpt rate your face",
+    "clicks": 1,
+    "impressions": 38,
+    "ctr": 2.63,
+    "position": 6.2
+   },
+   {
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
     "query": "how to ask chat gpt a question",
     "clicks": 0,
     "impressions": 38,
     "ctr": 0,
     "position": 9.5
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-to-make-an-ai-avatar-of-yourself/",
+    "query": "how to make ai version of yourself",
+    "clicks": 0,
+    "impressions": 37,
+    "ctr": 0,
+    "position": 17.4
    },
    {
     "page": "https://lisahaven.co/blog/best-ai-tools-for-small-business/",
@@ -1459,34 +1491,18 @@
     "position": 7.3
    },
    {
-    "page": "https://lisahaven.co/blog/how-to-make-an-ai-avatar-of-yourself/",
-    "query": "how to make ai version of yourself",
-    "clicks": 0,
-    "impressions": 36,
-    "ctr": 0,
-    "position": 17.4
-   },
-   {
-    "page": "https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/",
-    "query": "how to make chatgpt rate your face",
-    "clicks": 1,
-    "impressions": 35,
-    "ctr": 2.86,
-    "position": 6.3
-   },
-   {
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
     "query": "asking chat gpt",
     "clicks": 0,
-    "impressions": 34,
+    "impressions": 33,
     "ctr": 0,
-    "position": 19.4
+    "position": 19.5
    },
    {
     "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
     "query": "i have a question for chat gpt",
     "clicks": 0,
-    "impressions": 33,
+    "impressions": 32,
     "ctr": 0,
     "position": 10.2
    },
@@ -1499,14 +1515,6 @@
     "position": 19.4
    },
    {
-    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
-    "query": "how do i ask chatgpt a question",
-    "clicks": 0,
-    "impressions": 31,
-    "ctr": 0,
-    "position": 10.0
-   },
-   {
     "page": "https://lisahaven.co/blog/how-to-create-an-ai-agent-with-claude/",
     "query": "how to create agent in claude",
     "clicks": 0,
@@ -1516,11 +1524,11 @@
    },
    {
     "page": "https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/",
-    "query": "how to get chatgpt to rate your face",
-    "clicks": 0,
-    "impressions": 29,
-    "ctr": 0,
-    "position": 7.7
+    "query": "how to get chat gpt to rate your looks",
+    "clicks": 2,
+    "impressions": 27,
+    "ctr": 7.41,
+    "position": 8.0
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-memory/",
@@ -1531,12 +1539,12 @@
     "position": 7.0
    },
    {
-    "page": "https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/",
-    "query": "how to get chat gpt to rate your looks",
-    "clicks": 2,
-    "impressions": 26,
-    "ctr": 7.69,
-    "position": 8.2
+    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
+    "query": "how do i ask chatgpt a question",
+    "clicks": 0,
+    "impressions": 27,
+    "ctr": 0,
+    "position": 10.6
    },
    {
     "page": "https://lisahaven.co/blog/ai-tools-for-entrepreneurs/",
@@ -1545,14 +1553,6 @@
     "impressions": 26,
     "ctr": 0,
     "position": 13.4
-   },
-   {
-    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
-    "query": "chatgpt ask question and answer",
-    "clicks": 0,
-    "impressions": 26,
-    "ctr": 0,
-    "position": 7.1
    },
    {
     "page": "https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/",
@@ -1564,45 +1564,40 @@
    },
    {
     "page": "https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/",
-    "query": "rate my face chatgpt",
-    "clicks": 1,
-    "impressions": 21,
-    "ctr": 4.76,
-    "position": 11.1
+    "query": "how to get chatgpt to rate your face",
+    "clicks": 0,
+    "impressions": 25,
+    "ctr": 0,
+    "position": 7.9
+   },
+   {
+    "page": "https://lisahaven.co/blog/how-to-ask-chatgpt-better-questions/",
+    "query": "chatgpt ask question and answer",
+    "clicks": 0,
+    "impressions": 23,
+    "ctr": 0,
+    "position": 7.3
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-custom-instructions/",
     "query": "chatgpt custom instructions examples",
     "clicks": 0,
-    "impressions": 21,
+    "impressions": 22,
     "ctr": 0,
-    "position": 14
+    "position": 14.1
    },
    {
     "page": "https://lisahaven.co/blog/chatgpt-custom-instructions/",
-    "query": "custom instructions chatgpt",
+    "query": "custom instructions",
     "clicks": 0,
-    "impressions": 21,
+    "impressions": 22,
     "ctr": 0,
-    "position": 11.1
-   },
-   {
-    "page": "https://lisahaven.co/blog/use-chatgpt-to-rate-your-face/",
-    "query": "how to ask chat gpt for glow up advice",
-    "clicks": 0,
-    "impressions": 21,
-    "ctr": 0,
-    "position": 9.5
+    "position": 16.6
    }
   ]
  },
  "analytics": {
   "days": [
-   {
-    "date": "2026-11-03",
-    "users": 36.0,
-    "views": 52.0
-   },
    {
     "date": "2026-11-04",
     "users": 50.0,
@@ -1877,58 +1872,63 @@
     "date": "2026-12-28",
     "users": 50.0,
     "views": 92.0
+   },
+   {
+    "date": "2026-12-29",
+    "users": 24.0,
+    "views": 38.0
    }
   ],
   "now": {
-   "activeUsers": 835.0,
-   "views": 1580.0,
-   "sessions": 1071.0
+   "activeUsers": 822.0,
+   "views": 1573.0,
+   "sessions": 1058.0
   },
   "before": {
-   "activeUsers": 1205.0,
-   "views": 2023.0,
-   "sessions": 1489.0
+   "activeUsers": 1213.0,
+   "views": 2016.0,
+   "sessions": 1490.0
   },
   "pages": [
    {
     "path": "/",
-    "views": 567.0,
-    "users": 336.0
+    "views": 571.0,
+    "users": 338.0
    },
    {
     "path": "/blog/",
-    "views": 129.0,
-    "users": 34.0
-   },
-   {
-    "path": "/blog/midface-lift-in-turkey-review/",
-    "views": 106.0,
-    "users": 90.0
-   },
-   {
-    "path": "/blog/use-chatgpt-to-rate-your-face/",
-    "views": 102.0,
-    "users": 87.0
-   },
-   {
-    "path": "/blog/chatgpt-custom-instructions/",
-    "views": 66.0,
-    "users": 57.0
-   },
-   {
-    "path": "/start-here",
-    "views": 59.0,
+    "views": 131.0,
     "users": 36.0
    },
    {
+    "path": "/blog/midface-lift-in-turkey-review/",
+    "views": 100.0,
+    "users": 86.0
+   },
+   {
+    "path": "/blog/use-chatgpt-to-rate-your-face/",
+    "views": 98.0,
+    "users": 83.0
+   },
+   {
+    "path": "/blog/chatgpt-custom-instructions/",
+    "views": 61.0,
+    "users": 52.0
+   },
+   {
+    "path": "/start-here",
+    "views": 57.0,
+    "users": 34.0
+   },
+   {
     "path": "/contact",
-    "views": 42.0,
-    "users": 26.0
+    "views": 44.0,
+    "users": 28.0
    },
    {
     "path": "/blog/chatgpt-codes/",
-    "views": 41.0,
-    "users": 32.0
+    "views": 40.0,
+    "users": 31.0
    },
    {
     "path": "/blog/how-to-keep-going-when-you-want-to-quit/",
@@ -1937,13 +1937,13 @@
    },
    {
     "path": "/blog/how-to-make-a-claude-widget/",
-    "views": 27.0,
-    "users": 22.0
+    "views": 28.0,
+    "users": 23.0
    },
    {
     "path": "/blog/how-to-stop-chatgpt-from-agreeing-with-you/",
-    "views": 26.0,
-    "users": 24.0
+    "views": 24.0,
+    "users": 23.0
    },
    {
     "path": "/blog/grok-bot-vs-my-own-ai-bot/",
@@ -1956,14 +1956,14 @@
     "users": 10.0
    },
    {
+    "path": "/blog/ai-agent-that-drafts-email-replies/",
+    "views": 18.0,
+    "users": 9.0
+   },
+   {
     "path": "/blog/chatgpt-poshmark-photos/",
     "views": 17.0,
     "users": 12.0
-   },
-   {
-    "path": "/blog/remove-your-address-from-the-internet/",
-    "views": 17.0,
-    "users": 15.0
    },
    {
     "path": "/blog/run-your-business-on-vacation-with-ai/",
@@ -1976,9 +1976,9 @@
     "users": 12.0
    },
    {
-    "path": "/blog/ai-agent-that-drafts-email-replies/",
+    "path": "/blog/remove-your-address-from-the-internet/",
     "views": 16.0,
-    "users": 8.0
+    "users": 14.0
    },
    {
     "path": "/blog/chatgpt-prompts-for-busy-moms/",
@@ -1986,14 +1986,14 @@
     "users": 13.0
    },
    {
+    "path": "/blog/how-to-ask-chatgpt-better-questions/",
+    "views": 15.0,
+    "users": 13.0
+   },
+   {
     "path": "/blog/how-to-plan-a-trip-with-ai/",
     "views": 15.0,
     "users": 7.0
-   },
-   {
-    "path": "/blog/how-to-ask-chatgpt-better-questions/",
-    "views": 14.0,
-    "users": 12.0
    },
    {
     "path": "/blog/claude-vs-chatgpt/",
@@ -2011,9 +2011,9 @@
     "users": 9.0
    },
    {
-    "path": "/blog/how-to-make-an-ai-avatar-of-yourself/",
+    "path": "/blog/be-the-energy-you-want-to-attract/",
     "views": 11.0,
-    "users": 9.0
+    "users": 8.0
    }
   ]
  },
