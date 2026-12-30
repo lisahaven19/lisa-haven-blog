@@ -114,8 +114,8 @@
   }
   function home(el,days){
     var all=[];days.forEach(function(d){d.items.forEach(function(it){all.push(Object.assign({_d:fmt(d.date)},it))})});
-    /* homepage teaser: newest 10 photos, with the videos placed up front so people see them move */
-    var items=all.filter(function(x){return x.type!=='video'}).slice(0,10),vids=all.filter(function(x){return x.type==='video'}).slice(0,3);
+    /* homepage teaser: newest 23 photos, with the videos placed up front so people see them move */
+    var items=all.filter(function(x){return x.type!=='video'}).slice(0,23),vids=all.filter(function(x){return x.type==='video'}).slice(0,3);
     vids.forEach(function(v,k){items.splice(Math.min(items.length,1+k*3),0,v)});
     var order=items.slice().reverse(); /* oldest on the left, newest on the right, so it slides left to right */
     el.className='dhh';
