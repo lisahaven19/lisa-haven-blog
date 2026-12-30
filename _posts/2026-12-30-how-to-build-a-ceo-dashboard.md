@@ -10,7 +10,7 @@ video: /images/uploads/how-to-build-a-ceo-dashboard.mp4
 cardVideo: /images/uploads/how-to-build-a-ceo-dashboard-card-top.mp4
 cardPhoto: /images/uploads/how-to-build-a-ceo-dashboard-card.jpg
 cover: /images/uploads/how-to-build-a-ceo-dashboard-cover.png
-seoTitle: "How to Build a Live CEO Dashboard With Claude"
+seoTitle: "How to Build a Live CEO Dashboard With Claude (+ Prompt)"
 metaDescription: "How to build a live CEO dashboard with Claude that updates itself every morning. 5 easy steps, no code, no extra software. Fill in my prompt and copy it."
 draft: false
 ---
