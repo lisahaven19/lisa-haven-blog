@@ -85,3 +85,4 @@ Views: real counter at `/api/views` slug `daily-haven`, once per visitor session
 - Every post shows in Latest Stories, no "Read All Stories" button. Never remove posts from it.
 - Top 3 posts (home, /blog, /start-here) come from `haven-top.js`: the Turkey post is always first, then the 2 most read by live count.
 - Opening line and footer line: "I run 3 businesses with AI. Here's exactly how I do it."
+- Dec 30, 2026 (Lisa): her newest photos must show on the FIRST screen of the homepage, no scrolling. Keep the black intro short. On Start Here, the top 3 most read posts with read counts come first, above the welcome.

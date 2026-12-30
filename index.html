@@ -2151,8 +2151,14 @@
   .quote-band:not(.qb-posts) .qb-hl::after,.quote-band:not(.qb-posts) .qb-hl::before{display:none!important}
   /* homepage footer: the big name block is already at the top of the page, so the footer starts with the links */
   footer .footer-statement{display:none!important}
-  .nx-hero{height:128vh!important}
-  @media(max-width:760px){.nx-hero{height:115vh!important}}
+  /* Dec 30, 2026 (Lisa): short intro so her photos show on the first screen */
+  .nx-hero{height:max(390px,44vh)!important}
+  .nx-hero .hero-stage{position:relative!important;height:100%!important;padding:72px 6vw 10px!important}
+  .nx-hero .tag{margin-top:14px!important}.nx-hero .hero-ey{margin-bottom:16px!important}.nx-hero .hsoc{margin-top:20px!important}.nx-hero .scroll-cue{display:none!important}
+  @media(max-width:760px){.nx-hero{height:max(390px,50vh)!important}}
+  #daily-haven .dhh{padding-top:22px}#daily-haven .dhh-top{border-top:0;padding-top:0}#daily-haven .dhh-nav{margin-top:6px}#daily-haven .dhh-row{padding-top:18px}
+  @media(min-width:761px){.nx-hero .name,.nx-hero .shine{font-size:clamp(70px,7.4vw,124px)!important}#daily-haven .dhh-in{position:relative}#daily-haven .dhh-top{align-items:center;padding-right:300px}#daily-haven .dhh h2{font-size:clamp(36px,3.6vw,60px)}#daily-haven .dhh-r p{display:none}#daily-haven .dhh-nav{position:absolute;right:32px;bottom:0;margin:0}}
+  @media(max-width:760px){#daily-haven .dhp{width:58vw}#daily-haven .dhp-cap{font-size:17px}#daily-haven .dhp-dl{font-size:11px;letter-spacing:.1em}#daily-haven .dhp-dl b{font-size:13px}#daily-haven .dhh-r p{display:none}#daily-haven .dhh-top{gap:10px}}
 
   /* Work with me: main sales section */
   .wwm{background:#F2EDE6;padding:130px 6vw 140px;position:relative;overflow:hidden}
@@ -3875,7 +3881,7 @@ document.addEventListener('DOMContentLoaded',function(){document.querySelectorAl
   <script src="/haven-lazy.js?v=12" defer></script>
   <script src="/haven-music.js?v=4" defer></script>
   <script src="/haven-reads.js?v=1" defer></script>
-  <script src="/haven-top.js?v=2" defer></script>
+  <script src="/haven-top.js?v=3" defer></script>
 
 <!-- New intro, slideshow, Latest Stories and music -->
 <script>
@@ -4002,7 +4008,7 @@ const outE=t=>1-Math.pow(1-t,3);
 function frame(){
   const wide=innerWidth>760;
   /* hero: letters spread apart, shine fades, whole hero fades out */
-  const hp=clamp(-hero.getBoundingClientRect().top/(hero.offsetHeight-innerHeight));
+  const hp=clamp(-hero.getBoundingClientRect().top/(hero.offsetHeight*.9));
   drawSky(performance.now(),hp);
   if(!reduce){
     nameWrap.style.transform=`scale(${1-hp*0.12})`;
