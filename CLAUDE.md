@@ -47,7 +47,8 @@ C is the share of the frame to cut from the top (0.03 = 3%). Find it by looking 
 - Answer first (Lisa's rule, Dec 20, 2026; Rulebook rules 178 to 181): every post answers its search phrase in the first or second paragraph, in 1 or 2 plain sentences with the phrase in them and the key part in bold, before any story. The first sentence under each heading answers that heading.
 
 - Only 1 post per calendar day: `build.js` skips a new post whose date matches a post already in `blog-posts.json`.
-- Categories in use: Business Tips, AI & Tech, Founder Life, Mindset & Growth, The Journey.
+- Categories in use: Business Tips, AI & Tech, Founder Life, Mindset & Growth, The Journey, The Founder Files.
+- The Founder Files (Lisa, Dec 31, 2026): features on other founders, women or men, and blog swaps. Every one teaches the reader something, includes 1 AI prompt or AI tip, and says plainly if it is a swap. The filter button shows by itself once the first post is live.
 - No em dashes anywhere. Never the words "single mom". Numbers as numerals.
 - Old `/post?slug=` links redirect to `/blog/<slug>/` (see `netlify.toml`). Link to the `/blog/` form.
 - Generated files (`blog/`, `posts-index.json`, `sitemap.xml` updates) are built on Netlify; do not commit `blog/`.
