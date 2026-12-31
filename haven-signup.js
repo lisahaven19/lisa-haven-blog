@@ -89,6 +89,8 @@
     + '.hs-free p{font-size:13.5px;line-height:1.55;color:rgba(255,255,255,.72);margin:0 0 12px;}'
     + '.hs-dl{display:none;align-items:center;gap:10px;background:linear-gradient(135deg,#E1A9B4,#C47E8A 55%,#8A4A57);color:#0A0A0A !important;text-decoration:none;font:700 12px/1 "Inter",sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:15px 20px;border-radius:2px;margin-top:6px;}'
     + '.hs-free.got .hs-dl{display:inline-flex;}'
+    + '.hs-pop.got .hs-dl{display:inline-flex;font-size:15px;letter-spacing:.03em;padding:18px 16px;white-space:nowrap;}'
+    + '.hs-pop.got .hs-form,.hs-pop.got .hs-later{display:none;}'
     + '.hs-free.got .hs-mini-form,.hs-free.got .hs-fnote{display:none;}'
     + '@media (max-width:560px){.hs-free{flex-direction:column;text-align:center;}.hs-free img{width:120px;}}';
   var st = document.createElement('style');
@@ -180,6 +182,7 @@
   };
   window.addEventListener('haven:subscribed', function () {
     document.querySelectorAll('.hs-free').forEach(function (b) { b.classList.add('got'); });
+    if (pop) pop.classList.add('got');   // the pop-up hands over the free prompts too
   });
 
   // ── The pop-up ──
@@ -197,15 +200,17 @@
       + '<div class="hs-card">'
       + '<button type="button" class="hs-close" aria-label="Close">&#10005;</button>'
       + '<svg class="hs-star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z"/></svg>'
-      + '<span class="hs-eyebrow">Join The Haven</span>'
-      + '<h3 id="havenPopTitle">The unfiltered <em>insider letter.</em></h3>'
-      + '<p>My free weekly letter: how I run 3 businesses with AI, what\'s working, and what I\'d do differently.</p>'
-      + '<ul class="hs-perks"><li>Weekly</li><li>AI playbooks</li><li>Real numbers</li></ul>'
+      + '<span class="hs-eyebrow">Free when you join</span>'
+      + '<h3 id="havenPopTitle">30 AI prompts to <em>run your business smarter.</em></h3>'
+      + '<p>The exact prompts I use to run 3 businesses with AI. Join The Haven, my free weekly letter, and they\'re yours right away.</p>'
+      + '<ul class="hs-perks"><li>30 prompts</li><li>Free PDF</li><li>Weekly letter</li></ul>'
       + '<div class="hs-form" id="havenPopForm"></div>'
+      + '<a class="hs-dl" href="/downloads/free/30-AI-Prompts-Lisa-Haven.pdf?v=2" download>Download your 30 prompts ↓</a>'
       + '<p class="hs-note">Free · No spam · Unsubscribe anytime</p>'
       + '<button type="button" class="hs-later">Maybe later</button>'
       + '</div>';
     document.body.appendChild(pop);
+    if (ls(JOINED)) pop.classList.add('got');
     pop.querySelector('.hs-close').addEventListener('click', close);
     pop.querySelector('.hs-later').addEventListener('click', close);
     pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
@@ -220,7 +225,7 @@
     pop.classList.add('open');
     pop.setAttribute('aria-hidden', 'false');
     document.documentElement.classList.add('hs-lock');
-    mount(document.getElementById('havenPopForm'), true);
+    if (!pop.classList.contains('got')) mount(document.getElementById('havenPopForm'), true);
     ss(SEEN, '1');
     setTimeout(function () { var c = pop.querySelector('.hs-close'); if (c) c.focus(); }, 50);
   }
@@ -282,7 +287,7 @@
         var ok = document.createElement('p');
         ok.className = 'hs-thanks';
         ok.setAttribute('role', 'status');
-        ok.textContent = 'Welcome to The Haven. Check your inbox to confirm.';
+        ok.textContent = 'Welcome to The Haven. Your free prompts are ready.';
         frame.parentNode.appendChild(ok);
       }
     }
