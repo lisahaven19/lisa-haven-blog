@@ -5,11 +5,11 @@ emoji: 💭
 date: 2026-11-06T15:00:00.000-05:00
 readTime: 8 min read
 excerpt: "ChatGPT memory lets the AI remember you from chat to chat. Here is how I use it to run 3 businesses, how to check and delete what it knows, and the 4 things I never let it keep."
-seoTitle: "ChatGPT Memory: How to See, Edit and Delete What It Knows"
-metaDescription: "See what ChatGPT remembers about you in 1 minute. How to turn ChatGPT memory on or off, delete it for real, and what you should never share."
+seoTitle: "ChatGPT Memory Settings: See, Edit and Delete What It Knows"
+metaDescription: "Where to find your ChatGPT memory settings, how to see what it saved about you, how to delete it for real, and what you should never share."
 image: /images/uploads/chatgpt-memory-cover.png
 draft: false
-updated: 2026-12-30T10:30:00.000-05:00
+updated: 2026-12-31T12:50:00.000-05:00
 ---
 ChatGPT memory is the feature that lets ChatGPT remember details about you from 1 chat to the next. **To see, change or delete what it knows, open Settings, then Personalization, then Memory.**
 
@@ -144,6 +144,12 @@ Tonight, take 5 minutes. Open your memory summary and read what ChatGPT knows ab
 
 ## FAQ
 
+**Where are the ChatGPT memory settings?**
+Click your profile picture, then go to Settings, then Personalization, then Memory. You can turn memory on or off there and open your memory summary.
+
+**How do I manage or delete ChatGPT saved memories?**
+Open your memory summary and delete what you do not want, or just tell ChatGPT, "Forget that I told you about X." To fully remove something, delete the chat where you shared it too.
+
 **Is ChatGPT memory on by default?**
 For many accounts, yes. Check Settings, then Personalization, then Memory to see your setting. You can turn it off at any time.
 
@@ -159,6 +165,7 @@ Quick poll for the comments: **is your ChatGPT memory on or off?** Reply A for "
 
 ## Keep reading
 
+- [How to Get ChatGPT to Rate Your Face (Copy My Prompt)](/blog/use-chatgpt-to-rate-your-face/)
 - [ChatGPT Custom Instructions: The Setup That Saves Me Hours](/blog/chatgpt-custom-instructions/)
 - [30 ChatGPT Codes for Business (Copy and Paste)](/blog/chatgpt-codes/)
 - [How to Remove Your Address From the Internet With AI](/blog/remove-your-address-from-the-internet/)

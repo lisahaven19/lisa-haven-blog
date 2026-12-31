@@ -173,6 +173,7 @@ Quick poll for the comments: **do you already use custom instructions?** Reply w
 
 ## Keep reading
 
+- [How to Make ChatGPT Stop Agreeing With You](/blog/how-to-stop-chatgpt-from-agreeing-with-you/)
 - [ChatGPT Image Prompts: 15 to Copy for Your Business](/blog/chatgpt-image-prompts/)
 - [ChatGPT Memory: How to See, Edit and Delete What It Knows](/blog/chatgpt-memory/)
 - [30 ChatGPT Codes for Business (Copy and Paste)](/blog/chatgpt-codes/)

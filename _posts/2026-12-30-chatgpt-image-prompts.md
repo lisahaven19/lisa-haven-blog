@@ -258,6 +258,8 @@ Which prompt are you trying first? Leave me the number, 1 to 15, in the comments
 
 ## Keep reading
 
+- [How to Get ChatGPT to Rate Your Face (Copy My Prompt)](/blog/use-chatgpt-to-rate-your-face/)
+- [How to Make an AI Avatar of Yourself](/blog/how-to-make-an-ai-avatar-of-yourself/)
 - [30 ChatGPT Codes for Business (Copy and Paste)](/blog/chatgpt-codes/)
 - [How to Use ChatGPT for Poshmark Photos](/blog/chatgpt-poshmark-photos/)
 - [Best AI Tools for Small Business: My Top 5](/blog/best-ai-tools-for-small-business/)

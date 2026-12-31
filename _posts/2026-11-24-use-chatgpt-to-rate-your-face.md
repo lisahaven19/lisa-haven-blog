@@ -3,7 +3,7 @@ title: "How to Get ChatGPT to Rate Your Face (Copy My Prompt)"
 category: AI & Tech
 emoji: 🖤
 date: 2026-11-24T19:00:00.000-05:00
-updated: 2026-12-19T16:30:00.000-05:00
+updated: 2026-12-31T12:50:00.000-05:00
 readTime: 8 min read
 excerpt: "I uploaded 1 selfie and asked ChatGPT to rate my face. I got a score, a color palette, a makeup plan and photo tips. Here is the exact prompt I used."
 image: /images/uploads/use-chatgpt-to-rate-your-face-lisa.jpg
@@ -13,7 +13,7 @@ cardVideo: /images/uploads/use-chatgpt-to-rate-your-face-card-top.mp4
 cardPhoto: /images/uploads/use-chatgpt-to-rate-your-face-lisa.jpg
 cover: /images/uploads/use-chatgpt-to-rate-your-face-cover.png
 seoTitle: "How to Get ChatGPT to Rate Your Face (Copy My Prompt)"
-metaDescription: "Upload 1 selfie, paste my prompt, and ChatGPT will rate your face out of 10, plus your face shape, best colors and makeup tips. See what it told me."
+metaDescription: "Want ChatGPT to rate your face or your looks? Upload 1 selfie, paste my prompt, and get a score out of 10, your face shape, best colors and makeup tips."
 draft: false
 ---
 
@@ -204,6 +204,10 @@ Beauty is not about fixing yourself. It is about knowing what makes you shine an
 Take 1 selfie by a window, copy my prompt above and paste it into ChatGPT. Then pick 1 quick win and try it tomorrow. If you want more prompts that make your day easier, read my [ChatGPT Prompts for Busy Moms](https://lisahaven.co/blog/chatgpt-prompts-for-busy-moms/) next.
 
 ## FAQ
+
+### How do I ask ChatGPT to rate my looks?
+
+Upload 1 clear, front-facing photo in daylight and type: *Rate my looks out of 10. Tell me my best feature and 3 small changes that would make the biggest difference. Be honest and kind.* Want the full makeover plan? Use my longer prompt above.
 
 ### What if ChatGPT won't rate my face?
 Sometimes ChatGPT won't give a number for looks. Ask it to review your photo like a makeup artist and photographer instead, using my prompt above. You still get the score's best part: the advice.

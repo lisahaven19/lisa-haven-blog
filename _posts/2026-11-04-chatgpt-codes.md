@@ -177,6 +177,9 @@ Quick poll for the comments: **which code are you trying first?** Reply with the
 
 ## Keep reading
 
+- [How to Get ChatGPT to Rate Your Face (Copy My Prompt)](/blog/use-chatgpt-to-rate-your-face/)
+- [How to Make ChatGPT Stop Agreeing With You](/blog/how-to-stop-chatgpt-from-agreeing-with-you/)
+- [ChatGPT Memory: How to See, Edit and Delete What It Knows](/blog/chatgpt-memory/)
 - [ChatGPT Image Prompts: 15 to Copy for Your Business](/blog/chatgpt-image-prompts/)
 - [ChatGPT Custom Instructions: The Setup That Saves Me Hours](/blog/chatgpt-custom-instructions/)
 - [How to Ask ChatGPT a Question: The Real Way to Get the Best Answers](/blog/how-to-ask-chatgpt-better-questions/)

@@ -10,10 +10,10 @@ video: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-centered.mp4
 cardVideo: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-centered-card-hd.mp4
 cardPhoto: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-lisa-centered.jpg
 cover: /images/uploads/how-to-stop-chatgpt-from-agreeing-with-you-cover.png
-seoTitle: "How to Stop ChatGPT From Agreeing With You (Copy This)"
-metaDescription: "Tired of ChatGPT loving every idea? Paste my free honesty prompt once and it starts telling you the truth. Plus a 2 minute test to catch a yes-man AI."
+seoTitle: "How to Make ChatGPT Stop Agreeing With You (Copy This)"
+metaDescription: "ChatGPT agrees with everything? Paste my free prompt once and it starts telling you the truth. Plus a 2 minute test to catch a yes-man AI."
 draft: false
-updated: 2026-12-30T10:30:00.000-05:00
+updated: 2026-12-31T12:50:00.000-05:00
 ---
 
 To stop ChatGPT from agreeing with you, **give it 1 standing rule: point out the weak spots first, name the risks, and don't change your answer unless I give you a new fact.** Paste my honesty prompt below into your Custom Instructions once, and it works in every chat.
@@ -152,6 +152,14 @@ That is how I set up my own AI. It is a big reason I trust it with my business. 
 Copy the honesty prompt into your ChatGPT custom instructions right now. Then run the Yes-Man Test and see how your AI answers. It takes 2 minutes and it will change how you use AI forever.
 
 ## FAQ
+
+### How do I make ChatGPT not agree with everything I say?
+
+Paste a standing rule into your Custom Instructions: "Do not agree with me just to be nice. Tell me the weak spots first, and only change your answer if I give you a new fact." It works in every chat after that. My full version is above.
+
+### Does ChatGPT just agree with everything you say?
+
+Not everything, but it leans that way, especially when you sound excited about an idea. That is why I ask for the risks first and the praise last.
 
 ### Why does ChatGPT always agree with me?
 

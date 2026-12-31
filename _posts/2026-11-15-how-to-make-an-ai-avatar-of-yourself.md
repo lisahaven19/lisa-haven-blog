@@ -8,10 +8,10 @@ excerpt: "How I made an AI avatar of myself that looks and sounds like me, with 
 image: /images/uploads/how-to-make-an-ai-avatar-of-yourself-lisa.jpg
 cardPhoto: /images/uploads/how-to-make-an-ai-avatar-of-yourself-lisa.jpg
 cover: /images/uploads/how-to-make-an-ai-avatar-of-yourself-cover.png
-seoTitle: "How to Make an AI Version of Yourself (Avatar and Voice)"
-metaDescription: "Make an AI version of yourself that looks and sounds like you. My step by step setup with Higgsfield and ElevenLabs, plus my real before and after."
+seoTitle: "How to Make an AI Avatar of Yourself (AI Version of You)"
+metaDescription: "Create an AI avatar of yourself that looks and sounds like you. My 4 steps with Higgsfield and ElevenLabs, plus my real before and after."
 draft: false
-updated: 2026-12-30T10:30:00.000-05:00
+updated: 2026-12-31T12:50:00.000-05:00
 ---
 To make an AI version of yourself, **take a few sharp photos of your face, film 1 short video of yourself talking, and upload them to an AI video tool like Higgsfield.** Then clone your voice in ElevenLabs and give your avatar a script.
 
@@ -175,6 +175,12 @@ Then write your first script. If you want help sounding like yourself, read how 
 **Want my real AI routines in your inbox?** [Join The Haven](https://lisa-haven.beehiiv.com/subscribe?ref=blog-how-to-make-an-ai-avatar-of-yourself), my free weekly letter on building a life and a business with AI.
 
 ## FAQ
+
+**How do I create an avatar of myself with AI?**
+Take a few sharp photos of your face, film 1 short talking video, and upload them to an AI video tool like Higgsfield. Then clone your voice in ElevenLabs and give your avatar a script. My 4 steps are above.
+
+**What is an AI version of yourself?**
+It is a digital you: your face and your voice, made with AI, saying a script you wrote. I use mine when I have something to say but no time for hair, makeup and 12 takes.
 
 **Can I make an AI avatar of myself for free?**
 You can test for free on some tools, but realistic video with your own face usually needs a paid plan. Each short clip uses credits, so plan your scripts before you generate.

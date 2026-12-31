@@ -21,7 +21,7 @@ Today I planned 2 blog posts without touching my keyboard. I was driving for abo
 
 That is how I use Claude voice mode. And once you learn it, you will never look at "I don't have time" the same way again.
 
-The magic is in what you ask it to do.
+The magic is in what you ask it to do. (Want AI to talk like you too? Here is [how to make an AI avatar of yourself](/blog/how-to-make-an-ai-avatar-of-yourself/).)
 
 Here is exactly how I use it every morning as a mother of 3 running 3 businesses, the settings I changed, and the prompts I use.
 

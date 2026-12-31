@@ -6,10 +6,10 @@ date: 2026-11-17T21:30:00.000-05:00
 readTime: 8 min read
 excerpt: "How I put my clothes on an AI model with ChatGPT, so I never have to try them on for a listing. My exact prompt, my real before and after, and the rules that keep your account safe."
 image: /images/uploads/chatgpt-poshmark-photos-cover.png
-seoTitle: "How to Use ChatGPT for Poshmark Photos (Copy My Prompt)"
-metaDescription: "Hang it, snap it, and let ChatGPT put it on a model. My exact Poshmark photo prompt, a real before and after, and 5 rules to keep your account safe."
+seoTitle: "Poshmark AI Photos: How I Use ChatGPT (Copy My Prompt)"
+metaDescription: "Can you use AI photos on Poshmark? Here is how I do it with ChatGPT: my exact prompt, a real before and after, and 5 rules to keep your account safe."
 draft: false
-updated: 2026-12-30T10:30:00.000-05:00
+updated: 2026-12-31T12:50:00.000-05:00
 ---
 To use ChatGPT for Poshmark photos, **take a clear photo of your item on a plain background, upload it, and ask ChatGPT to put that exact item on a model without changing anything.** Then use your real photos for the rest of the listing, so buyers see the true item, the tags and any flaws.
 
@@ -95,7 +95,7 @@ Mine was a very close match. The print, the straps, the piping and even the litt
 
 If yours is off, tell ChatGPT exactly what to fix, like: "Make the purple a deeper violet, exactly like my photo." Change 1 thing at a time.
 
-## Is it OK to use AI photos on Poshmark?
+## Can you use AI photos on Poshmark?
 
 Yes, if you do it the honest way. Poshmark's Seller Policy says listings must [include your original photos of the items](https://conductatlas.com/diff/poshmark/poshmark-privacy-policy/3007/5236/), with the condition and any flaws, and the item should be clearly shown in the main photo.
 
