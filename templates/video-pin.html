@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lisa Haven video pin overlay</title>
+<!--
+  Video pin overlay (1000 x 1500). tools/render-video-pin.py fills it in, saves it as a see-through PNG
+  and lays it over Lisa's clip. Her face stays in the top part; the title sits over the lower part.
+  Lisa's rule (Dec 26, 2026): subtitles at least 54px, labels at least 30px.
+-->
+<style>
+  @font-face { font-family: 'PF'; src: url('fonts/PlayfairDisplay.ttf'); font-weight: 400 900; font-style: normal; }
+  @font-face { font-family: 'PF'; src: url('fonts/PlayfairDisplay-Italic.ttf'); font-weight: 400 900; font-style: italic; }
+  @font-face { font-family: 'IN'; src: url('fonts/Inter.ttf'); font-weight: 300 800; font-style: normal; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { background: transparent; }
+  #card { position:relative; width:1000px; height:1500px; overflow:hidden; }
+  .ribbon { position:absolute; top:0; left:0; right:0; height:12px; background:linear-gradient(90deg,#0A0A0A 0%,#3D1E25 55%,#C47E8A 100%); }
+  .shade { position:absolute; left:0; right:0; top:760px; height:540px;
+           background:linear-gradient(180deg, rgba(10,10,10,0) 0%, rgba(10,10,10,.55) 30%, rgba(10,10,10,.88) 62%, #0A0A0A 100%); }
+  .text { position:absolute; left:70px; right:70px; bottom:236px; text-align:center; }
+  .site { font:600 30px 'IN'; letter-spacing:.26em; color:#E8C4CB; margin-bottom:22px; }
+  .title { font-family:'PF'; font-weight:900; color:#FFFFFF; line-height:1.04; text-wrap:balance; text-shadow:0 2px 18px rgba(0,0,0,.35); }
+  .title .accent { display:block; font-style:italic; font-weight:400; color:#E8C4CB; }
+  .sub { font:500 54px 'IN'; color:#F2EDE6; margin-top:26px; line-height:1.2; }
+  .foot { position:absolute; left:0; right:0; bottom:0; height:200px; background:linear-gradient(180deg,#0A0A0A 0%,#0A0A0A 55%,#1E1316 100%);
+          display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; }
+  .foot::after { content:''; position:absolute; inset:0; background:radial-gradient(120% 140% at 100% 0%, rgba(196,126,138,.22), transparent 55%); }
+  .name { font-family:'PF'; font-weight:700; font-size:46px; color:#F2EDE6; position:relative; z-index:1; }
+  .name em { font-style:italic; font-weight:400; color:#E8C4CB; }
+  .cta { font:600 30px 'IN'; letter-spacing:.2em; color:#D9CFC8; position:relative; z-index:1; }
+</style>
+</head>
+<body>
+<div id="card">
+  <div class="ribbon"></div>
+  <div class="shade"></div>
+  <div class="text">
+    <div class="site">LISAHAVEN.CO</div>
+    <div class="title" id="title"></div>
+    <div class="sub" id="sub"></div>
+  </div>
+  <div class="foot"><div class="name">Lisa <em>Haven</em></div><div class="cta">READ THE FULL POST</div></div>
+</div>
+<script>
+// Called with {title, accent, subtitle}. Shrinks the title until it fits; returns false if it never does.
+window.fill = async function (d) {
+  const t = document.getElementById('title');
+  t.textContent = d.title || '';
+  if (d.accent) { const a = document.createElement('span'); a.className = 'accent'; a.textContent = d.accent; t.appendChild(a); }
+  document.getElementById('sub').textContent = d.subtitle || '';
+  await document.fonts.ready;
+  const box = document.querySelector('.text');
+  for (let size = 92; size >= 64; size -= 2) {
+    t.style.fontSize = size + 'px';
+    const r = box.getBoundingClientRect();
+    const sub = document.getElementById('sub');
+    const oneLine = sub.getBoundingClientRect().height < 54 * 1.2 * 1.6;
+    if (r.top >= 900 && oneLine) return true;
+  }
+  return false;
+};
+</script>
+</body>
+</html>
